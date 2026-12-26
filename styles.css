@@ -73,6 +73,8 @@ h1 em { color: var(--blue); font-style: normal; }
 .search-box input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--ink); }
 .select-wrap { gap: 8px; padding-left: 12px; }
 .select-wrap select { height: 40px; padding: 0 10px 0 0; border: 0; outline: 0; color: var(--ink); background: transparent; }
+.view-toggle { min-height: 42px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); font: inherit; font-size: 12px; cursor: pointer; }
+.view-toggle:hover, .view-toggle[aria-pressed="true"] { border-color: var(--blue); color: var(--blue); background: #f5fbfd; }
 .stream-list { display: grid; gap: 12px; }
 .stream-card { display: grid; grid-template-columns: 130px 1fr auto; align-items: center; gap: 18px; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
 .stream-card:hover { transform: translateY(-2px); border-color: #c6d3e7; box-shadow: var(--shadow); }
@@ -87,6 +89,12 @@ h1 em { color: var(--blue); font-style: normal; }
 .stream-title { margin: 0 0 4px; font-size: 15px; }
 .stream-meta { display: flex; flex-wrap: wrap; gap: 7px 14px; color: var(--muted); font-size: 12px; }
 .stream-meta span::before { content: "•"; margin-right: 6px; color: var(--cyan); }
+.stream-list.is-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.stream-list.is-grid .stream-card { display: flex; flex-direction: column; align-items: stretch; gap: 0; min-width: 0; padding: 0; overflow: hidden; }
+.stream-list.is-grid .stream-thumb, .stream-list.is-grid .stream-thumb img { width: 100%; min-height: 0; aspect-ratio: 16 / 9; }
+.stream-list.is-grid .stream-card-body { padding: 14px 16px 8px; }
+.stream-list.is-grid .stream-title { min-height: 2.6em; }
+.stream-list.is-grid .stream-card > .status-chip { align-self: flex-start; margin: 0 16px 16px; }
 .status-chip { display: inline-flex; align-items: center; gap: 5px; border-radius: 99px; padding: 5px 9px; background: #edf3ff; color: var(--blue); font-size: 11px; font-weight: 700; white-space: nowrap; }
 .status-chip.deleted { background: #fff0ed; color: #b86554; }
 .status-chip.pending { background: #fff8df; color: #97751e; }

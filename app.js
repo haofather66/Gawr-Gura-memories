@@ -6,6 +6,7 @@ const state = {
   query: "",
   status: "all",
   sort: "desc",
+  view: "list",
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -74,6 +75,7 @@ function renderStats() {
 
 function renderStreams() {
   const list = $("#stream-list");
+  list.classList.toggle("is-grid", state.view === "grid");
   const streams = state.data.streams.filter(streamMatches).sort((a, b) => {
     const aTime = new Date(a.actual_start || a.scheduled_start || 0).getTime();
     const bTime = new Date(b.actual_start || b.scheduled_start || 0).getTime();
@@ -132,6 +134,13 @@ function bindNavigation() {
   $("#stream-search").addEventListener("input", (event) => { state.query = event.target.value.trim(); renderStreams(); });
   $("#stream-status").addEventListener("change", (event) => { state.status = event.target.value; renderStreams(); });
   $("#stream-sort").addEventListener("change", (event) => { state.sort = event.target.value; renderStreams(); });
+  $("#stream-view-toggle").addEventListener("click", () => {
+    state.view = state.view === "grid" ? "list" : "grid";
+    const button = $("#stream-view-toggle");
+    button.setAttribute("aria-pressed", String(state.view === "grid"));
+    button.textContent = state.view === "grid" ? "列表显示" : "宫格显示";
+    renderStreams();
+  });
   $("#dialog-close").addEventListener("click", () => $("#stream-dialog").close());
   $("#stream-dialog").addEventListener("click", (event) => { if (event.target === $("#stream-dialog")) $("#stream-dialog").close(); });
 }
