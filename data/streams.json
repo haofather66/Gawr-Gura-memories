@@ -7504,10 +7504,10 @@
     {
       "id": "gLcGkbFqvfU",
       "title": "[MINECRAFT] just two bros bein' bros",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-25",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "58:59",
       "type": "直播",
       "status": "youtube",
@@ -7520,15 +7520,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "DgYgsCmkqh8",
       "title": "【LUIGI'S MANSION 3】consume ghost",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-23",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "6:03:45",
       "type": "直播",
       "status": "youtube",
@@ -7541,15 +7541,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "mK5KfNx50Hw",
       "title": "[Papers, Please] DETAIN RTA",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-22",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:16:34",
       "type": "直播",
       "status": "youtube",
@@ -7562,15 +7562,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "V1Z_-4ArsY4",
       "title": "[PROJECT DIVA: MEGA MIX] MIKUMIKUMIKU",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-20",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:46:24",
       "type": "直播",
       "status": "youtube",
@@ -7583,15 +7583,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "oOPn63RRe40",
       "title": "[GROOVE COASTER] HERE WE GO RHYTHM HERE WE GO",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-19",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:06:40",
       "type": "直播",
       "status": "youtube",
@@ -7604,15 +7604,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "HmjJwlgfrCY",
       "title": "【LUIGI'S MANSION 3】get in the vaccum",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-18",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:03:49",
       "type": "直播",
       "status": "youtube",
@@ -7625,7 +7625,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "oSSeSivktnM",
