@@ -21,7 +21,7 @@
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
     "collection_status": "public_youtube_rechecked",
-    "collection_note": "已重新读取 YouTube 公开 Live 页面，当前识别 448 条公开记录，另含首播校正记录。日期优先采用 YouTube 视频详情页，限流记录使用视频 ID 交叉索引核对。",
+    "collection_note": "已重新读取 YouTube 公开 Live 页面，日期优先采用 YouTube 视频详情页，限流记录使用视频 ID 交叉索引核对。",
     "last_imported_at": "2026-12-26T07:02:50.096Z"
   },
   "streams": [
@@ -7084,10 +7084,10 @@
     {
       "id": "Q0a4WivJ_3c",
       "title": "[RESIDENT EVIL: 2] D-Did you hear that..?",
-      "scheduled_start": null,
+      "scheduled_start": "2021-04-07",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "5:13:48",
       "type": "直播",
       "status": "youtube",
@@ -7100,7 +7100,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
     },
     {
       "id": "gGmE3SJiJaI",
