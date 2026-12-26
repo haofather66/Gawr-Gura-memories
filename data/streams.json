@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "Gawr Gura Memories",
+    "description": "Gawr Gura 的历史直播、回放、切片和二创档案。",
+    "primary_channel": "https://www.youtube.com/@GawrGura",
+    "activity_boundary": "以 YouTube 频道可确认的第一场直播到最后一场直播为主，删档和会限记录单独标注。",
+    "clip_window": {
+      "before_days": 7,
+      "after_days": 30
+    },
+    "fanwork_tags": ["#gawrt"],
+    "replay_search_keywords": [
+      "gura会限",
+      "gura删档歌回",
+      "gura歌回",
+      "Gura 会限",
+      "Gura 会员限定",
+      "Gawr Gura archive"
+    ]
+  },
+  "streams": [],
+  "works": []
+}

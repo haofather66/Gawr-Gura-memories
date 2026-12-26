@@ -1,0 +1,148 @@
+const DATA_URL = "data/streams.json";
+
+const state = {
+  data: { meta: {}, streams: [], works: [] },
+  query: "",
+  status: "all",
+  sort: "desc",
+};
+
+const $ = (selector) => document.querySelector(selector);
+
+function escapeHtml(value = "") {
+  return String(value).replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;",
+  }[char]));
+}
+
+function formatDate(value, includeTime = false) {
+  if (!value) return "时间待确认";
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return value;
+  return new Intl.DateTimeFormat("zh-CN", includeTime
+    ? { timeZone: "UTC", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }
+    : { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" }).format(date);
+}
+
+function statusLabel(stream) {
+  const status = stream.status || "pending";
+  if (status === "confirmed") return ["已确认", ""];
+  if (status === "youtube") return ["YouTube 可观看", ""];
+  if (status === "bilibili") return ["Bilibili 已找回", "bilibili"];
+  if (["deleted", "member_only", "private"].includes(status)) return ["删档 / 会限", "deleted"];
+  return ["待确认", "pending"];
+}
+
+function statusMatches(stream, filter) {
+  if (filter === "all") return true;
+  if (filter === "deleted") return ["deleted", "member_only", "private"].includes(stream.status);
+  if (filter === "pending") return !stream.status || stream.status === "pending";
+  if (filter === "bilibili") return Boolean(stream.sources?.some((source) => source.platform === "bilibili" && source.url));
+  return stream.status === filter;
+}
+
+function streamMatches(stream) {
+  const haystack = [stream.title, stream.notes, stream.type, ...(stream.tags || [])].join(" ").toLowerCase();
+  return haystack.includes(state.query.toLowerCase()) && statusMatches(stream, state.status);
+}
+
+function renderStats() {
+  const streams = state.data.streams;
+  const works = state.data.works || [];
+  const replayCount = streams.filter((stream) => stream.sources?.some((source) => source.url)).length;
+  const pendingCount = streams.filter((stream) => !stream.status || stream.status === "pending").length;
+  const confirmedCount = streams.filter((stream) => ["confirmed", "youtube", "bilibili"].includes(stream.status)).length;
+  const total = streams.length;
+  $("#stat-streams").textContent = total;
+  $("#stat-replays").textContent = replayCount;
+  $("#stat-pending").textContent = pendingCount;
+  $("#stat-works").textContent = works.length;
+  $("#progress-label").textContent = `${confirmedCount} / ${total}`;
+  $("#progress-fill").style.width = total ? `${Math.round((confirmedCount / total) * 100)}%` : "0%";
+  $("#archive-status").textContent = total ? `${confirmedCount} 场已确认` : "准备收录";
+  $("#archive-subtitle").textContent = total ? `${pendingCount} 场仍需补充来源。` : "先建立直播主索引，再逐场补齐回放。";
+  $("#data-note").textContent = total
+    ? `当前收录 ${total} 场直播，二创与切片 ${works.length} 条。`
+    : "暂无直播数据。将数据写入 data/streams.json 后，页面会自动渲染。";
+}
+
+function renderStreams() {
+  const list = $("#stream-list");
+  const streams = state.data.streams.filter(streamMatches).sort((a, b) => {
+    const aTime = new Date(a.actual_start || a.scheduled_start || 0).getTime();
+    const bTime = new Date(b.actual_start || b.scheduled_start || 0).getTime();
+    return state.sort === "asc" ? aTime - bTime : bTime - aTime;
+  });
+  if (!streams.length) {
+    list.innerHTML = `<div class="empty-state"><strong>${state.data.streams.length ? "没有符合条件的直播" : "直播档案正在建立"}</strong><p>${state.data.streams.length ? "换一个关键词或筛选条件试试。" : "把已确认的直播写入 data/streams.json，这里会自动显示。"}</p></div>`;
+    return;
+  }
+  list.innerHTML = streams.map((stream) => {
+    const [label, className] = statusLabel(stream);
+    const replayCount = (stream.sources || []).filter((source) => source.url).length;
+    return `<article class="stream-card" data-id="${escapeHtml(stream.id)}">
+      <div class="stream-date">${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start))}<small>${escapeHtml(stream.type || "直播")}</small></div>
+      <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span><span>${replayCount} 个回放来源</span>${stream.notes ? `<span>${escapeHtml(stream.notes)}</span>` : ""}</div></div>
+      <span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>
+    </article>`;
+  }).join("");
+  list.querySelectorAll(".stream-card").forEach((card) => card.addEventListener("click", () => openStream(card.dataset.id)));
+}
+
+function renderTimeline() {
+  const list = $("#timeline-list");
+  const streams = [...state.data.streams].sort((a, b) => new Date(a.actual_start || a.scheduled_start || 0) - new Date(b.actual_start || b.scheduled_start || 0));
+  if (!streams.length) {
+    list.innerHTML = `<div class="empty-state"><strong>时间线还没有事件</strong><p>直播资料加入后，直播事件会按时间出现在这里。</p></div>`;
+    return;
+  }
+  list.innerHTML = streams.map((stream) => `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start))}</div><div class="timeline-body"><span class="timeline-dot"></span><h3>${escapeHtml(stream.title || "未命名直播")}</h3><p>${escapeHtml(stream.type || "直播")} · ${escapeHtml((statusLabel(stream)[0]))}</p></div></article>`).join("");
+}
+
+function renderWorks() {
+  const list = $("#works-list");
+  const works = state.data.works || [];
+  if (!works.length) {
+    list.innerHTML = `<div class="empty-state"><strong>二创和切片将在直播档案后加入</strong><p>二创图片使用 #gawrt，切片优先保留每场播放量较高的作品。</p></div>`;
+    return;
+  }
+  list.innerHTML = works.map((work) => `<article class="work-card"><span class="work-type">${escapeHtml(work.type || "FAN WORK")}</span><h3>${escapeHtml(work.title || "未命名作品")}</h3><p>${escapeHtml(work.creator || "作者待确认")} · ${escapeHtml(formatDate(work.published_at))}</p></article>`).join("");
+}
+
+function openStream(id) {
+  const stream = state.data.streams.find((item) => item.id === id);
+  if (!stream) return;
+  const [label, className] = statusLabel(stream);
+  const sources = (stream.sources || []).filter((source) => source.url);
+  $("#dialog-content").innerHTML = `<p class="dialog-kicker">STREAM EVENT</p><h2 class="dialog-title">${escapeHtml(stream.title || "未命名直播")}</h2><div class="dialog-grid"><div class="dialog-field"><span>开始时间</span><strong>${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start, true))}</strong></div><div class="dialog-field"><span>结束时间</span><strong>${escapeHtml(formatDate(stream.actual_end, true))}</strong></div><div class="dialog-field"><span>状态</span><strong class="${className}">${escapeHtml(label)}</strong></div><div class="dialog-field"><span>时长</span><strong>${escapeHtml(stream.duration || "待确认")}</strong></div></div><div class="dialog-links">${sources.length ? sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.platform || "打开来源")} ↗</a>`).join("") : `<span class="muted">暂无可用回放链接</span>`}</div>${stream.notes ? `<p class="muted" style="margin:20px 0 0;font-size:13px">${escapeHtml(stream.notes)}</p>` : ""}`;
+  $("#stream-dialog").showModal();
+}
+
+function bindNavigation() {
+  document.querySelectorAll("[data-view-link]").forEach((link) => link.addEventListener("click", () => {
+    document.querySelectorAll("[data-view-link]").forEach((item) => item.classList.toggle("active", item === link));
+  }));
+  $("#stream-search").addEventListener("input", (event) => { state.query = event.target.value.trim(); renderStreams(); });
+  $("#stream-status").addEventListener("change", (event) => { state.status = event.target.value; renderStreams(); });
+  $("#stream-sort").addEventListener("change", (event) => { state.sort = event.target.value; renderStreams(); });
+  $("#dialog-close").addEventListener("click", () => $("#stream-dialog").close());
+  $("#stream-dialog").addEventListener("click", (event) => { if (event.target === $("#stream-dialog")) $("#stream-dialog").close(); });
+}
+
+async function loadData() {
+  try {
+    const response = await fetch(DATA_URL, { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    state.data = await response.json();
+  } catch (error) {
+    $("#data-note").textContent = "数据文件暂时无法读取。请确认 data/streams.json 存在。";
+    console.error(error);
+  }
+  renderStats();
+  renderStreams();
+  renderTimeline();
+  renderWorks();
+}
+
+bindNavigation();
+loadData();
