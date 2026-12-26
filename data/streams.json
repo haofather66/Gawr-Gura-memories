@@ -3,7 +3,7 @@
     "title": "Gawr Gura Memories",
     "description": "Gawr Gura 的历史直播、回放、切片和二创档案。",
     "primary_channel": "https://www.youtube.com/@GawrGura",
-    "activity_boundary": "以 YouTube 频道可确认的第一场直播到最后一场直播为主，删档和会限记录单独标注。",
+    "activity_boundary": "从 2020-09-13 首场公开直播到 2025-04-30 最后一场已识别直播，删档和会限记录单独标注。",
     "clip_window": {
       "before_days": 7,
       "after_days": 30
@@ -21,8 +21,8 @@
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
     "collection_status": "seeded_visible_live_page",
-    "collection_note": "已导入 YouTube 公开 Live 页面 358 条记录，其中 44 条需要补充准确日期。完整历史还需要人工核对删档、会限和 Bilibili 回放。",
-    "last_imported_at": "2026-12-26T03:24:45.667Z"
+    "collection_note": "已导入 YouTube 公开 Live 页面 359 条记录，其中 44 条需要补充准确日期。首场直播已校正为 2020-09-13，完整历史还需要继续核对删档、会限和 Bilibili 回放。",
+    "last_imported_at": "2026-12-26T06:49:37.676Z"
   },
   "streams": [
     {
@@ -7542,6 +7542,27 @@
         }
       ],
       "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "dBK0gKW61NU",
+      "title": "[DEBUT STREAM] SHAAAAAARK #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-13",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "53:20",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 6202824,
+      "thumbnail": "https://i.ytimg.com/vi/dBK0gKW61NU/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dBK0gKW61NU",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "Gawr Gura 首场公开直播，日期已由公开视频资料核对为 2020-09-13。"
     }
   ],
   "works": []
