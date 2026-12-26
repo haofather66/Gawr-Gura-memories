@@ -8260,10 +8260,10 @@
     {
       "id": "LVmhc1vsDEs",
       "title": "[MINECRAFT] Workin on my house",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-31",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:13:54",
       "type": "直播",
       "status": "youtube",
@@ -8276,15 +8276,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "xIMtb0QVhUY",
       "title": "[MINECRAFT] Let's AFK [I GOT THE FORK]",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-28",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:29:56",
       "type": "直播",
       "status": "youtube",
@@ -8297,15 +8297,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Im33aBeSyf0",
       "title": "[MINECRAFT] Comfy Cozy Minecraft",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-27",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:35:21",
       "type": "直播",
       "status": "youtube",
@@ -8318,15 +8318,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "pc9ptF7A5ec",
       "title": "[MINECRAFT] TRIDENT FARM COMPLETION BABY",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-25",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:06:08",
       "type": "直播",
       "status": "youtube",
@@ -8339,15 +8339,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "xOGu6Jcl7vs",
       "title": "[COOKIE BAKING] Masterbaker!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-24",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:10:53",
       "type": "直播",
       "status": "youtube",
@@ -8360,15 +8360,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "XyZZOGO4KqY",
       "title": "[MINECRAFT] TRIDENT FARM",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-21",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:11:29",
       "type": "直播",
       "status": "youtube",
@@ -8381,7 +8381,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "r_kg-SjUS_I",
