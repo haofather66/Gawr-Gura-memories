@@ -1,4 +1,5 @@
 const DATA_URL = "data/streams.json";
+const EMBEDDED_DATA = window.__GURA_ARCHIVE_DATA__ || null;
 
 const state = {
   data: { meta: {}, streams: [], works: [] },
@@ -133,9 +134,13 @@ function bindNavigation() {
 
 async function loadData() {
   try {
-    const response = await fetch(DATA_URL, { cache: "no-store" });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    state.data = await response.json();
+    if (EMBEDDED_DATA) {
+      state.data = EMBEDDED_DATA;
+    } else {
+      const response = await fetch(DATA_URL, { cache: "no-store" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      state.data = await response.json();
+    }
   } catch (error) {
     $("#data-note").textContent = "数据文件暂时无法读取。请确认 data/streams.json 存在。";
     console.error(error);
