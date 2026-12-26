@@ -8764,10 +8764,10 @@
     {
       "id": "pvck6LiHk1A",
       "title": "[PORTAL 2] COMMENCE BRAINCELL RUB!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-29",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:57:03",
       "type": "直播",
       "status": "youtube",
@@ -8780,15 +8780,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "ey23zk5lfkM",
       "title": "[ASK GURA] Super chat, Let's catch up!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-27",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:34:55",
       "type": "直播",
       "status": "youtube",
@@ -8801,15 +8801,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Ru_CsPotDOE",
       "title": "[MINECRAFT] Let's build a Creeper Farm!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-26",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:03:22",
       "type": "直播",
       "status": "youtube",
@@ -8822,15 +8822,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "YQAcWQ8mlUQ",
       "title": "[SOMA] DEEP SEA SHARK",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-25",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:09:21",
       "type": "直播",
       "status": "youtube",
@@ -8843,15 +8843,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "iJQYVRQZsWM",
       "title": "[DONT STARVE TOGETHER] BUT I'm.. hungry",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-22",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:33:12",
       "type": "直播",
       "status": "youtube",
@@ -8864,15 +8864,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "7VTwCQCxFxM",
       "title": "[SUPERLIMINAL] Time for brain exercise",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-22",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:03:13",
       "type": "直播",
       "status": "youtube",
@@ -8885,7 +8885,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "bJjNnsWK_4U",
