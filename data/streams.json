@@ -8386,10 +8386,10 @@
     {
       "id": "r_kg-SjUS_I",
       "title": "[MINECRAFT] HAPPY HOLODAYS!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-19",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:28:29",
       "type": "直播",
       "status": "youtube",
@@ -8402,15 +8402,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "yUvzT_Fr_Qw",
       "title": "[DEAD BY DAYLIGHT] I am going to eat you.",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-18",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:12:24",
       "type": "直播",
       "status": "youtube",
@@ -8423,15 +8423,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "7SqxlCWB-AA",
       "title": "[BLAZING SAILS] CAPTAIN!!! LOOK!!!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-17",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:13:59",
       "type": "直播",
       "status": "youtube",
@@ -8444,15 +8444,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "ULl8ST69598",
       "title": "[PORTAL 2] Portal 2 with Ina!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-16",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:08:35",
       "type": "直播",
       "status": "youtube",
@@ -8465,15 +8465,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "tQcV9eEH7fk",
       "title": "[MINECRAFT] I Want A Trident!!!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-14",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:43:27",
       "type": "直播",
       "status": "youtube",
@@ -8486,15 +8486,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "FUe8Fuhfisc",
       "title": "[PASSPARTOUT] Still hungry, still artist.",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-13",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:08:59",
       "type": "直播",
       "status": "youtube",
@@ -8507,7 +8507,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "4BNOrF7Y3eQ",
