@@ -8512,10 +8512,10 @@
     {
       "id": "4BNOrF7Y3eQ",
       "title": "[MOVIE WATCH-ALONG: DIE HARD] Holly Jolly Hot Blazing Action",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-13",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:34:30",
       "type": "直播",
       "status": "youtube",
@@ -8528,15 +8528,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "E7CRmvzB7l4",
       "title": "[MINECRAFT] Comfy Interior Decorating",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-12",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:18:17",
       "type": "直播",
       "status": "youtube",
@@ -8549,15 +8549,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "HV7bmb6GOiQ",
       "title": "[Mario Kart 8DX] ZOOOOOOMBA ZOOM",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-11",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:02:45",
       "type": "直播",
       "status": "youtube",
@@ -8570,15 +8570,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "hUAd3O5NkwA",
       "title": "[SSBU] PRACTICE MAKES PROGRESS!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-11",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:59:35",
       "type": "直播",
       "status": "youtube",
@@ -8591,15 +8591,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "bwB5dfHnK_M",
       "title": "[SOMA] To the ARK we go!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-10",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:41:07",
       "type": "直播",
       "status": "youtube",
@@ -8612,15 +8612,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "lOoEMQBAcEg",
       "title": "[MINECRAFT] Fancy some Minecraft, bud?",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-09",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:30:38",
       "type": "直播",
       "status": "youtube",
@@ -8633,7 +8633,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "-3pzq5ytMko",
