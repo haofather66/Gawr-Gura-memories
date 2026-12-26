@@ -7252,10 +7252,10 @@
     {
       "id": "ChVf67Gcz34",
       "title": "[TERRARIA] BOSS BATTLE",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-19",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "5:35:53",
       "type": "直播",
       "status": "youtube",
@@ -7268,15 +7268,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "3phaXN_FjiE",
       "title": "[DUOLINGO] Let's learn Japanese!",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-16",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:43:49",
       "type": "直播",
       "status": "youtube",
@@ -7289,15 +7289,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Jpeu86Cg5-U",
       "title": "THE VOID CONSUMES ALL",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-14",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:32:11",
       "type": "直播",
       "status": "youtube",
@@ -7310,15 +7310,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "m5wfUscXJOw",
       "title": "Reacting to my Debut Stream.",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-14",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:28:17",
       "type": "直播",
       "status": "youtube",
@@ -7331,15 +7331,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "ouOSumKRFto",
       "title": "[DONT STARVE TOGETHER]  + ANNOUNCEMENTS!!",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-13",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:26:00",
       "type": "直播",
       "status": "youtube",
@@ -7352,15 +7352,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Qi0_XJGxmhc",
       "title": "[TERRARIA] My Meaty Yo-yo",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-11",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:48:54",
       "type": "直播",
       "status": "youtube",
@@ -7373,7 +7373,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "95A5EwWke9E",
