@@ -8638,10 +8638,10 @@
     {
       "id": "-3pzq5ytMko",
       "title": "[APEX] WE ARE APEX",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-09",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:10:01",
       "type": "直播",
       "status": "youtube",
@@ -8654,15 +8654,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "4OqdMmdmAlg",
       "title": "[RING FIT ADVENTURE] YOGA EPISODE",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-06",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:17:15",
       "type": "直播",
       "status": "youtube",
@@ -8675,15 +8675,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "GrocXhe9W1s",
       "title": "[RING FIT ADVENTURE] LETS SWEAT",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-06",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:20:32",
       "type": "直播",
       "status": "youtube",
@@ -8696,15 +8696,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "xvIOa3lafmk",
       "title": "[PORTAL 2] BRAINCELL SMASH",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-05",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:35:15",
       "type": "直播",
       "status": "youtube",
@@ -8717,15 +8717,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "VvRUkuw7j4U",
       "title": "[TAIKO NO TATSUJIN: RHYTHMIC ADVENTURE PACK] DON DON DON",
-      "scheduled_start": null,
+      "scheduled_start": "2020-12-04",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:51:54",
       "type": "直播",
       "status": "youtube",
@@ -8738,15 +8738,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "zTpDbwyt5Gw",
       "title": "[SUPERLIMINAL] Bow to my big brain",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-30",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:18:50",
       "type": "直播",
       "status": "youtube",
@@ -8759,7 +8759,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "pvck6LiHk1A",
