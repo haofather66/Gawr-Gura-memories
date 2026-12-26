@@ -9016,10 +9016,10 @@
     {
       "id": "oU2V7KHBj5I",
       "title": "[PHASMOPHOBIA] IM GOIN IN SOLO #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-11",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:33:56",
       "type": "直播",
       "status": "youtube",
@@ -9032,15 +9032,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "ydkLps8LXzo",
       "title": "[AMONG US] BODY? DOKO?",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-09",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:07:27",
       "type": "直播",
       "status": "youtube",
@@ -9053,15 +9053,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "EBIn-P0bgNY",
       "title": "[A WAY OUT] WE'RE COMING FOR YOU HARVEY",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-08",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:34:03",
       "type": "直播",
       "status": "youtube",
@@ -9074,15 +9074,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "4ejfLJKUasw",
       "title": "[PHASMOPHOBIA] SURPRISE GHOST HUNT!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-06",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:38:50",
       "type": "直播",
       "status": "youtube",
@@ -9095,15 +9095,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "QEk3MsGsL4o",
       "title": "[PROTEIN FOR MUSCLE] BROTEIN #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-06",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:03:26",
       "type": "直播",
       "status": "youtube",
@@ -9116,15 +9116,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "59ZVfIubzn0",
       "title": "[A WAY OUT] PRISON BREAK!",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-05",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:01:57",
       "type": "直播",
       "status": "youtube",
@@ -9137,7 +9137,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "hsRdNVPlYCE",
