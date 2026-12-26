@@ -3,7 +3,7 @@
     "title": "Gawr Gura Memories",
     "description": "Gawr Gura 的历史直播、回放、切片和二创档案。",
     "primary_channel": "https://www.youtube.com/@GawrGura",
-    "activity_boundary": "从 2020-09-13 首场公开直播到 2025-04-30 最后一场已识别直播，删档和会限记录单独标注。",
+    "activity_boundary": "从 2020-09-13 首场公开直播到 2025-04-30 最后一场已识别公开直播。删档和会限另行整理。",
     "clip_window": {
       "before_days": 7,
       "after_days": 30
@@ -20,9 +20,9 @@
       "Gawr Gura archive"
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
-    "collection_status": "seeded_visible_live_page",
-    "collection_note": "已导入 YouTube 公开 Live 页面 359 条记录，其中 44 条需要补充准确日期。首场直播已校正为 2020-09-13，完整历史还需要继续核对删档、会限和 Bilibili 回放。",
-    "last_imported_at": "2026-12-26T06:49:37.676Z"
+    "collection_status": "public_youtube_rechecked",
+    "collection_note": "已重新读取 YouTube 公开 Live 页面，当前识别 448 条公开记录，另含首播校正记录。已核实日期保留在档案中，新增或被 YouTube 限流的记录暂标为日期待核实。删档和会限不计入公开直播清单。",
+    "last_imported_at": "2026-12-26T07:02:50.096Z"
   },
   "streams": [
     {
@@ -35,7 +35,7 @@
       "duration": "26:19",
       "type": "直播",
       "status": "youtube",
-      "view_count": 2899425,
+      "view_count": 2899574,
       "thumbnail": "https://i.ytimg.com/vi/EAdh6m3E3UI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD4nTP5rHwkPdCfm0LU9lMqa4l8tg",
       "sources": [
         {
@@ -56,7 +56,7 @@
       "duration": "1:02:11",
       "type": "直播",
       "status": "youtube",
-      "view_count": 680471,
+      "view_count": 680483,
       "thumbnail": "https://i.ytimg.com/vi/D5XrQD2RkUw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCGkrR9RQO9IQ37XlVY_-0FBMujgw",
       "sources": [
         {
@@ -77,7 +77,7 @@
       "duration": "4:21:08",
       "type": "直播",
       "status": "youtube",
-      "view_count": 694617,
+      "view_count": 694621,
       "thumbnail": "https://i.ytimg.com/vi/kLF-1PndbXQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJIITFsfKQD2UTfR5FJ4fbQd03DA",
       "sources": [
         {
@@ -98,7 +98,7 @@
       "duration": "1:50:06",
       "type": "直播",
       "status": "youtube",
-      "view_count": 806811,
+      "view_count": 806817,
       "thumbnail": "https://i.ytimg.com/vi/ZP8E9WH71OU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB5nIHFBd0Wt0g1-Zq0pVQERDi58g",
       "sources": [
         {
@@ -119,7 +119,7 @@
       "duration": "49:07",
       "type": "直播",
       "status": "youtube",
-      "view_count": 949256,
+      "view_count": 949263,
       "thumbnail": "https://i.ytimg.com/vi/3pS6f3_veik/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC6vGQlHFXvAX_Xx3sliKUZDtCL0g",
       "sources": [
         {
@@ -140,7 +140,7 @@
       "duration": "8:48",
       "type": "直播",
       "status": "youtube",
-      "view_count": 3547339,
+      "view_count": 3547381,
       "thumbnail": "https://i.ytimg.com/vi/7WFg2wq10rw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDIIlV_OmgJlt6XiAAr4930okA16g",
       "sources": [
         {
@@ -161,7 +161,7 @@
       "duration": "2:55:11",
       "type": "直播",
       "status": "youtube",
-      "view_count": 622900,
+      "view_count": 622913,
       "thumbnail": "https://i.ytimg.com/vi/qgYK9k2KF7Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBqjwnYdKtJc85l_WAFjWujvWkcow",
       "sources": [
         {
@@ -182,7 +182,7 @@
       "duration": "4:17:43",
       "type": "直播",
       "status": "youtube",
-      "view_count": 368615,
+      "view_count": 368616,
       "thumbnail": "https://i.ytimg.com/vi/56JvXvA51ls/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBp6gEi0ZddDszxbRPTidCvNE-CnQ",
       "sources": [
         {
@@ -203,7 +203,7 @@
       "duration": "1:46:07",
       "type": "直播",
       "status": "youtube",
-      "view_count": 281590,
+      "view_count": 281591,
       "thumbnail": "https://i.ytimg.com/vi/iOK-8J6l_ak/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCrMll4qk9UFlCX3CMYv1d0AK8ynw",
       "sources": [
         {
@@ -224,7 +224,7 @@
       "duration": "4:31:09",
       "type": "直播",
       "status": "youtube",
-      "view_count": 346406,
+      "view_count": 346408,
       "thumbnail": "https://i.ytimg.com/vi/ALdqozsw3sw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAIKgOnmwwLfcukze5w3Wf0C9Md8A",
       "sources": [
         {
@@ -266,7 +266,7 @@
       "duration": "3:54:56",
       "type": "直播",
       "status": "youtube",
-      "view_count": 379628,
+      "view_count": 379629,
       "thumbnail": "https://i.ytimg.com/vi/qhTP_DIrSA8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCv_2MEhqVrmMm0-K2lxkNrmK9NNw",
       "sources": [
         {
@@ -287,7 +287,7 @@
       "duration": "3:41:56",
       "type": "直播",
       "status": "youtube",
-      "view_count": 536181,
+      "view_count": 536182,
       "thumbnail": "https://i.ytimg.com/vi/NhmiChHf56Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAkK1HaUFp8-srD51LjUzdmGujm7A",
       "sources": [
         {
@@ -329,7 +329,7 @@
       "duration": "1:23:00",
       "type": "直播",
       "status": "youtube",
-      "view_count": 565461,
+      "view_count": 565464,
       "thumbnail": "https://i.ytimg.com/vi/4y4Vgl5XDIE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDAa_5cVwCYqZN6GPH0AJ6KFoDyGA",
       "sources": [
         {
@@ -350,7 +350,7 @@
       "duration": "1:27:36",
       "type": "直播",
       "status": "youtube",
-      "view_count": 349453,
+      "view_count": 349455,
       "thumbnail": "https://i.ytimg.com/vi/jb2_MtMdWhk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB8Xjz7D6bRMkF42R0vhouqIEJv6Q",
       "sources": [
         {
@@ -371,7 +371,7 @@
       "duration": "2:53:31",
       "type": "直播",
       "status": "youtube",
-      "view_count": 437707,
+      "view_count": 437712,
       "thumbnail": "https://i.ytimg.com/vi/S1szHs0aIZU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCI-G_yhxVIsnj3JajcvWHV0bQxJQ",
       "sources": [
         {
@@ -392,7 +392,7 @@
       "duration": "2:21:05",
       "type": "直播",
       "status": "youtube",
-      "view_count": 433070,
+      "view_count": 433071,
       "thumbnail": "https://i.ytimg.com/vi/ChCNTVq739I/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBDV7iXbcOp3oNplbn_VDrCGlfuig",
       "sources": [
         {
@@ -413,7 +413,7 @@
       "duration": "5:02:15",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1026090,
+      "view_count": 1026096,
       "thumbnail": "https://i.ytimg.com/vi/kmLBOT9Sz3Y/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCH1IaNe8JKc9eH7j4v4pbL8I9rog",
       "sources": [
         {
@@ -455,7 +455,7 @@
       "duration": "2:03:27",
       "type": "直播",
       "status": "youtube",
-      "view_count": 593153,
+      "view_count": 593154,
       "thumbnail": "https://i.ytimg.com/vi/No6n9zCs_8A/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB6fV44WGgCa6w2uS6ttxjbvGXZLw",
       "sources": [
         {
@@ -476,7 +476,7 @@
       "duration": "1:18:18",
       "type": "直播",
       "status": "youtube",
-      "view_count": 602114,
+      "view_count": 602115,
       "thumbnail": "https://i.ytimg.com/vi/29UwCwTyOqc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD9erhKiUKgXoypti94htnOS9EdqQ",
       "sources": [
         {
@@ -497,7 +497,7 @@
       "duration": "1:47:34",
       "type": "直播",
       "status": "youtube",
-      "view_count": 184445,
+      "view_count": 184447,
       "thumbnail": "https://i.ytimg.com/vi/cIb5yHw4mvk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAG0hb1EUw6K4NRddasJCW8rAbifA",
       "sources": [
         {
@@ -518,7 +518,7 @@
       "duration": "4:38:29",
       "type": "直播",
       "status": "youtube",
-      "view_count": 332694,
+      "view_count": 332697,
       "thumbnail": "https://i.ytimg.com/vi/72SJQRQ7qi0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLANXlsw2d1bkACfP537S4HB2vvJ4Q",
       "sources": [
         {
@@ -560,7 +560,7 @@
       "duration": "3:29:29",
       "type": "直播",
       "status": "youtube",
-      "view_count": 501269,
+      "view_count": 501272,
       "thumbnail": "https://i.ytimg.com/vi/PJtapc2_7ok/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDBLV6kgRaC9ZB__lOGfLWSqiIDkw",
       "sources": [
         {
@@ -623,7 +623,7 @@
       "duration": "5:40:53",
       "type": "直播",
       "status": "youtube",
-      "view_count": 513252,
+      "view_count": 513253,
       "thumbnail": "https://i.ytimg.com/vi/eyIubrMru0s/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJ-PCDvdzDOMZA956VeXhV5hYt3g",
       "sources": [
         {
@@ -644,7 +644,7 @@
       "duration": "4:40:16",
       "type": "直播",
       "status": "youtube",
-      "view_count": 401146,
+      "view_count": 401147,
       "thumbnail": "https://i.ytimg.com/vi/1irUIiD3z80/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCxmOAvjRHGRzidJ0L7pKZscB8bHQ",
       "sources": [
         {
@@ -665,8 +665,8 @@
       "duration": "3:17:20",
       "type": "直播",
       "status": "youtube",
-      "view_count": 485462,
-      "thumbnail": "https://i.ytimg.com/vi/JUvdnKuBMDQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDlK1kpQHw5B9gO5ISJlpWUZeLlpQ",
+      "view_count": 485464,
+      "thumbnail": "https://i.ytimg.com/vi/JUvdnKuBMDQ/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLA6Teptkt460fYHacY9Otz3eEn5zg",
       "sources": [
         {
           "platform": "youtube",
@@ -686,8 +686,8 @@
       "duration": "44:29",
       "type": "直播",
       "status": "youtube",
-      "view_count": 710500,
-      "thumbnail": "https://i.ytimg.com/vi/uIloWxQ3Rpo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAfiz4obbvn2dVKwGH8UDVqkIeRKA",
+      "view_count": 710508,
+      "thumbnail": "https://i.ytimg.com/vi/uIloWxQ3Rpo/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAMvjasKZxGo5hhUA-0ZFlqtlkBMg",
       "sources": [
         {
           "platform": "youtube",
@@ -707,8 +707,8 @@
       "duration": "2:19:55",
       "type": "直播",
       "status": "youtube",
-      "view_count": 384364,
-      "thumbnail": "https://i.ytimg.com/vi/SDMWdI6bazo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLANMtZGOzvfNOH9qORJDmHz4DPqwQ",
+      "view_count": 384366,
+      "thumbnail": "https://i.ytimg.com/vi/SDMWdI6bazo/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCUwNXGJG3gogoOydR2ks5uEItnqg",
       "sources": [
         {
           "platform": "youtube",
@@ -728,8 +728,8 @@
       "duration": "1:52:28",
       "type": "直播",
       "status": "youtube",
-      "view_count": 291204,
-      "thumbnail": "https://i.ytimg.com/vi/jhdi8QEtvdY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCTFjM9UerzstwkvLVikQp74bbedQ",
+      "view_count": 291205,
+      "thumbnail": "https://i.ytimg.com/vi/jhdi8QEtvdY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAGxmaTJ6xBNmEwqvvoDsVPVo-V3Q",
       "sources": [
         {
           "platform": "youtube",
@@ -750,7 +750,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 367092,
-      "thumbnail": "https://i.ytimg.com/vi/_tyyyLvXVaY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLArpr6My45j_SKrxdiEwVRnxKhJiA",
+      "thumbnail": "https://i.ytimg.com/vi/_tyyyLvXVaY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD0vKumun9Q5EMz1uoKkdO2UHrbYg",
       "sources": [
         {
           "platform": "youtube",
@@ -770,8 +770,8 @@
       "duration": "2:28:30",
       "type": "直播",
       "status": "youtube",
-      "view_count": 434578,
-      "thumbnail": "https://i.ytimg.com/vi/nUYz6DF_ick/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD1QnuVZVBCu7I6ax8JPEfpy9AFTA",
+      "view_count": 434580,
+      "thumbnail": "https://i.ytimg.com/vi/nUYz6DF_ick/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDDSDVtBvtJOz5o_17gCRqQtHNPXQ",
       "sources": [
         {
           "platform": "youtube",
@@ -791,8 +791,8 @@
       "duration": "2:24:47",
       "type": "直播",
       "status": "youtube",
-      "view_count": 457961,
-      "thumbnail": "https://i.ytimg.com/vi/OqmfjW1fqfw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjc3xThY2Bz6FM86lBngP0Hkns8w",
+      "view_count": 457963,
+      "thumbnail": "https://i.ytimg.com/vi/OqmfjW1fqfw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD0t-w18iM8bs5hn-_nRLPim_C9EQ",
       "sources": [
         {
           "platform": "youtube",
@@ -812,8 +812,8 @@
       "duration": "1:18:22",
       "type": "直播",
       "status": "youtube",
-      "view_count": 353597,
-      "thumbnail": "https://i.ytimg.com/vi/09BAuOlOans/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCXA32U3i9Cbt1361NmhcMAVKa-mA",
+      "view_count": 353600,
+      "thumbnail": "https://i.ytimg.com/vi/09BAuOlOans/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAraJV-tEBhUNAUMYgVzvlNF1EZ1A",
       "sources": [
         {
           "platform": "youtube",
@@ -833,8 +833,8 @@
       "duration": "4:12:22",
       "type": "直播",
       "status": "youtube",
-      "view_count": 493936,
-      "thumbnail": "https://i.ytimg.com/vi/z1-fnkrs5Rk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBVdv9TmuW1NBMf6FUYlXTgk60KVA",
+      "view_count": 493937,
+      "thumbnail": "https://i.ytimg.com/vi/z1-fnkrs5Rk/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLA-SDdxiU85d1knV_Usdmec2NN9mw",
       "sources": [
         {
           "platform": "youtube",
@@ -854,8 +854,8 @@
       "duration": "4:43:35",
       "type": "直播",
       "status": "youtube",
-      "view_count": 782287,
-      "thumbnail": "https://i.ytimg.com/vi/MCH5VHtF1bY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA7xxeh0YjkLi7VMZOI6gkdGT-nPg",
+      "view_count": 782292,
+      "thumbnail": "https://i.ytimg.com/vi/MCH5VHtF1bY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCFmrI3r0bBFzmb4Nq2Ms5uuelZcA",
       "sources": [
         {
           "platform": "youtube",
@@ -875,8 +875,8 @@
       "duration": "4:47:46",
       "type": "直播",
       "status": "youtube",
-      "view_count": 513903,
-      "thumbnail": "https://i.ytimg.com/vi/8wKHHONbWW8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBberbIoFLlO0tu1zA-2QUJewL18w",
+      "view_count": 513905,
+      "thumbnail": "https://i.ytimg.com/vi/8wKHHONbWW8/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLClrYHW_ljN6DmkFMqcU4X9afrKZQ",
       "sources": [
         {
           "platform": "youtube",
@@ -896,8 +896,8 @@
       "duration": "2:25:44",
       "type": "直播",
       "status": "youtube",
-      "view_count": 478278,
-      "thumbnail": "https://i.ytimg.com/vi/LPSY8NOz4LE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAgKdQab6FttguaUxmSIxRM4KSTbg",
+      "view_count": 478279,
+      "thumbnail": "https://i.ytimg.com/vi/LPSY8NOz4LE/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLB0_VugJBacwiNy4ymTDMIUn7MmcA",
       "sources": [
         {
           "platform": "youtube",
@@ -917,8 +917,8 @@
       "duration": "3:37:42",
       "type": "直播",
       "status": "youtube",
-      "view_count": 584925,
-      "thumbnail": "https://i.ytimg.com/vi/NuNkFhobZp8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD-1oyUlz3sZT2yR5MVqVhbaUpZsw",
+      "view_count": 584926,
+      "thumbnail": "https://i.ytimg.com/vi/NuNkFhobZp8/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBqglBxuOO4jTa8x57JDuNeHUi8ng",
       "sources": [
         {
           "platform": "youtube",
@@ -938,8 +938,8 @@
       "duration": "4:15:16",
       "type": "直播",
       "status": "youtube",
-      "view_count": 679020,
-      "thumbnail": "https://i.ytimg.com/vi/b8g0HWn-Zas/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD9_0_aPqKk_MxnXII6n__rTlhGkw",
+      "view_count": 679021,
+      "thumbnail": "https://i.ytimg.com/vi/b8g0HWn-Zas/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCBgfVdst0p8pCQxRVCMGkzAqU7XQ",
       "sources": [
         {
           "platform": "youtube",
@@ -959,8 +959,8 @@
       "duration": "4:39:12",
       "type": "直播",
       "status": "youtube",
-      "view_count": 959213,
-      "thumbnail": "https://i.ytimg.com/vi/J4mM_rgkT4Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAw4sle-6_RWPc1DVv7K7AF8ci_9Q",
+      "view_count": 959219,
+      "thumbnail": "https://i.ytimg.com/vi/J4mM_rgkT4Q/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCcPOl4d-_lf9-vIRF2JDX8C2vZJQ",
       "sources": [
         {
           "platform": "youtube",
@@ -981,7 +981,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 624785,
-      "thumbnail": "https://i.ytimg.com/vi/wsKENZOuG5k/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAX-o5e6LMJ9cXGM8LUFZKWcNlgHQ",
+      "thumbnail": "https://i.ytimg.com/vi/wsKENZOuG5k/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBcFS0cUxIbd07kMYofo3iwS_UWzQ",
       "sources": [
         {
           "platform": "youtube",
@@ -1001,8 +1001,8 @@
       "duration": "4:37:13",
       "type": "直播",
       "status": "youtube",
-      "view_count": 770940,
-      "thumbnail": "https://i.ytimg.com/vi/oECSHqzxQSc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA0fVPD3zZpKXDOtlkz0mEB3358Qw",
+      "view_count": 770945,
+      "thumbnail": "https://i.ytimg.com/vi/oECSHqzxQSc/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLC26-EvVhSyrsqKFi14s9QhnsNCEw",
       "sources": [
         {
           "platform": "youtube",
@@ -1022,8 +1022,8 @@
       "duration": "3:41:28",
       "type": "直播",
       "status": "youtube",
-      "view_count": 852492,
-      "thumbnail": "https://i.ytimg.com/vi/_sFXU_o5C4Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCgyYk02XmomaeRKhypyZUWbWYm0A",
+      "view_count": 852494,
+      "thumbnail": "https://i.ytimg.com/vi/_sFXU_o5C4Q/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDwNqdvcHg_3CXF5Rpk7Xyfp4iZew",
       "sources": [
         {
           "platform": "youtube",
@@ -1043,8 +1043,8 @@
       "duration": "1:14:57",
       "type": "直播",
       "status": "youtube",
-      "view_count": 587678,
-      "thumbnail": "https://i.ytimg.com/vi/Eg1I7rOfU2A/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB3mTx_j0KNYQh9fpEept5_fmY-ng",
+      "view_count": 587680,
+      "thumbnail": "https://i.ytimg.com/vi/Eg1I7rOfU2A/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDPQgAE4J9tjDWjr1yzPlD4ral-vw",
       "sources": [
         {
           "platform": "youtube",
@@ -1064,8 +1064,8 @@
       "duration": "1:04:26",
       "type": "直播",
       "status": "youtube",
-      "view_count": 649890,
-      "thumbnail": "https://i.ytimg.com/vi/VDE9T4iSL5Y/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDAs827TOPo5p-JTmqbfix4qO_Q4Q",
+      "view_count": 649896,
+      "thumbnail": "https://i.ytimg.com/vi/VDE9T4iSL5Y/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBI7z_KMzTEGxAlD32rBibDO_Adyg",
       "sources": [
         {
           "platform": "youtube",
@@ -1085,8 +1085,8 @@
       "duration": "49:01",
       "type": "直播",
       "status": "youtube",
-      "view_count": 303456,
-      "thumbnail": "https://i.ytimg.com/vi/qJPAdRcvQA0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCKybS1VLRGUXF4ZqNu0rKN_8X4AQ",
+      "view_count": 303457,
+      "thumbnail": "https://i.ytimg.com/vi/qJPAdRcvQA0/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAOR1IUchTkJvhAQJnppoPs1bxsUw",
       "sources": [
         {
           "platform": "youtube",
@@ -1106,8 +1106,8 @@
       "duration": "1:00:24",
       "type": "直播",
       "status": "youtube",
-      "view_count": 559783,
-      "thumbnail": "https://i.ytimg.com/vi/aPS85patDaQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDLz4M2mBaIQCefmgVT4YbKv3g0uA",
+      "view_count": 559785,
+      "thumbnail": "https://i.ytimg.com/vi/aPS85patDaQ/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLC5hksIDlNGxRLY1aHRqApTDkRlLg",
       "sources": [
         {
           "platform": "youtube",
@@ -1128,7 +1128,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 436271,
-      "thumbnail": "https://i.ytimg.com/vi/4ssxbuXp9rQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCS-vHkzlQQcqDxWKKCm8ihRUqeTA",
+      "thumbnail": "https://i.ytimg.com/vi/4ssxbuXp9rQ/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBviGi3WqOD7KFMtTF4sU1AOeNBqg",
       "sources": [
         {
           "platform": "youtube",
@@ -1149,7 +1149,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 370425,
-      "thumbnail": "https://i.ytimg.com/vi/YDE376Lqjn8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDAsRNW_7VMW0BK8mc7j2q9sBKMqA",
+      "thumbnail": "https://i.ytimg.com/vi/YDE376Lqjn8/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBnPhg6o_DRzmKOQfkWIIuBF8QrDg",
       "sources": [
         {
           "platform": "youtube",
@@ -1170,7 +1170,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 336120,
-      "thumbnail": "https://i.ytimg.com/vi/GmMWKmxtm2A/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDZTzDO20gOj5XD_yjck552waxd4g",
+      "thumbnail": "https://i.ytimg.com/vi/GmMWKmxtm2A/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAeY1Nf1vA34PCXtB2yXQcX_t-kKA",
       "sources": [
         {
           "platform": "youtube",
@@ -1191,7 +1191,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 239943,
-      "thumbnail": "https://i.ytimg.com/vi/261ufBcGewA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC2OLPF2HuWhaO0g0-rjjwUQZaMng",
+      "thumbnail": "https://i.ytimg.com/vi/261ufBcGewA/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD7p8C3ABbfI0JngY62cBnIZIP04w",
       "sources": [
         {
           "platform": "youtube",
@@ -1212,7 +1212,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 451110,
-      "thumbnail": "https://i.ytimg.com/vi/VuO0HMa8kiQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLApqKK25fMZy3W6t6NcZ64F5CJxmA",
+      "thumbnail": "https://i.ytimg.com/vi/VuO0HMa8kiQ/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDPn3kePLMTjgOERjFwtfxjbOo4fg",
       "sources": [
         {
           "platform": "youtube",
@@ -1233,7 +1233,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 470969,
-      "thumbnail": "https://i.ytimg.com/vi/J3w3hY_3XnM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB-NbxmjSDs3Ncvi_9d0FJVku8BKg",
+      "thumbnail": "https://i.ytimg.com/vi/J3w3hY_3XnM/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDzaQsuprUkxrJgKqBxe8Va463mnw",
       "sources": [
         {
           "platform": "youtube",
@@ -1253,8 +1253,8 @@
       "duration": "3:48:32",
       "type": "直播",
       "status": "youtube",
-      "view_count": 455257,
-      "thumbnail": "https://i.ytimg.com/vi/9bvn2i-wGAo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAEmY5hZHjcevxe9hTvHjpPwG-rgQ",
+      "view_count": 455265,
+      "thumbnail": "https://i.ytimg.com/vi/9bvn2i-wGAo/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCB-QxTIPk6IW5TTQGKtaenrbbX4A",
       "sources": [
         {
           "platform": "youtube",
@@ -1275,7 +1275,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 388129,
-      "thumbnail": "https://i.ytimg.com/vi/z_-7Fh8Nl4c/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCtooxvYin68AUVGpcuBG6OJ17xzA",
+      "thumbnail": "https://i.ytimg.com/vi/z_-7Fh8Nl4c/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCdA0RFsVa8yepCpwT-4qPcJFlREg",
       "sources": [
         {
           "platform": "youtube",
@@ -1316,7 +1316,7 @@
       "duration": "5:00:13",
       "type": "直播",
       "status": "youtube",
-      "view_count": 358006,
+      "view_count": 358007,
       "thumbnail": "https://i.ytimg.com/vi/dfygPHZhjv0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAyLe0E78AFuaiVeEsvGeloDDe_HA",
       "sources": [
         {
@@ -1337,7 +1337,7 @@
       "duration": "1:42:57",
       "type": "直播",
       "status": "youtube",
-      "view_count": 465221,
+      "view_count": 465222,
       "thumbnail": "https://i.ytimg.com/vi/k7dTnCl2pVA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAXLYu4YOGIlhiarzdOZL9jZUTIsg",
       "sources": [
         {
@@ -1442,7 +1442,7 @@
       "duration": "3:37:27",
       "type": "直播",
       "status": "youtube",
-      "view_count": 409639,
+      "view_count": 409640,
       "thumbnail": "https://i.ytimg.com/vi/tI2Y9G6ghuE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCCr2LbatWsWkEgDj-C_ESxCSYzjQ",
       "sources": [
         {
@@ -1484,7 +1484,7 @@
       "duration": "1:21:07",
       "type": "直播",
       "status": "youtube",
-      "view_count": 803344,
+      "view_count": 803347,
       "thumbnail": "https://i.ytimg.com/vi/_Br7Oc1VmdY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBKPnFNanHwbIxvdiJRDKetcBQARg",
       "sources": [
         {
@@ -1505,7 +1505,7 @@
       "duration": "2:55:56",
       "type": "直播",
       "status": "youtube",
-      "view_count": 585898,
+      "view_count": 585905,
       "thumbnail": "https://i.ytimg.com/vi/JC_stWFkVdE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA1M_CTy_AZYp0ddUEex_490jXeXQ",
       "sources": [
         {
@@ -1547,7 +1547,7 @@
       "duration": "3:32:39",
       "type": "直播",
       "status": "youtube",
-      "view_count": 582598,
+      "view_count": 582600,
       "thumbnail": "https://i.ytimg.com/vi/soxPA0d4Afc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCDYv-ESncoVrnG5P-ES3MjtSTG-w",
       "sources": [
         {
@@ -1589,7 +1589,7 @@
       "duration": "3:00:26",
       "type": "直播",
       "status": "youtube",
-      "view_count": 488780,
+      "view_count": 488783,
       "thumbnail": "https://i.ytimg.com/vi/FA8FJcgCWdM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBm_LeeEn2M8M2YJafYN_LgJVj0jw",
       "sources": [
         {
@@ -1631,7 +1631,7 @@
       "duration": "3:28:40",
       "type": "直播",
       "status": "youtube",
-      "view_count": 428136,
+      "view_count": 428137,
       "thumbnail": "https://i.ytimg.com/vi/14pt35XLqzs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAwHnLxl1QrQRg6fbfbrq0eEWgBww",
       "sources": [
         {
@@ -1652,7 +1652,7 @@
       "duration": "4:25:53",
       "type": "直播",
       "status": "youtube",
-      "view_count": 507061,
+      "view_count": 507062,
       "thumbnail": "https://i.ytimg.com/vi/0wArI3n7Qu4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBqqqRgUx1Dc5T0n-vBssLF7HGzaA",
       "sources": [
         {
@@ -1673,7 +1673,7 @@
       "duration": "57:13",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1272753,
+      "view_count": 1272762,
       "thumbnail": "https://i.ytimg.com/vi/pYutA8gUu-E/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDNzK7AiRzPmPUe0UfgnmG1OBNppQ",
       "sources": [
         {
@@ -1799,7 +1799,7 @@
       "duration": "4:23:52",
       "type": "直播",
       "status": "youtube",
-      "view_count": 572688,
+      "view_count": 572689,
       "thumbnail": "https://i.ytimg.com/vi/IZkOQdNYoa4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCObvqYYTtoY6N4R0ZOaib5ZMvIWg",
       "sources": [
         {
@@ -1841,7 +1841,7 @@
       "duration": "4:34:07",
       "type": "直播",
       "status": "youtube",
-      "view_count": 370504,
+      "view_count": 370505,
       "thumbnail": "https://i.ytimg.com/vi/OKFm4d20NJU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDBkYUSBfjVkRh1E2DZAtp1IB-i1g",
       "sources": [
         {
@@ -1862,7 +1862,7 @@
       "duration": "5:04:07",
       "type": "直播",
       "status": "youtube",
-      "view_count": 494592,
+      "view_count": 494595,
       "thumbnail": "https://i.ytimg.com/vi/a4DrJVovnls/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBhxDU7nCfvM3N-KmbuuhH5LklszA",
       "sources": [
         {
@@ -1883,7 +1883,7 @@
       "duration": "1:29:29",
       "type": "直播",
       "status": "youtube",
-      "view_count": 501892,
+      "view_count": 501894,
       "thumbnail": "https://i.ytimg.com/vi/diW3LFhYj4E/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAaZDFbTV81HIAqf0OW64yjlJQIZw",
       "sources": [
         {
@@ -1926,7 +1926,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 234984,
-      "thumbnail": "https://i.ytimg.com/vi/K_wjbpiFjAE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDDr2kdFk1-5lnBPxnlCT5WJK4HRQ",
+      "thumbnail": "https://i.ytimg.com/vi/K_wjbpiFjAE/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD7YmLXc74ZkUwi6FZWIxBKXAgDhw",
       "sources": [
         {
           "platform": "youtube",
@@ -1947,7 +1947,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 422828,
-      "thumbnail": "https://i.ytimg.com/vi/gb4UUa5Uwpk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBHSQFV7ELbTsNYkoOlfFjJvjnFwg",
+      "thumbnail": "https://i.ytimg.com/vi/gb4UUa5Uwpk/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAIOlmUXrDnhmw7m0szIw4N5XeUvQ",
       "sources": [
         {
           "platform": "youtube",
@@ -1967,8 +1967,8 @@
       "duration": "5:14:25",
       "type": "直播",
       "status": "youtube",
-      "view_count": 464529,
-      "thumbnail": "https://i.ytimg.com/vi/GdbTqjAF9n8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfxjzBShG__9XJQnKn_4L4n9i1Eg",
+      "view_count": 464530,
+      "thumbnail": "https://i.ytimg.com/vi/GdbTqjAF9n8/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAGDZq2mPGY4JJ-YQgCxG7pcPvc6Q",
       "sources": [
         {
           "platform": "youtube",
@@ -1989,7 +1989,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 185644,
-      "thumbnail": "https://i.ytimg.com/vi/pKa8iAs0gb0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCd7Y2oxsCz3nkU7w9ewKrm6av76Q",
+      "thumbnail": "https://i.ytimg.com/vi/pKa8iAs0gb0/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCtRjTzLItAIl921PXPU-OT8aXG2Q",
       "sources": [
         {
           "platform": "youtube",
@@ -2010,7 +2010,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 357057,
-      "thumbnail": "https://i.ytimg.com/vi/2xhjywqd7Uc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA6eyDj2-RdIxBK5W7KeaMTfjwtew",
+      "thumbnail": "https://i.ytimg.com/vi/2xhjywqd7Uc/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBO_8Jfz1gUI0aapoLV9GI2WtINlA",
       "sources": [
         {
           "platform": "youtube",
@@ -2030,8 +2030,8 @@
       "duration": "4:00:04",
       "type": "直播",
       "status": "youtube",
-      "view_count": 602680,
-      "thumbnail": "https://i.ytimg.com/vi/1SD_XUXQac4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBQkfg9BaYkgVvEo9wqbWCpKrlDvQ",
+      "view_count": 602683,
+      "thumbnail": "https://i.ytimg.com/vi/1SD_XUXQac4/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLC3DI030MmzmQAXoGZpOXvBoH16_g",
       "sources": [
         {
           "platform": "youtube",
@@ -2052,7 +2052,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 1031660,
-      "thumbnail": "https://i.ytimg.com/vi/zP7DU-GLnLw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDtxlXh6TcssLkIyakHO6eOSWO-Zw",
+      "thumbnail": "https://i.ytimg.com/vi/zP7DU-GLnLw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLC8MWUR5yhMeJ09nao_kA9qShg84w",
       "sources": [
         {
           "platform": "youtube",
@@ -2073,7 +2073,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 262061,
-      "thumbnail": "https://i.ytimg.com/vi/_5JLtrI4yT0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD7WarZC_lonnqhLypSuslRccYp2A",
+      "thumbnail": "https://i.ytimg.com/vi/_5JLtrI4yT0/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAMHfRhG1ZDS5CApUvt_QGwCuDgPA",
       "sources": [
         {
           "platform": "youtube",
@@ -2094,7 +2094,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 351407,
-      "thumbnail": "https://i.ytimg.com/vi/7z9chAzt_vE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDEwVj0h6ORuLykJpwlMXVDNVLwkA",
+      "thumbnail": "https://i.ytimg.com/vi/7z9chAzt_vE/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAzEVbVt-3FakjX39KfjpFpXljw0w",
       "sources": [
         {
           "platform": "youtube",
@@ -2114,8 +2114,8 @@
       "duration": "2:43:22",
       "type": "直播",
       "status": "youtube",
-      "view_count": 382663,
-      "thumbnail": "https://i.ytimg.com/vi/HA8tMr5cDO0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBQHChQ4qdGz6MncsuGrahpXOEm-Q",
+      "view_count": 382665,
+      "thumbnail": "https://i.ytimg.com/vi/HA8tMr5cDO0/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAnHxqLgqSnHskpY8qYlrFdl6kyGQ",
       "sources": [
         {
           "platform": "youtube",
@@ -2136,7 +2136,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 421875,
-      "thumbnail": "https://i.ytimg.com/vi/-ZODF4v8TGw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLATYRasz3_FlME1UzQF1005UG3jYA",
+      "thumbnail": "https://i.ytimg.com/vi/-ZODF4v8TGw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCuoWt390t4dYhXCkQY7-Qn70GATQ",
       "sources": [
         {
           "platform": "youtube",
@@ -2156,8 +2156,8 @@
       "duration": "2:18:23",
       "type": "直播",
       "status": "youtube",
-      "view_count": 520083,
-      "thumbnail": "https://i.ytimg.com/vi/-TPkX7tLj3Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAFCIgMKf8fYjGeNI5dHq6RLC_xEw",
+      "view_count": 520085,
+      "thumbnail": "https://i.ytimg.com/vi/-TPkX7tLj3Q/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAXWltUVtNjEcTAOx80LeHYw6Vp5Q",
       "sources": [
         {
           "platform": "youtube",
@@ -2177,8 +2177,8 @@
       "duration": "1:58:08",
       "type": "直播",
       "status": "youtube",
-      "view_count": 431276,
-      "thumbnail": "https://i.ytimg.com/vi/GCP1ERiN0hc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAsK7RkGdr-9ihEgOery-LWqnNwPg",
+      "view_count": 431278,
+      "thumbnail": "https://i.ytimg.com/vi/GCP1ERiN0hc/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCIwb0ZOw0WfjUmhhapzWAMbAHopQ",
       "sources": [
         {
           "platform": "youtube",
@@ -2198,8 +2198,8 @@
       "duration": "48:27",
       "type": "直播",
       "status": "youtube",
-      "view_count": 2077709,
-      "thumbnail": "https://i.ytimg.com/vi/5-hwTE_O8WY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAAWv5K7sVzdWzGYdXuXS2tAtkVBw",
+      "view_count": 2077721,
+      "thumbnail": "https://i.ytimg.com/vi/5-hwTE_O8WY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLA8X6iOBSxAVGMfoIku_tuGdPGaGQ",
       "sources": [
         {
           "platform": "youtube",
@@ -2220,7 +2220,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 511981,
-      "thumbnail": "https://i.ytimg.com/vi/hmjtQ-58d5o/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBi6Q4_Y5qkFZ5NSmYPtHt34KmXGA",
+      "thumbnail": "https://i.ytimg.com/vi/hmjtQ-58d5o/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD0MH_YTi8-XNqlOGgdZeUaF3LJqg",
       "sources": [
         {
           "platform": "youtube",
@@ -2240,8 +2240,8 @@
       "duration": "2:11:46",
       "type": "直播",
       "status": "youtube",
-      "view_count": 628031,
-      "thumbnail": "https://i.ytimg.com/vi/ee5jkEXRm2c/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD-y6mvsL4pb9Na-HNjOoBVSvI0Cw",
+      "view_count": 628032,
+      "thumbnail": "https://i.ytimg.com/vi/ee5jkEXRm2c/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBaXjFpA1AdyTmZ_Z8eNBlSIzJ8gQ",
       "sources": [
         {
           "platform": "youtube",
@@ -2261,8 +2261,8 @@
       "duration": "2:31:40",
       "type": "直播",
       "status": "youtube",
-      "view_count": 448464,
-      "thumbnail": "https://i.ytimg.com/vi/zDICSOdPa6Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDTcLfEEbe7RBB0Or6kCFcrUw5s_A",
+      "view_count": 448465,
+      "thumbnail": "https://i.ytimg.com/vi/zDICSOdPa6Q/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD7xbA_owrMwn_UyFkuPc3yexDsfA",
       "sources": [
         {
           "platform": "youtube",
@@ -2283,7 +2283,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 592821,
-      "thumbnail": "https://i.ytimg.com/vi/PYYS-xu2uxY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCipAOscwjUeVjXUVhemqiUkygReA",
+      "thumbnail": "https://i.ytimg.com/vi/PYYS-xu2uxY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCiPvdYw-OVi6PmAUDz4HMSgDAebw",
       "sources": [
         {
           "platform": "youtube",
@@ -2303,8 +2303,8 @@
       "duration": "3:18:21",
       "type": "直播",
       "status": "youtube",
-      "view_count": 798546,
-      "thumbnail": "https://i.ytimg.com/vi/okCqDd122ak/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBBXzqoiihy_ZbeVaXNKonucLgH1A",
+      "view_count": 798549,
+      "thumbnail": "https://i.ytimg.com/vi/okCqDd122ak/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDxnWD1YOlsdU_V-mo46F729-Xlbw",
       "sources": [
         {
           "platform": "youtube",
@@ -2324,8 +2324,8 @@
       "duration": "3:56:42",
       "type": "直播",
       "status": "youtube",
-      "view_count": 516662,
-      "thumbnail": "https://i.ytimg.com/vi/dmuGXzYXomo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB_1c9LkJ6Kgl0kHelWrzdx3SUDZQ",
+      "view_count": 516665,
+      "thumbnail": "https://i.ytimg.com/vi/dmuGXzYXomo/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCBFeYyPDZ7toCbMgJcBKbNvqrjkA",
       "sources": [
         {
           "platform": "youtube",
@@ -2346,7 +2346,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 493694,
-      "thumbnail": "https://i.ytimg.com/vi/3D96coBQZAo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJ8lBBZAMu8IBN581hnIyddlEtEg",
+      "thumbnail": "https://i.ytimg.com/vi/3D96coBQZAo/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLC1Ge2D0IWICjsi7qTxzazj0Ypmug",
       "sources": [
         {
           "platform": "youtube",
@@ -2367,7 +2367,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 531743,
-      "thumbnail": "https://i.ytimg.com/vi/bZmMvX-KZUQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA-BdIsPtw12SBdh_9fQjEwGR_2Rg",
+      "thumbnail": "https://i.ytimg.com/vi/bZmMvX-KZUQ/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBH0gRgrKFsqj4yqp-n1fJJbezB6g",
       "sources": [
         {
           "platform": "youtube",
@@ -2387,8 +2387,8 @@
       "duration": "4:40:24",
       "type": "直播",
       "status": "youtube",
-      "view_count": 608541,
-      "thumbnail": "https://i.ytimg.com/vi/ScZy5gEw374/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCyW-kCC-GFjd1aMuOWIR7xz52x2w",
+      "view_count": 608542,
+      "thumbnail": "https://i.ytimg.com/vi/ScZy5gEw374/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDsqikHT1Pu9w4JvTDwwecpqzeo4w",
       "sources": [
         {
           "platform": "youtube",
@@ -2408,8 +2408,8 @@
       "duration": "3:50:25",
       "type": "直播",
       "status": "youtube",
-      "view_count": 818411,
-      "thumbnail": "https://i.ytimg.com/vi/_aeIw9DJnBw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBwRLifvF9m57ZFgYXn7osl6H3_4w",
+      "view_count": 818414,
+      "thumbnail": "https://i.ytimg.com/vi/_aeIw9DJnBw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCXt_HvCaxJSlWLDZxypfgSHx5CXg",
       "sources": [
         {
           "platform": "youtube",
@@ -2430,7 +2430,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 306156,
-      "thumbnail": "https://i.ytimg.com/vi/oQFs3qDDHWQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB84r80ZAWfOXjXC1Fjmghw0Edfww",
+      "thumbnail": "https://i.ytimg.com/vi/oQFs3qDDHWQ/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAXBCYwSoBXPYyy04w-j27hEJNnMQ",
       "sources": [
         {
           "platform": "youtube",
@@ -2451,7 +2451,7 @@
       "type": "直播",
       "status": "youtube",
       "view_count": 197997,
-      "thumbnail": "https://i.ytimg.com/vi/QlcwzBpJn6k/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD82xvCixEjWVOU8qZXPU4OXBT4lg",
+      "thumbnail": "https://i.ytimg.com/vi/QlcwzBpJn6k/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDt0x6dOH6gRsgU6jdneFhNJXfSng",
       "sources": [
         {
           "platform": "youtube",
@@ -2471,8 +2471,8 @@
       "duration": "3:17:14",
       "type": "直播",
       "status": "youtube",
-      "view_count": 855360,
-      "thumbnail": "https://i.ytimg.com/vi/pPHmidTM_sE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC1XlhpuzR42ZlIlhMI7NXEjWT_KA",
+      "view_count": 855363,
+      "thumbnail": "https://i.ytimg.com/vi/pPHmidTM_sE/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD9BCt8SWhCUF6qmbHtDXYGLY111w",
       "sources": [
         {
           "platform": "youtube",
@@ -2492,8 +2492,8 @@
       "duration": "3:50:20",
       "type": "直播",
       "status": "youtube",
-      "view_count": 688528,
-      "thumbnail": "https://i.ytimg.com/vi/H9Ycp5JRR88/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDdHAvEAjiRtG5yecZj0Kc5dxOSkw",
+      "view_count": 688530,
+      "thumbnail": "https://i.ytimg.com/vi/H9Ycp5JRR88/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLC-rULpyYAvUoIMNBVP6qRsEeu53A",
       "sources": [
         {
           "platform": "youtube",
@@ -2513,8 +2513,8 @@
       "duration": "3:10:39",
       "type": "直播",
       "status": "youtube",
-      "view_count": 812702,
-      "thumbnail": "https://i.ytimg.com/vi/6puvpOmoqZY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDO88I-hMd3XOn5jq4EotrjUNFaqQ",
+      "view_count": 812707,
+      "thumbnail": "https://i.ytimg.com/vi/6puvpOmoqZY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBWGOUV4CWxpY0_zPOmXqf_yK2DgA",
       "sources": [
         {
           "platform": "youtube",
@@ -2534,8 +2534,8 @@
       "duration": "3:21:09",
       "type": "直播",
       "status": "youtube",
-      "view_count": 575170,
-      "thumbnail": "https://i.ytimg.com/vi/Cvs7XL60xKM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCjoY5kKP9-t4VexvHL4ZG7uv9CWA",
+      "view_count": 575171,
+      "thumbnail": "https://i.ytimg.com/vi/Cvs7XL60xKM/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLASlbhds-Fs8LniVP7-zavpPVWuJw",
       "sources": [
         {
           "platform": "youtube",
@@ -2618,7 +2618,7 @@
       "duration": "3:17:55",
       "type": "直播",
       "status": "youtube",
-      "view_count": 569515,
+      "view_count": 569516,
       "thumbnail": "https://i.ytimg.com/vi/2bINiAs2Tus/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAN3yOD0vveYcxbCmTMuM2bGRbdrQ",
       "sources": [
         {
@@ -2660,7 +2660,7 @@
       "duration": "55:29",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1583520,
+      "view_count": 1583524,
       "thumbnail": "https://i.ytimg.com/vi/lsFr7NzVVM8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAxzwPLwaRflj0GOUbAo4EPir7Ptw",
       "sources": [
         {
@@ -2681,7 +2681,7 @@
       "duration": "2:43:59",
       "type": "直播",
       "status": "youtube",
-      "view_count": 927925,
+      "view_count": 927928,
       "thumbnail": "https://i.ytimg.com/vi/u7EWIbzTKAY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDOvyQliBnysffbGgxaOj72vlWoww",
       "sources": [
         {
@@ -2765,7 +2765,7 @@
       "duration": "3:13:44",
       "type": "直播",
       "status": "youtube",
-      "view_count": 608027,
+      "view_count": 608030,
       "thumbnail": "https://i.ytimg.com/vi/mxkLcYecvMg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAlyHraohCCz144udJu3awYUgZMww",
       "sources": [
         {
@@ -2786,7 +2786,7 @@
       "duration": "3:09:26",
       "type": "直播",
       "status": "youtube",
-      "view_count": 605722,
+      "view_count": 605724,
       "thumbnail": "https://i.ytimg.com/vi/heA_fcPrSV0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBbRTqrLNQ0jyLjsDPTeOocMjaP0A",
       "sources": [
         {
@@ -2807,7 +2807,7 @@
       "duration": "4:38:41",
       "type": "直播",
       "status": "youtube",
-      "view_count": 637213,
+      "view_count": 637216,
       "thumbnail": "https://i.ytimg.com/vi/5QPIaKu7hjo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD2X3-kTk7TSdtm5wsi6-poGFn99g",
       "sources": [
         {
@@ -2828,7 +2828,7 @@
       "duration": "4:05:13",
       "type": "直播",
       "status": "youtube",
-      "view_count": 447797,
+      "view_count": 447798,
       "thumbnail": "https://i.ytimg.com/vi/gSkomsykMI0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCPOrrsEW-b9nQr5MLo_rqOeESiIA",
       "sources": [
         {
@@ -2849,7 +2849,7 @@
       "duration": "3:02:21",
       "type": "直播",
       "status": "youtube",
-      "view_count": 578990,
+      "view_count": 578993,
       "thumbnail": "https://i.ytimg.com/vi/D0Dy1CfuEtw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCg7uv3V2TEFHQtVwvPxIZ9xiC8ow",
       "sources": [
         {
@@ -2891,7 +2891,7 @@
       "duration": "1:52:48",
       "type": "直播",
       "status": "youtube",
-      "view_count": 535032,
+      "view_count": 535034,
       "thumbnail": "https://i.ytimg.com/vi/k49Yn5n6NrE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAwAd7mjgwMGhdTn3j0zGou-OoFvg",
       "sources": [
         {
@@ -2912,7 +2912,7 @@
       "duration": "3:04:20",
       "type": "直播",
       "status": "youtube",
-      "view_count": 670568,
+      "view_count": 670571,
       "thumbnail": "https://i.ytimg.com/vi/qKjKUSZHrcA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBAAOx3W2kK_wr0l8cdGMaBgCudPA",
       "sources": [
         {
@@ -2933,7 +2933,7 @@
       "duration": "4:26:18",
       "type": "直播",
       "status": "youtube",
-      "view_count": 541117,
+      "view_count": 541118,
       "thumbnail": "https://i.ytimg.com/vi/F8rVpbR5N4I/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDNpHUq-fIA2uztYtlnzvQKRoCXvw",
       "sources": [
         {
@@ -2954,7 +2954,7 @@
       "duration": "2:14:30",
       "type": "直播",
       "status": "youtube",
-      "view_count": 492156,
+      "view_count": 492157,
       "thumbnail": "https://i.ytimg.com/vi/oayX0UD5oEw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDrB8g77_w3NuoMPmx8xrMTALHFAg",
       "sources": [
         {
@@ -3017,7 +3017,7 @@
       "duration": "3:31:13",
       "type": "直播",
       "status": "youtube",
-      "view_count": 593935,
+      "view_count": 593939,
       "thumbnail": "https://i.ytimg.com/vi/RE3AU0oSEHc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAv9d1D1FqG0xm71hx1-OKmrxNhjg",
       "sources": [
         {
@@ -3080,7 +3080,7 @@
       "duration": "1:45:08",
       "type": "直播",
       "status": "youtube",
-      "view_count": 433859,
+      "view_count": 433860,
       "thumbnail": "https://i.ytimg.com/vi/K71jMo1kCZ8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCkVEkzgTR4SuAADETyQvdfHxy70Q",
       "sources": [
         {
@@ -3143,7 +3143,7 @@
       "duration": "2:35:16",
       "type": "直播",
       "status": "youtube",
-      "view_count": 425169,
+      "view_count": 425170,
       "thumbnail": "https://i.ytimg.com/vi/WM4cyuUqa_c/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC41YVSNc1bpVFAmjVI0qhQ_0FIQw",
       "sources": [
         {
@@ -3248,7 +3248,7 @@
       "duration": "3:03:03",
       "type": "直播",
       "status": "youtube",
-      "view_count": 587975,
+      "view_count": 587977,
       "thumbnail": "https://i.ytimg.com/vi/BJnOn8_H_Z4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCxe2Q4gT_4kLLI8PNmDF8z2ZxzIA",
       "sources": [
         {
@@ -3269,7 +3269,7 @@
       "duration": "5:02:13",
       "type": "直播",
       "status": "youtube",
-      "view_count": 441814,
+      "view_count": 441818,
       "thumbnail": "https://i.ytimg.com/vi/8XiwapsWPU4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDHCs2rvAT7WftNJmj-S0IykMtzNw",
       "sources": [
         {
@@ -3290,7 +3290,7 @@
       "duration": "2:52:35",
       "type": "直播",
       "status": "youtube",
-      "view_count": 426647,
+      "view_count": 426648,
       "thumbnail": "https://i.ytimg.com/vi/NY2hgaSgmmA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCpx9WEq4omMW3RE2kkVn2bYbRtLQ",
       "sources": [
         {
@@ -3311,7 +3311,7 @@
       "duration": "1:38:02",
       "type": "直播",
       "status": "youtube",
-      "view_count": 980651,
+      "view_count": 980655,
       "thumbnail": "https://i.ytimg.com/vi/r12ApuXBpPM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDyKVxfQaDou1anm4s2YiTfRpg9eQ",
       "sources": [
         {
@@ -3374,7 +3374,7 @@
       "duration": "4:59:11",
       "type": "直播",
       "status": "youtube",
-      "view_count": 643270,
+      "view_count": 643271,
       "thumbnail": "https://i.ytimg.com/vi/a2P165r6_sM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBYPi6KdMGXXIPFp5KD6tGFMJOpIA",
       "sources": [
         {
@@ -3458,7 +3458,7 @@
       "duration": "2:43:19",
       "type": "直播",
       "status": "youtube",
-      "view_count": 499647,
+      "view_count": 499648,
       "thumbnail": "https://i.ytimg.com/vi/O2C4oc2Xk_I/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA9997c-aBUvUp9x_WzycsWHK3Nig",
       "sources": [
         {
@@ -3479,7 +3479,7 @@
       "duration": "3:13:03",
       "type": "直播",
       "status": "youtube",
-      "view_count": 702771,
+      "view_count": 702774,
       "thumbnail": "https://i.ytimg.com/vi/jbmUs-eFjrA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC68lmecqPOU_pdT6LZPcCelhUiaQ",
       "sources": [
         {
@@ -3521,7 +3521,7 @@
       "duration": "3:05:09",
       "type": "直播",
       "status": "youtube",
-      "view_count": 913262,
+      "view_count": 913265,
       "thumbnail": "https://i.ytimg.com/vi/i67BoIctAMk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBCPGRhNs9zDPYP-inha7M3o86X4w",
       "sources": [
         {
@@ -3542,7 +3542,7 @@
       "duration": "5:17:24",
       "type": "直播",
       "status": "youtube",
-      "view_count": 575460,
+      "view_count": 575461,
       "thumbnail": "https://i.ytimg.com/vi/PjL7Mr3SbfA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCoS4uF2Sn3yB3kqB1sugqy_JNnSQ",
       "sources": [
         {
@@ -3584,7 +3584,7 @@
       "duration": "4:09:49",
       "type": "直播",
       "status": "youtube",
-      "view_count": 577705,
+      "view_count": 577706,
       "thumbnail": "https://i.ytimg.com/vi/Jvvc3nc_TPw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAmWBL5uOD4eHmUclU5clBcd199Ww",
       "sources": [
         {
@@ -3647,7 +3647,7 @@
       "duration": "1:06:21",
       "type": "直播",
       "status": "youtube",
-      "view_count": 604441,
+      "view_count": 604443,
       "thumbnail": "https://i.ytimg.com/vi/xgBXRUsqjsc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLClXGbKzitpf4yzBLaRs9b9HqqtPA",
       "sources": [
         {
@@ -3731,7 +3731,7 @@
       "duration": "5:11:03",
       "type": "直播",
       "status": "youtube",
-      "view_count": 389879,
+      "view_count": 389881,
       "thumbnail": "https://i.ytimg.com/vi/Gzsa_B-9mOc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBbFevBT0J3XtE6-tTalUltbh_eng",
       "sources": [
         {
@@ -3773,7 +3773,7 @@
       "duration": "3:02:22",
       "type": "直播",
       "status": "youtube",
-      "view_count": 409552,
+      "view_count": 409554,
       "thumbnail": "https://i.ytimg.com/vi/gcWPGnkKE2k/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCfdH08E3Kl7W5VF37oXj6zLIkLSQ",
       "sources": [
         {
@@ -3815,7 +3815,7 @@
       "duration": "2:22:56",
       "type": "直播",
       "status": "youtube",
-      "view_count": 378746,
+      "view_count": 378747,
       "thumbnail": "https://i.ytimg.com/vi/hjdsUPEtNoA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCKVuRQmAmgXM8i2ZSFET7rXSB68w",
       "sources": [
         {
@@ -3878,7 +3878,7 @@
       "duration": "2:53:38",
       "type": "直播",
       "status": "youtube",
-      "view_count": 546849,
+      "view_count": 546850,
       "thumbnail": "https://i.ytimg.com/vi/QDGaF6WxD5o/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBNFYOwJXmPQuFfESHW9EwfVV2bzA",
       "sources": [
         {
@@ -3899,7 +3899,7 @@
       "duration": "3:43:35",
       "type": "直播",
       "status": "youtube",
-      "view_count": 799356,
+      "view_count": 799357,
       "thumbnail": "https://i.ytimg.com/vi/SC47pvmL9Yk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC6huVBkVFjFYffMLca5mX3q2cppA",
       "sources": [
         {
@@ -3962,7 +3962,7 @@
       "duration": "2:45:05",
       "type": "直播",
       "status": "youtube",
-      "view_count": 410501,
+      "view_count": 410502,
       "thumbnail": "https://i.ytimg.com/vi/8D1HlqdAeJg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBgHi9r8OkX3CS5ULGve--IQtnEoA",
       "sources": [
         {
@@ -4004,7 +4004,7 @@
       "duration": "3:16:11",
       "type": "直播",
       "status": "youtube",
-      "view_count": 489118,
+      "view_count": 489119,
       "thumbnail": "https://i.ytimg.com/vi/-MKBcDhemeU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA-BurO3NkwAEXZnadDMD0wkBznGw",
       "sources": [
         {
@@ -4046,7 +4046,7 @@
       "duration": "27:49",
       "type": "直播",
       "status": "youtube",
-      "view_count": 990127,
+      "view_count": 990128,
       "thumbnail": "https://i.ytimg.com/vi/nA_dh5agT78/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDJSFhyu2Qk9C73znRhyBwY-cew1w",
       "sources": [
         {
@@ -4088,7 +4088,7 @@
       "duration": "31:48",
       "type": "直播",
       "status": "youtube",
-      "view_count": 409555,
+      "view_count": 409556,
       "thumbnail": "https://i.ytimg.com/vi/PFM5KGjYQZE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAYbWUSwSoUANQ3FgBn71XbrvFbeQ",
       "sources": [
         {
@@ -4298,7 +4298,7 @@
       "duration": "2:14:25",
       "type": "直播",
       "status": "youtube",
-      "view_count": 617839,
+      "view_count": 617841,
       "thumbnail": "https://i.ytimg.com/vi/cDhNmOgXNdc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDZRNlIKX_4RPjYKYarZWhugbK_nA",
       "sources": [
         {
@@ -4340,7 +4340,7 @@
       "duration": "1:57:59",
       "type": "直播",
       "status": "youtube",
-      "view_count": 916414,
+      "view_count": 916417,
       "thumbnail": "https://i.ytimg.com/vi/fg0YRiHiJkc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCRnbahQKVGV1ZtwwhjbBsUX9Sk_A",
       "sources": [
         {
@@ -4361,7 +4361,7 @@
       "duration": "1:12:02",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1101238,
+      "view_count": 1101242,
       "thumbnail": "https://i.ytimg.com/vi/fH2L5O8CmOM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCMA8uW2Mv3iqFW2HWiIVliAvTrog",
       "sources": [
         {
@@ -4403,7 +4403,7 @@
       "duration": "3:26:48",
       "type": "直播",
       "status": "youtube",
-      "view_count": 837017,
+      "view_count": 837025,
       "thumbnail": "https://i.ytimg.com/vi/4kUKOKIMG9o/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDDyXcNUaLf38RmXYxdLAXv5GIrPQ",
       "sources": [
         {
@@ -4424,7 +4424,7 @@
       "duration": "4:06:30",
       "type": "直播",
       "status": "youtube",
-      "view_count": 608344,
+      "view_count": 608345,
       "thumbnail": "https://i.ytimg.com/vi/8J50SJRmAwQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAnRp3oIADxeAG63jqDZ9W2Q600QA",
       "sources": [
         {
@@ -4466,7 +4466,7 @@
       "duration": "1:40:13",
       "type": "直播",
       "status": "youtube",
-      "view_count": 506267,
+      "view_count": 506268,
       "thumbnail": "https://i.ytimg.com/vi/8qESYeTMQ2w/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCMs6H7jIJwRhKf-T5JKtzGQlhXUw",
       "sources": [
         {
@@ -4487,7 +4487,7 @@
       "duration": "3:53:33",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1143044,
+      "view_count": 1143046,
       "thumbnail": "https://i.ytimg.com/vi/JZY4R4PmI18/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD8WFGxryFeoEiXhIlty3VGrPtXPg",
       "sources": [
         {
@@ -4508,7 +4508,7 @@
       "duration": "5:05:46",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1222138,
+      "view_count": 1222145,
       "thumbnail": "https://i.ytimg.com/vi/yL7ndXwvBu4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLARN261-s98CXHsWYKQ9hhZPOjLkA",
       "sources": [
         {
@@ -4529,7 +4529,7 @@
       "duration": "4:30:50",
       "type": "直播",
       "status": "youtube",
-      "view_count": 903134,
+      "view_count": 903136,
       "thumbnail": "https://i.ytimg.com/vi/Pr04FgBOpdM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCsMAyrWWBKSrXjxnsjwu14XUWwNw",
       "sources": [
         {
@@ -4571,7 +4571,7 @@
       "duration": "1:41:53",
       "type": "直播",
       "status": "youtube",
-      "view_count": 727167,
+      "view_count": 727169,
       "thumbnail": "https://i.ytimg.com/vi/af8tuiJG5eg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA-fObw8rtns2NHRijl2WMmt__Wbg",
       "sources": [
         {
@@ -4634,7 +4634,7 @@
       "duration": "1:23:44",
       "type": "直播",
       "status": "youtube",
-      "view_count": 631549,
+      "view_count": 631551,
       "thumbnail": "https://i.ytimg.com/vi/Jm5prJAYamA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCl3JLT9HfpNmdYIaKwiVYvrLX2vg",
       "sources": [
         {
@@ -4697,7 +4697,7 @@
       "duration": "1:52:24",
       "type": "直播",
       "status": "youtube",
-      "view_count": 779631,
+      "view_count": 779634,
       "thumbnail": "https://i.ytimg.com/vi/LStxM9a3uKA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjlWt4MNdtP1ufeeUbP23WdbknJQ",
       "sources": [
         {
@@ -4739,7 +4739,7 @@
       "duration": "2:41:07",
       "type": "直播",
       "status": "youtube",
-      "view_count": 584293,
+      "view_count": 584294,
       "thumbnail": "https://i.ytimg.com/vi/gEr9Is2tja4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBnqaxDW_g5wUUj-GAkP9vwkrm5qA",
       "sources": [
         {
@@ -4760,7 +4760,7 @@
       "duration": "2:11:42",
       "type": "直播",
       "status": "youtube",
-      "view_count": 600060,
+      "view_count": 600064,
       "thumbnail": "https://i.ytimg.com/vi/pFn4gJ3VBVI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAFf-rLwyuhBS2ycA2QJbcBlp2w-g",
       "sources": [
         {
@@ -4823,7 +4823,7 @@
       "duration": "2:14:48",
       "type": "直播",
       "status": "youtube",
-      "view_count": 886827,
+      "view_count": 886832,
       "thumbnail": "https://i.ytimg.com/vi/al8l8J2qDRA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAEEgCbbE_ckJAh1gCkM9KfTaDjLQ",
       "sources": [
         {
@@ -4865,7 +4865,7 @@
       "duration": "4:40:34",
       "type": "直播",
       "status": "youtube",
-      "view_count": 504629,
+      "view_count": 504631,
       "thumbnail": "https://i.ytimg.com/vi/j5pNA-ocDtI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA87Z3B6YEI_d6kl1DApPfPQamPfA",
       "sources": [
         {
@@ -4886,7 +4886,7 @@
       "duration": "6:06:25",
       "type": "直播",
       "status": "youtube",
-      "view_count": 870310,
+      "view_count": 870314,
       "thumbnail": "https://i.ytimg.com/vi/sQyDvzyXJVE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBGygqIx44FkYc0OiianUvsZibbhg",
       "sources": [
         {
@@ -4949,7 +4949,7 @@
       "duration": "3:12:22",
       "type": "直播",
       "status": "youtube",
-      "view_count": 786366,
+      "view_count": 786368,
       "thumbnail": "https://i.ytimg.com/vi/L5Az9YXNUUg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjUnwww-SSnvXWLHKOQhvr54sd-g",
       "sources": [
         {
@@ -5033,7 +5033,7 @@
       "duration": "2:33:28",
       "type": "直播",
       "status": "youtube",
-      "view_count": 741868,
+      "view_count": 741870,
       "thumbnail": "https://i.ytimg.com/vi/odlK05JTJE8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC4vcrs2msDNU2AYbSQ5LTELF8k4w",
       "sources": [
         {
@@ -5117,7 +5117,7 @@
       "duration": "7:05:58",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1299479,
+      "view_count": 1299492,
       "thumbnail": "https://i.ytimg.com/vi/YvU0sJCmFlE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCK8QZpvQ9UGGz3uuOsHUYSOAHEpQ",
       "sources": [
         {
@@ -5138,7 +5138,7 @@
       "duration": "2:55:43",
       "type": "直播",
       "status": "youtube",
-      "view_count": 660921,
+      "view_count": 660922,
       "thumbnail": "https://i.ytimg.com/vi/bLh4qogv8ag/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDYyKZf2JSp6BltQSc-UctEpP1eag",
       "sources": [
         {
@@ -5180,7 +5180,7 @@
       "duration": "4:25:37",
       "type": "直播",
       "status": "youtube",
-      "view_count": 660926,
+      "view_count": 660929,
       "thumbnail": "https://i.ytimg.com/vi/W7gUkrx2KPk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCgrLmXH902MOr0XiwcLqeV2wk5Lw",
       "sources": [
         {
@@ -5201,7 +5201,7 @@
       "duration": "1:48:54",
       "type": "直播",
       "status": "youtube",
-      "view_count": 527618,
+      "view_count": 527620,
       "thumbnail": "https://i.ytimg.com/vi/LoYa4IRtWMc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD28KkpclcjB5jzGN1kUzAC3iHReQ",
       "sources": [
         {
@@ -5243,7 +5243,7 @@
       "duration": "1:13:54",
       "type": "直播",
       "status": "youtube",
-      "view_count": 839590,
+      "view_count": 839591,
       "thumbnail": "https://i.ytimg.com/vi/UKKpA1vQlqM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB3N0JYPOdz5r4v_3b37au0Q7Zw0g",
       "sources": [
         {
@@ -5327,7 +5327,7 @@
       "duration": "2:28:21",
       "type": "直播",
       "status": "youtube",
-      "view_count": 865402,
+      "view_count": 865403,
       "thumbnail": "https://i.ytimg.com/vi/l5V-osH1vJ8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDPWX1A_7zjxPbgnys7BFkbNhuNXw",
       "sources": [
         {
@@ -5348,7 +5348,7 @@
       "duration": "1:46:57",
       "type": "直播",
       "status": "youtube",
-      "view_count": 680163,
+      "view_count": 680164,
       "thumbnail": "https://i.ytimg.com/vi/X4Bw7YurCpo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCHA_pqwwjTFTvGElFIgiFnyuAORQ",
       "sources": [
         {
@@ -5369,7 +5369,7 @@
       "duration": "5:03:43",
       "type": "直播",
       "status": "youtube",
-      "view_count": 804706,
+      "view_count": 804709,
       "thumbnail": "https://i.ytimg.com/vi/ySJslFpo91U/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDodN89--QAv6lUt1F0AfYRE5B5bQ",
       "sources": [
         {
@@ -5411,7 +5411,7 @@
       "duration": "2:00:41",
       "type": "直播",
       "status": "youtube",
-      "view_count": 482456,
+      "view_count": 482474,
       "thumbnail": "https://i.ytimg.com/vi/KXaEq6jQBMI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDaCGVetF7NVy1ubq3b4_dlnLmidQ",
       "sources": [
         {
@@ -5453,7 +5453,7 @@
       "duration": "2:36:40",
       "type": "直播",
       "status": "youtube",
-      "view_count": 540720,
+      "view_count": 540721,
       "thumbnail": "https://i.ytimg.com/vi/19Zze0UrLQ4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCrKSZLFZcVyKG3s36ZieEiU_5eWw",
       "sources": [
         {
@@ -5537,7 +5537,7 @@
       "duration": "4:46:56",
       "type": "直播",
       "status": "youtube",
-      "view_count": 923725,
+      "view_count": 923726,
       "thumbnail": "https://i.ytimg.com/vi/nKHypEjnRXE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCiMXp56ISrN4TMi3-l1oQtK8a9Pg",
       "sources": [
         {
@@ -5579,7 +5579,7 @@
       "duration": "2:33:27",
       "type": "直播",
       "status": "youtube",
-      "view_count": 792682,
+      "view_count": 792684,
       "thumbnail": "https://i.ytimg.com/vi/TApuosFkpHU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAjdpnkXsgXjRw5FF3dyZCgP2G0-w",
       "sources": [
         {
@@ -5684,7 +5684,7 @@
       "duration": "2:29:21",
       "type": "直播",
       "status": "youtube",
-      "view_count": 509747,
+      "view_count": 509748,
       "thumbnail": "https://i.ytimg.com/vi/VhM4FoxqdZ8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBxwa2qRubPfbgh7v1PYEBDFXe6fQ",
       "sources": [
         {
@@ -5747,7 +5747,7 @@
       "duration": "3:47:06",
       "type": "直播",
       "status": "youtube",
-      "view_count": 709612,
+      "view_count": 709613,
       "thumbnail": "https://i.ytimg.com/vi/e-WXpylijus/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA6TC5uKDa33Y9hEJBpb9jG0BABEQ",
       "sources": [
         {
@@ -5831,7 +5831,7 @@
       "duration": "4:18:08",
       "type": "直播",
       "status": "youtube",
-      "view_count": 615545,
+      "view_count": 615548,
       "thumbnail": "https://i.ytimg.com/vi/jPJSTCAgyjE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA32Bva3DaIGMMpl279orlaeleybg",
       "sources": [
         {
@@ -5852,7 +5852,7 @@
       "duration": "1:55:49",
       "type": "直播",
       "status": "youtube",
-      "view_count": 458001,
+      "view_count": 458004,
       "thumbnail": "https://i.ytimg.com/vi/JGyaMXShc4g/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA3kUkZ3SRAUalhkHyXQTZcFws3rQ",
       "sources": [
         {
@@ -5873,7 +5873,7 @@
       "duration": "3:14:03",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1339374,
+      "view_count": 1339375,
       "thumbnail": "https://i.ytimg.com/vi/vci-RuRSios/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBTM_m1mDkUFUK0WMPXCzlG_rqfmA",
       "sources": [
         {
@@ -5915,7 +5915,7 @@
       "duration": "3:16:42",
       "type": "直播",
       "status": "youtube",
-      "view_count": 897116,
+      "view_count": 897118,
       "thumbnail": "https://i.ytimg.com/vi/_vldG5PtM44/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCWUu2E1GTo7ITmZjsDdscxKyKS7A",
       "sources": [
         {
@@ -5936,7 +5936,7 @@
       "duration": "3:10:37",
       "type": "直播",
       "status": "youtube",
-      "view_count": 546629,
+      "view_count": 546631,
       "thumbnail": "https://i.ytimg.com/vi/rFMoCsSfN1A/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAqInxRKIHAkD5CfEjh2QbHfOoG3Q",
       "sources": [
         {
@@ -6041,7 +6041,7 @@
       "duration": "3:38:36",
       "type": "直播",
       "status": "youtube",
-      "view_count": 970866,
+      "view_count": 970868,
       "thumbnail": "https://i.ytimg.com/vi/_MiGxbsKyO8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBDCsKFWePy18BVjVcI0Mq3jdiZbA",
       "sources": [
         {
@@ -6125,7 +6125,7 @@
       "duration": "2:15:24",
       "type": "直播",
       "status": "youtube",
-      "view_count": 675366,
+      "view_count": 675370,
       "thumbnail": "https://i.ytimg.com/vi/2Rh-vayAfYg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBup8G5Qj2gs5N-s2wjW1IwDAybJA",
       "sources": [
         {
@@ -6167,54 +6167,12 @@
       "duration": "2:17:11",
       "type": "直播",
       "status": "youtube",
-      "view_count": 373647,
+      "view_count": 373648,
       "thumbnail": "https://i.ytimg.com/vi/_CEEbyjh4Wo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAb3DGzLB4qhJuj-CXLkvuACLp0HA",
       "sources": [
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=_CEEbyjh4Wo",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "v84sTgJ-2cE",
-      "title": "[DBD] WITH FRIENDS! #HOLODBD",
-      "scheduled_start": "2021-06-20",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "1:57:33",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 423263,
-      "thumbnail": "https://i.ytimg.com/vi/v84sTgJ-2cE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAtQjgJOtN9vGdZCOn7PtrseAzcrg",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=v84sTgJ-2cE",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "fL60MVHAZpY",
-      "title": "decorating my birthday cake!",
-      "scheduled_start": "2021-06-19",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "1:39:29",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 420099,
-      "thumbnail": "https://i.ytimg.com/vi/fL60MVHAZpY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAHOUgBnHgCjkF3uh9HfsO2h1-D8Q",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=fL60MVHAZpY",
           "label": "原始回放"
         }
       ],
@@ -6305,42 +6263,21 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "xxspLx0GcOw",
-      "title": "[SCARLET NEXUS] New recruit shark girl reporting in! #HololiveEnglish #ad",
-      "scheduled_start": "2021-06-12",
+      "id": "brpnFGiUgMg",
+      "title": "[The Henry Stickmin Collection] hewo hewo",
+      "scheduled_start": "2021-06-06",
       "actual_start": null,
       "actual_end": null,
       "date_precision": "day",
-      "duration": "2:25:17",
+      "duration": "4:54:36",
       "type": "直播",
       "status": "youtube",
-      "view_count": 411370,
-      "thumbnail": "https://i.ytimg.com/vi/xxspLx0GcOw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDyhX7xvsGWjq6DZMzbMwmHqxPKwA",
+      "view_count": 2231895,
+      "thumbnail": "https://i.ytimg.com/vi/brpnFGiUgMg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAEQo1bGy64lCoTEjdQ0_RRUYen6w",
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xxspLx0GcOw",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "oVX9pWvd9B0",
-      "title": "[Bowsers Fury] BOWSERS A WHAT?",
-      "scheduled_start": "2021-06-11",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:05:43",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 435775,
-      "thumbnail": "https://i.ytimg.com/vi/oVX9pWvd9B0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDFPgdyNvLcX91HSZ49e9fDDRtBRg",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=oVX9pWvd9B0",
+          "url": "https://www.youtube.com/watch?v=brpnFGiUgMg",
           "label": "原始回放"
         }
       ],
@@ -6410,42 +6347,21 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "2QPTyJ_HCKs",
-      "title": "[SUBNAUTICA: BELOW ZERO] I own these waters.",
-      "scheduled_start": "2021-05-30",
+      "id": "54ysrFu09hA",
+      "title": "[DEVIL MAY CRY 3] I am Awakened",
+      "scheduled_start": "2021-05-24",
       "actual_start": null,
       "actual_end": null,
       "date_precision": "day",
-      "duration": "5:06:25",
+      "duration": "10:17:56",
       "type": "直播",
       "status": "youtube",
-      "view_count": 756180,
-      "thumbnail": "https://i.ytimg.com/vi/2QPTyJ_HCKs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCQvMZlJnOXRyqCbXLUMy7qki25QQ",
+      "view_count": 1272700,
+      "thumbnail": "https://i.ytimg.com/vi/54ysrFu09hA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD3ZhNYHKjCbSjnzJ2ddMI8CmZ-Xg",
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=2QPTyJ_HCKs",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "HGJJfAqcZJw",
-      "title": "[DBD] shark is hungry for ...human",
-      "scheduled_start": "2021-05-28",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:34:48",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 803474,
-      "thumbnail": "https://i.ytimg.com/vi/HGJJfAqcZJw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLArdlSfsDV3ICQm3ElVak3pEfO0NA",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HGJJfAqcZJw",
+          "url": "https://www.youtube.com/watch?v=54ysrFu09hA",
           "label": "原始回放"
         }
       ],
@@ -6461,7 +6377,7 @@
       "duration": "2:57:08",
       "type": "直播",
       "status": "youtube",
-      "view_count": 822867,
+      "view_count": 822871,
       "thumbnail": "https://i.ytimg.com/vi/ncKLgF54EBU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBptwMJAE9b-Fo1-bvIlyysPvBThw",
       "sources": [
         {
@@ -6482,7 +6398,7 @@
       "duration": "3:01:47",
       "type": "直播",
       "status": "youtube",
-      "view_count": 949312,
+      "view_count": 949313,
       "thumbnail": "https://i.ytimg.com/vi/SOTADOqG-j4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBJI-drNfK99IvrRpG_AvSsk8fVZg",
       "sources": [
         {
@@ -6524,7 +6440,7 @@
       "duration": "5:28:02",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1472300,
+      "view_count": 1472302,
       "thumbnail": "https://i.ytimg.com/vi/NZxgr2SIAVg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBcZwDRYd1mm4jyCra6Vf0Z0ugU0w",
       "sources": [
         {
@@ -6557,48 +6473,6 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "vltsTKKqzBo",
-      "title": "[PUMMEL PARTY] CAUTION! HIGHLY CONCENTRATED LEVELS OF CUTE!! [ANNOUNCEMENT!]",
-      "scheduled_start": "2021-05-08",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "1:26:43",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 1115920,
-      "thumbnail": "https://i.ytimg.com/vi/vltsTKKqzBo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLADQjT9XeyPgFacx0fA3jIqrjw3lw",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=vltsTKKqzBo",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "AbrLSDa5AJA",
-      "title": "[FRIDAY NIGHT FUNKIN'] holo night funkin' !",
-      "scheduled_start": "2021-04-30",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "1:25:58",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 1414616,
-      "thumbnail": "https://i.ytimg.com/vi/AbrLSDa5AJA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBmVYSJX8xuOePopteiFAkwr5YtNA",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=AbrLSDa5AJA",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
       "id": "ZutroiuVQUE",
       "title": "[Monster Hunter Rise] Learn Hammer",
       "scheduled_start": "2021-04-27",
@@ -6620,46 +6494,193 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "brpnFGiUgMg",
-      "title": "[The Henry Stickmin Collection] hewo hewo",
-      "scheduled_start": null,
+      "id": "htSesevc0fw",
+      "title": "[SUPER METROID] Crocomire!!",
+      "scheduled_start": "2021-04-18",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
-      "duration": "4:54:36",
+      "date_precision": "day",
+      "duration": "3:57:08",
       "type": "直播",
       "status": "youtube",
-      "view_count": 2200000,
-      "thumbnail": "https://i.ytimg.com/vi/brpnFGiUgMg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAEQo1bGy64lCoTEjdQ0_RRUYen6w",
+      "view_count": 337368,
+      "thumbnail": "https://i.ytimg.com/vi/htSesevc0fw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCNywLkltmvNM2fdE3FyUaTXkCs-Q",
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=brpnFGiUgMg",
+          "url": "https://www.youtube.com/watch?v=htSesevc0fw",
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "54ysrFu09hA",
-      "title": "[DEVIL MAY CRY 3] I am Awakened",
-      "scheduled_start": null,
+      "id": "LBpVThIosJo",
+      "title": "[Monster Hunter Rise] charge blade lol",
+      "scheduled_start": "2021-04-08",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
-      "duration": "10:17:56",
+      "date_precision": "day",
+      "duration": "4:34:01",
       "type": "直播",
       "status": "youtube",
-      "view_count": 1200000,
-      "thumbnail": "https://i.ytimg.com/vi/54ysrFu09hA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD3ZhNYHKjCbSjnzJ2ddMI8CmZ-Xg",
+      "view_count": 538171,
+      "thumbnail": "https://i.ytimg.com/vi/LBpVThIosJo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCJ92Ireo6ebeFaZ8WN5npXV6BrPw",
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=54ysrFu09hA",
+          "url": "https://www.youtube.com/watch?v=LBpVThIosJo",
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "dBK0gKW61NU",
+      "title": "[DEBUT STREAM] SHAAAAAARK #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-13",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "53:20",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 6202824,
+      "thumbnail": "https://i.ytimg.com/vi/dBK0gKW61NU/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dBK0gKW61NU",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "Gawr Gura 首场公开直播，日期已由公开视频资料核对为 2020-09-13。"
+    },
+    {
+      "id": "v84sTgJ-2cE",
+      "title": "[DBD] WITH FRIENDS! #HOLODBD",
+      "scheduled_start": "2021-06-20",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:57:33",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 423000,
+      "thumbnail": "https://i.ytimg.com/vi/v84sTgJ-2cE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAtQjgJOtN9vGdZCOn7PtrseAzcrg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=v84sTgJ-2cE",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "fL60MVHAZpY",
+      "title": "decorating my birthday cake!",
+      "scheduled_start": "2021-06-19",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:39:29",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 420000,
+      "thumbnail": "https://i.ytimg.com/vi/fL60MVHAZpY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAHOUgBnHgCjkF3uh9HfsO2h1-D8Q",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fL60MVHAZpY",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "xxspLx0GcOw",
+      "title": "[SCARLET NEXUS] New recruit shark girl reporting in! #HololiveEnglish #ad",
+      "scheduled_start": "2021-06-12",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:25:17",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 411000,
+      "thumbnail": "https://i.ytimg.com/vi/xxspLx0GcOw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDyhX7xvsGWjq6DZMzbMwmHqxPKwA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xxspLx0GcOw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "oVX9pWvd9B0",
+      "title": "[Bowsers Fury] BOWSERS A WHAT?",
+      "scheduled_start": "2021-06-11",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:05:43",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 435000,
+      "thumbnail": "https://i.ytimg.com/vi/oVX9pWvd9B0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDFPgdyNvLcX91HSZ49e9fDDRtBRg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oVX9pWvd9B0",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "2QPTyJ_HCKs",
+      "title": "[SUBNAUTICA: BELOW ZERO] I own these waters.",
+      "scheduled_start": "2021-05-30",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "5:06:25",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 756000,
+      "thumbnail": "https://i.ytimg.com/vi/2QPTyJ_HCKs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCQvMZlJnOXRyqCbXLUMy7qki25QQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2QPTyJ_HCKs",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "HGJJfAqcZJw",
+      "title": "[DBD] shark is hungry for ...human",
+      "scheduled_start": "2021-05-28",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:34:48",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 803000,
+      "thumbnail": "https://i.ytimg.com/vi/HGJJfAqcZJw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLArdlSfsDV3ICQm3ElVak3pEfO0NA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HGJJfAqcZJw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
       "id": "rkBw64E8Tu4",
@@ -6725,6 +6746,27 @@
       "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
     },
     {
+      "id": "vltsTKKqzBo",
+      "title": "[PUMMEL PARTY] CAUTION! HIGHLY CONCENTRATED LEVELS OF CUTE!! [ANNOUNCEMENT!]",
+      "scheduled_start": "2021-05-08",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:26:43",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1100000,
+      "thumbnail": "https://i.ytimg.com/vi/vltsTKKqzBo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLADQjT9XeyPgFacx0fA3jIqrjw3lw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vltsTKKqzBo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
       "id": "QdG2fpj1ybk",
       "title": "【NEW OUTFIT REVEAL】Gawr Gura #CatShark",
       "scheduled_start": null,
@@ -6786,6 +6828,27 @@
         }
       ],
       "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "AbrLSDa5AJA",
+      "title": "[FRIDAY NIGHT FUNKIN'] holo night funkin' !",
+      "scheduled_start": "2021-04-30",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:25:58",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1400000,
+      "thumbnail": "https://i.ytimg.com/vi/AbrLSDa5AJA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBmVYSJX8xuOePopteiFAkwr5YtNA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AbrLSDa5AJA",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
       "id": "iH2ZcHxKBpk",
@@ -6893,27 +6956,6 @@
       "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
     },
     {
-      "id": "htSesevc0fw",
-      "title": "[SUPER METROID] Crocomire!!",
-      "scheduled_start": null,
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "unknown",
-      "duration": "3:57:08",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 337000,
-      "thumbnail": "https://i.ytimg.com/vi/htSesevc0fw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCNywLkltmvNM2fdE3FyUaTXkCs-Q",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=htSesevc0fw",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
-    },
-    {
       "id": "YYz0Bd5GHxs",
       "title": "[DEVIL MAY CRY 5] dande",
       "scheduled_start": null,
@@ -7013,27 +7055,6 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=eeTy-o1q5dU",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
-    },
-    {
-      "id": "LBpVThIosJo",
-      "title": "[Monster Hunter Rise] charge blade lol",
-      "scheduled_start": null,
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "unknown",
-      "duration": "4:34:01",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 538000,
-      "thumbnail": "https://i.ytimg.com/vi/LBpVThIosJo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCJ92Ireo6ebeFaZ8WN5npXV6BrPw",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LBpVThIosJo",
           "label": "原始回放"
         }
       ],
@@ -7544,26 +7565,1895 @@
       "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
     },
     {
-      "id": "dBK0gKW61NU",
-      "title": "[DEBUT STREAM] SHAAAAAARK #hololiveEnglish #holoMyth",
-      "scheduled_start": "2020-09-13",
+      "id": "V1Z_-4ArsY4",
+      "title": "[PROJECT DIVA: MEGA MIX] MIKUMIKUMIKU",
+      "scheduled_start": null,
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "day",
-      "duration": "53:20",
+      "date_precision": "unknown",
+      "duration": "2:46:24",
       "type": "直播",
       "status": "youtube",
-      "view_count": 6202824,
-      "thumbnail": "https://i.ytimg.com/vi/dBK0gKW61NU/hq720.jpg",
+      "view_count": 1000000,
+      "thumbnail": "https://i.ytimg.com/vi/V1Z_-4ArsY4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAKg8Pb4z_lhgc9T3kdzYJz6J9nEw",
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=dBK0gKW61NU",
+          "url": "https://www.youtube.com/watch?v=V1Z_-4ArsY4",
           "label": "原始回放"
         }
       ],
-      "notes": "Gawr Gura 首场公开直播，日期已由公开视频资料核对为 2020-09-13。"
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "oOPn63RRe40",
+      "title": "[GROOVE COASTER] HERE WE GO RHYTHM HERE WE GO",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:06:40",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 418000,
+      "thumbnail": "https://i.ytimg.com/vi/oOPn63RRe40/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB7Q-FOAkQOzACEyuT61mhE4CHIOw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oOPn63RRe40",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "HmjJwlgfrCY",
+      "title": "【LUIGI'S MANSION 3】get in the vaccum",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:03:49",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 410000,
+      "thumbnail": "https://i.ytimg.com/vi/HmjJwlgfrCY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCk5JqV_7Yhs7NgyFro31eWY6lUUQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HmjJwlgfrCY",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "oSSeSivktnM",
+      "title": "[Papers, Please] Pwease, Sir",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "4:11:08",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1000000,
+      "thumbnail": "https://i.ytimg.com/vi/oSSeSivktnM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCKYX_rZiBEDVeEBiBgRmqn7rHaew",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oSSeSivktnM",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "_5DUrOyIvm0",
+      "title": "[BAKING] Valentines Cake Bake !",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:04:59",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 477000,
+      "thumbnail": "https://i.ytimg.com/vi/_5DUrOyIvm0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCjx2g5BFpMiIbOYBpvrA-HI1NaKQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_5DUrOyIvm0",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "75dUDnCujT4",
+      "title": "[MINECRAFT] SpeedRun Practice",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:04:07",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 543000,
+      "thumbnail": "https://i.ytimg.com/vi/75dUDnCujT4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAXpwe7KRK_qFUvmz97CPxvbb7x3Q",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=75dUDnCujT4",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "s9w2oIVjhLg",
+      "title": "[Journey To The Savage Planet]  DUM²",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:00:46",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 359000,
+      "thumbnail": "https://i.ytimg.com/vi/s9w2oIVjhLg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCltTbS8E0QIGSiQzUYjVGtkc8HRQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=s9w2oIVjhLg",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "kYChcl_6rvs",
+      "title": "[STORYTIME] Let's read Konosuba!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:38:23",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 670000,
+      "thumbnail": "https://i.ytimg.com/vi/kYChcl_6rvs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB5wKij_YMY0gYdxVEKmGkx7aqlYw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kYChcl_6rvs",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "ykwwxmhsgWk",
+      "title": "[MINECRAFT] Hardcore until I  d i e",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "4:49:44",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 928000,
+      "thumbnail": "https://i.ytimg.com/vi/ykwwxmhsgWk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCaq1ReORukzyyviKBSxoMZ93q0DQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ykwwxmhsgWk",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "chBRFpaViVA",
+      "title": "【A Hat in Time & Dead by Daylight】Shark girl stream",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "6:05:51",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 924000,
+      "thumbnail": "https://i.ytimg.com/vi/chBRFpaViVA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB2buPrOmY7n6DgSqC3Rw54rrNCdA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=chBRFpaViVA",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "Kb62_lYilFI",
+      "title": "【LUIGI'S MANSION 3】beatin' up ghosts",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "4:07:24",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 551000,
+      "thumbnail": "https://i.ytimg.com/vi/Kb62_lYilFI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC_t9eC7dnTo677zwf1-HT3KCjALQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Kb62_lYilFI",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "HxV9UAMN12o",
+      "title": "[LUIGI'S MANSION 3] with shark girl",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:58:07",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 844000,
+      "thumbnail": "https://i.ytimg.com/vi/HxV9UAMN12o/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBE-Do0DT0spRI8HDvRCsT9kvR1eQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HxV9UAMN12o",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "By19Fr1_mgc",
+      "title": "[AMNESIA: THE DARK DECENT] A game",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:34:27",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 484000,
+      "thumbnail": "https://i.ytimg.com/vi/By19Fr1_mgc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBCdOLUa52DszUuBa9EVDvUa5IIhQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=By19Fr1_mgc",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "3uMjvR_t30k",
+      "title": "[SKYRIM]  MASTER LEVEL SUFFERING",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:11:11",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 478000,
+      "thumbnail": "https://i.ytimg.com/vi/3uMjvR_t30k/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAQ4qId7IigkLTer7YqqIsMEuLFNw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3uMjvR_t30k",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "w5IDuM98LpM",
+      "title": "[BATTLEBLOCK THEATRE] with Ame!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:40:19",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 537000,
+      "thumbnail": "https://i.ytimg.com/vi/w5IDuM98LpM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBglMD5k7DPuqIbZYrGroMJb3Mdcw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=w5IDuM98LpM",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "eJ5OuEhbNcE",
+      "title": "[MINI KARAOKE] Ft. Princess Connect! Re: Dive!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "56:42",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 650000,
+      "thumbnail": "https://i.ytimg.com/vi/eJ5OuEhbNcE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBw82nbrlb11joJO69YFpTgKLccGQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eJ5OuEhbNcE",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "OhTgLnLjZ-8",
+      "title": "[AMNESIA: THE DARK DECENT] SANITY LOW",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:55:23",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 567000,
+      "thumbnail": "https://i.ytimg.com/vi/OhTgLnLjZ-8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCxZY6I22pY5QlLks130C0PsdFyIQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OhTgLnLjZ-8",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "jJ8EkajpnAo",
+      "title": "[RDR2] yeehaw mode",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:16:33",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 547000,
+      "thumbnail": "https://i.ytimg.com/vi/jJ8EkajpnAo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDAWGNjiRjhJYSJ7Tt6b-TI92lUjg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=jJ8EkajpnAo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "gHuDd_myOUE",
+      "title": "[MINECRAFT] mmm lets build somethin",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:37:49",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 873000,
+      "thumbnail": "https://i.ytimg.com/vi/gHuDd_myOUE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDRrkeS3J_E9cC-nG4uNbch2HN-3A",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gHuDd_myOUE",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "qTwHCC4stu8",
+      "title": "[2MILLION PARTY] HOLOLIVE KARAOKE!! #gurats2M",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "4:24:03",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1800000,
+      "thumbnail": "https://i.ytimg.com/vi/qTwHCC4stu8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB8KHO1pzxzR4feh_piTrEBBNa3rQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qTwHCC4stu8",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "wuUpQStQ6Ss",
+      "title": "[VISAGE] HORROR GAME OF HORRORS",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:33:46",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 855000,
+      "thumbnail": "https://i.ytimg.com/vi/wuUpQStQ6Ss/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC7tXPjKac7_Frm6D25VmgAFZUkXg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wuUpQStQ6Ss",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "3gpkqxvtppM",
+      "title": "[PHOGS!] WOOF WOOF with Watson",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:11:11",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 707000,
+      "thumbnail": "https://i.ytimg.com/vi/3gpkqxvtppM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAZVJuggBKQVFV4vydw1MpgBEetUw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3gpkqxvtppM",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "Fn_-41k38DE",
+      "title": "[SKYRIM] FUS RO DA [MASTER LEVEL]",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "5:17:16",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1100000,
+      "thumbnail": "https://i.ytimg.com/vi/Fn_-41k38DE/hqdefault.jpg?sqp=-oaymwEjCOADEI4CSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD_3c3CLdtAjoRRkLkqwFNmRXh4gw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Fn_-41k38DE",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "3R_lziAXdzI",
+      "title": "[RDR2] cowboy time",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:16:14",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 499000,
+      "thumbnail": "https://i.ytimg.com/vi/3R_lziAXdzI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAUw6Hmgl0FjqNKucENe15o1lOZGg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3R_lziAXdzI",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "EhQlnDw2c_I",
+      "title": "[VISAGE] Shark Scream Simulator",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:34:42",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 884000,
+      "thumbnail": "https://i.ytimg.com/vi/EhQlnDw2c_I/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDkxeLbebMd9peXy4A5m3iA_7lvxw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EhQlnDw2c_I",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "1viouXswSRA",
+      "title": "[RED DEAD REDEMPTION 2] YEEEEEEHAW",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:21:36",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 757000,
+      "thumbnail": "https://i.ytimg.com/vi/1viouXswSRA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCUWw_1cs6YS6QaDG_E4ZSW4xbyWg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1viouXswSRA",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "Lq2ItuAxm-4",
+      "title": "[RING FIT ADVENTURE] SCORE CHALLENGE",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "55:31",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 578000,
+      "thumbnail": "https://i.ytimg.com/vi/Lq2ItuAxm-4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAHJguXYqKGVacopjVUKbVsSbF4Ag",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Lq2ItuAxm-4",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "xarzp5IY26Q",
+      "title": "[MINECRAFT] Comfy nightime building",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:04:01",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 541000,
+      "thumbnail": "https://i.ytimg.com/vi/xarzp5IY26Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD-ve9YHZKl1XJZIF5AbZ3Yq8QD9w",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xarzp5IY26Q",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "huOiq5otFaY",
+      "title": "[MINECRAFT] BLAZE RODS",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:08:29",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 640000,
+      "thumbnail": "https://i.ytimg.com/vi/huOiq5otFaY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCcxqVx5q1Eq6C6NNNTTOpDFBTVSw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=huOiq5otFaY",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "crlXJYrlX8E",
+      "title": "[Mario Kart 8DX] DRIFT",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:01:18",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 500000,
+      "thumbnail": "https://i.ytimg.com/vi/crlXJYrlX8E/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB4fDfkHjmABgn0pff8qjDKGEC4nw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=crlXJYrlX8E",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "Ol6fOYndCn8",
+      "title": "[RING FIT ADVENTURE] Level 30 MAX SWEAT",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:25:36",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 603000,
+      "thumbnail": "https://i.ytimg.com/vi/Ol6fOYndCn8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAElV02WHTjKmfGAyyu0ctitxLPMA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ol6fOYndCn8",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "o6lnSnqn3Uc",
+      "title": "[LET'S COOK] ...MEATLOAF... asmr",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:31:51",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 603000,
+      "thumbnail": "https://i.ytimg.com/vi/o6lnSnqn3Uc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBV5e4I82tugDH2OtjLFDfTUTuI2A",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o6lnSnqn3Uc",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "K6P9kaXPrqQ",
+      "title": "[HAPPY NEW YEAR 2021] Happy A Year",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:03:14",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 758000,
+      "thumbnail": "https://i.ytimg.com/vi/K6P9kaXPrqQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCJ5puk6OrLrI5luuhuCJ3lr49OFQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=K6P9kaXPrqQ",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "LVmhc1vsDEs",
+      "title": "[MINECRAFT] Workin on my house",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:13:54",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 646000,
+      "thumbnail": "https://i.ytimg.com/vi/LVmhc1vsDEs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD_TItTd3oZd3zmt3fJfG6ZsMQHXg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LVmhc1vsDEs",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "xIMtb0QVhUY",
+      "title": "[MINECRAFT] Let's AFK [I GOT THE FORK]",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:29:56",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 575000,
+      "thumbnail": "https://i.ytimg.com/vi/xIMtb0QVhUY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAvSz62Y93UaAzLTqDr9R71kdsUyA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xIMtb0QVhUY",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "Im33aBeSyf0",
+      "title": "[MINECRAFT] Comfy Cozy Minecraft",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:35:21",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 515000,
+      "thumbnail": "https://i.ytimg.com/vi/Im33aBeSyf0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBthlEiK1th3pYRlTe5d7rvEi2vPQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Im33aBeSyf0",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "pc9ptF7A5ec",
+      "title": "[MINECRAFT] TRIDENT FARM COMPLETION BABY",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:06:08",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 701000,
+      "thumbnail": "https://i.ytimg.com/vi/pc9ptF7A5ec/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDa9Ay01fn0PpNIOQzjNsKBTry6Zg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pc9ptF7A5ec",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "xOGu6Jcl7vs",
+      "title": "[COOKIE BAKING] Masterbaker!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:10:53",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 611000,
+      "thumbnail": "https://i.ytimg.com/vi/xOGu6Jcl7vs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLClL5N5aOC3EOalOs1d1fTzxiiIqw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xOGu6Jcl7vs",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "XyZZOGO4KqY",
+      "title": "[MINECRAFT] TRIDENT FARM",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "4:11:29",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 990000,
+      "thumbnail": "https://i.ytimg.com/vi/XyZZOGO4KqY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDW-7TJlsH9vuNUkytpzL1QCV06-g",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XyZZOGO4KqY",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "r_kg-SjUS_I",
+      "title": "[MINECRAFT] HAPPY HOLODAYS!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:28:29",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 576000,
+      "thumbnail": "https://i.ytimg.com/vi/r_kg-SjUS_I/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLATkGu49Cb1BWXyjwUGmkaBsP9MQw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=r_kg-SjUS_I",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "yUvzT_Fr_Qw",
+      "title": "[DEAD BY DAYLIGHT] I am going to eat you.",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:12:24",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 351000,
+      "thumbnail": "https://i.ytimg.com/vi/yUvzT_Fr_Qw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAFf_8vbB-MjvU4QEHslsCm_35_EA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=yUvzT_Fr_Qw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "7SqxlCWB-AA",
+      "title": "[BLAZING SAILS] CAPTAIN!!! LOOK!!!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:13:59",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 462000,
+      "thumbnail": "https://i.ytimg.com/vi/7SqxlCWB-AA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCgV3Yq434UjVeW0taQGy-Yi8bjAA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7SqxlCWB-AA",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "ULl8ST69598",
+      "title": "[PORTAL 2] Portal 2 with Ina!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:08:35",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 305000,
+      "thumbnail": "https://i.ytimg.com/vi/ULl8ST69598/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBAFl8MJgiJTleAKwIHuqJkCjE7iQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ULl8ST69598",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "tQcV9eEH7fk",
+      "title": "[MINECRAFT] I Want A Trident!!!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:43:27",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1100000,
+      "thumbnail": "https://i.ytimg.com/vi/tQcV9eEH7fk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB6EQDjVpaj1aSL4vo0NqktFUCxBQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=tQcV9eEH7fk",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "FUe8Fuhfisc",
+      "title": "[PASSPARTOUT] Still hungry, still artist.",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:08:59",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 477000,
+      "thumbnail": "https://i.ytimg.com/vi/FUe8Fuhfisc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA6oHETbZlXZWO4r8-gDoMbFoiQ4w",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FUe8Fuhfisc",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "4BNOrF7Y3eQ",
+      "title": "[MOVIE WATCH-ALONG: DIE HARD] Holly Jolly Hot Blazing Action",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:34:30",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 559000,
+      "thumbnail": "https://i.ytimg.com/vi/4BNOrF7Y3eQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDLSVeOkElzryJvDCCKx_cS4bWxBg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4BNOrF7Y3eQ",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "E7CRmvzB7l4",
+      "title": "[MINECRAFT] Comfy Interior Decorating",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:18:17",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 551000,
+      "thumbnail": "https://i.ytimg.com/vi/E7CRmvzB7l4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCBuI5pwu3OPIE9L7ccnBxoNFI4Iw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=E7CRmvzB7l4",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "HV7bmb6GOiQ",
+      "title": "[Mario Kart 8DX] ZOOOOOOMBA ZOOM",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:02:45",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 346000,
+      "thumbnail": "https://i.ytimg.com/vi/HV7bmb6GOiQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjBHYsIlz2tmw9MvRQ7YdG7PNkHA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HV7bmb6GOiQ",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "hUAd3O5NkwA",
+      "title": "[SSBU] PRACTICE MAKES PROGRESS!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:59:35",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 405000,
+      "thumbnail": "https://i.ytimg.com/vi/hUAd3O5NkwA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAN4KrphxCJeutC4cuJzzXatZS8Lw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hUAd3O5NkwA",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "bwB5dfHnK_M",
+      "title": "[SOMA] To the ARK we go!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:41:07",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 552000,
+      "thumbnail": "https://i.ytimg.com/vi/bwB5dfHnK_M/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAZr2uWzTcqJ2g37phpW_eHrGx-Sw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bwB5dfHnK_M",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "lOoEMQBAcEg",
+      "title": "[MINECRAFT] Fancy some Minecraft, bud?",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:30:38",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 668000,
+      "thumbnail": "https://i.ytimg.com/vi/lOoEMQBAcEg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCQLXMfp9XM-aIgbMwTztTe20d8FA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lOoEMQBAcEg",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "-3pzq5ytMko",
+      "title": "[APEX] WE ARE APEX",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:10:01",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 641000,
+      "thumbnail": "https://i.ytimg.com/vi/-3pzq5ytMko/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBuCF2XO9SLeQgmr3vIGHb7pd2v4w",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-3pzq5ytMko",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "4OqdMmdmAlg",
+      "title": "[RING FIT ADVENTURE] YOGA EPISODE",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:17:15",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 650000,
+      "thumbnail": "https://i.ytimg.com/vi/4OqdMmdmAlg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBeiTazjJTxOD4tTdqkUUH8b32DGQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4OqdMmdmAlg",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "GrocXhe9W1s",
+      "title": "[RING FIT ADVENTURE] LETS SWEAT",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:20:32",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 848000,
+      "thumbnail": "https://i.ytimg.com/vi/GrocXhe9W1s/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBA0mEqVVm1M3Hsj4zxdaqGQzcR-g",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GrocXhe9W1s",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "xvIOa3lafmk",
+      "title": "[PORTAL 2] BRAINCELL SMASH",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:35:15",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 333000,
+      "thumbnail": "https://i.ytimg.com/vi/xvIOa3lafmk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDBENa4qDvR12WU9XZugkp-lakVZA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xvIOa3lafmk",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "VvRUkuw7j4U",
+      "title": "[TAIKO NO TATSUJIN: RHYTHMIC ADVENTURE PACK] DON DON DON",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:51:54",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 978000,
+      "thumbnail": "https://i.ytimg.com/vi/VvRUkuw7j4U/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAOIA7JwTxTiXjAjhfzijsZaApq6A",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VvRUkuw7j4U",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "zTpDbwyt5Gw",
+      "title": "[SUPERLIMINAL] Bow to my big brain",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:18:50",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 713000,
+      "thumbnail": "https://i.ytimg.com/vi/zTpDbwyt5Gw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCrYRXYXOzkERarX8ofq55TV-Ssbw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zTpDbwyt5Gw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "pvck6LiHk1A",
+      "title": "[PORTAL 2] COMMENCE BRAINCELL RUB!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:57:03",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 745000,
+      "thumbnail": "https://i.ytimg.com/vi/pvck6LiHk1A/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCY_Ljj7Bia5tNUoRqAP6cmfKnu_g",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pvck6LiHk1A",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "ey23zk5lfkM",
+      "title": "[ASK GURA] Super chat, Let's catch up!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:34:55",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 714000,
+      "thumbnail": "https://i.ytimg.com/vi/ey23zk5lfkM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBjq8C9huKFjQC5QgRgbdNT_0GKxA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ey23zk5lfkM",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "Ru_CsPotDOE",
+      "title": "[MINECRAFT] Let's build a Creeper Farm!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:03:22",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 844000,
+      "thumbnail": "https://i.ytimg.com/vi/Ru_CsPotDOE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA9GSr_v3MAqRlSiPwGIyPEEqIJ6A",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ru_CsPotDOE",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "YQAcWQ8mlUQ",
+      "title": "[SOMA] DEEP SEA SHARK",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:09:21",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 587000,
+      "thumbnail": "https://i.ytimg.com/vi/YQAcWQ8mlUQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB3vS-icfa-aiQYH1sbyiqHLoWiLg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YQAcWQ8mlUQ",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "iJQYVRQZsWM",
+      "title": "[DONT STARVE TOGETHER] BUT I'm.. hungry",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:33:12",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 384000,
+      "thumbnail": "https://i.ytimg.com/vi/iJQYVRQZsWM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD6tuDZVkIkfCxtgzhvZdJ9FySH9Q",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=iJQYVRQZsWM",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "7VTwCQCxFxM",
+      "title": "[SUPERLIMINAL] Time for brain exercise",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:03:13",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 653000,
+      "thumbnail": "https://i.ytimg.com/vi/7VTwCQCxFxM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDeryx-JYd5r5ymFh9OKX6JFa9DyQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7VTwCQCxFxM",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "bJjNnsWK_4U",
+      "title": "[SOMA] OH MAN",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:48:26",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 658000,
+      "thumbnail": "https://i.ytimg.com/vi/bJjNnsWK_4U/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD_34a-qCfMcd_UDmTzwQijyKZ7fw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bJjNnsWK_4U",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "ZmTcW28YEgo",
+      "title": "[MINECRAFT] MINECRAFT",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:02:53",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 835000,
+      "thumbnail": "https://i.ytimg.com/vi/ZmTcW28YEgo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAsVwKAsQD6nc3PPCjeIMRPPii4OQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZmTcW28YEgo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "b8gI18LlvGc",
+      "title": "[PASSPARTOUT] I AM HUNGRY ARTIST",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:37:52",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 632000,
+      "thumbnail": "https://i.ytimg.com/vi/b8gI18LlvGc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDfYBmeOJTE0p1IdteKh5C_u-kgFw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=b8gI18LlvGc",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "A-nYDXNafUU",
+      "title": "[MINECRAFT] More like BUILDcraft",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:49:40",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 627000,
+      "thumbnail": "https://i.ytimg.com/vi/A-nYDXNafUU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBOZCPmsNtJ_Qp-QveKrUiqxVGJzQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=A-nYDXNafUU",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "lMFrn59TN_c",
+      "title": "[MINECRAFT] WHERE AM I? #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:33:01",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1400000,
+      "thumbnail": "https://i.ytimg.com/vi/lMFrn59TN_c/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLALT8EVm8FMyKaBEm7nlFFBkIxaRA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lMFrn59TN_c",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "fFnWORBQZJg",
+      "title": "[OUTLAST: WHISTLE BLOWER] MILES? #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:33:38",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 980000,
+      "thumbnail": "https://i.ytimg.com/vi/fFnWORBQZJg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB6MtB3mObbTN3q5crtdsDIB1fMWQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fFnWORBQZJg",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "oU2V7KHBj5I",
+      "title": "[PHASMOPHOBIA] IM GOIN IN SOLO #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:33:56",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 847000,
+      "thumbnail": "https://i.ytimg.com/vi/oU2V7KHBj5I/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC4N1FKIgt8K1nyfQdswWe6wH4PkQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oU2V7KHBj5I",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "ydkLps8LXzo",
+      "title": "[AMONG US] BODY? DOKO?",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:07:27",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 955000,
+      "thumbnail": "https://i.ytimg.com/vi/ydkLps8LXzo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAcOTdHZr3HOk8uauUE9IhCqBcK8A",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ydkLps8LXzo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "EBIn-P0bgNY",
+      "title": "[A WAY OUT] WE'RE COMING FOR YOU HARVEY",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:34:03",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1000000,
+      "thumbnail": "https://i.ytimg.com/vi/EBIn-P0bgNY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDHeWzFw99B25FdCmNclRAZL2X8AA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EBIn-P0bgNY",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "4ejfLJKUasw",
+      "title": "[PHASMOPHOBIA] SURPRISE GHOST HUNT!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:38:50",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1400000,
+      "thumbnail": "https://i.ytimg.com/vi/4ejfLJKUasw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAR1zjylnWf-CYX_-sRZNJxp1KhIw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4ejfLJKUasw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "QEk3MsGsL4o",
+      "title": "[PROTEIN FOR MUSCLE] BROTEIN #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:03:26",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 549000,
+      "thumbnail": "https://i.ytimg.com/vi/QEk3MsGsL4o/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDa0VWYJ8uTh5eiLYKxRhlRcJQ-Ow",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QEk3MsGsL4o",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "59ZVfIubzn0",
+      "title": "[A WAY OUT] PRISON BREAK!",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:01:57",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1200000,
+      "thumbnail": "https://i.ytimg.com/vi/59ZVfIubzn0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDPfQBQtD-JXx2EPfVX2TlRKYZW3A",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=59ZVfIubzn0",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "hsRdNVPlYCE",
+      "title": "[PHASMOPHOBIA] WHO YA GONNA CALL? #GAWRGURA #HololiveEN",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:04:43",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1200000,
+      "thumbnail": "https://i.ytimg.com/vi/hsRdNVPlYCE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBv3A_H-zv12JFtspl7mCwyGw5i3Q",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hsRdNVPlYCE",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "pAVJQj5ZBHo",
+      "title": "[SECRET NEIGHBOR]  TRICK OR TREAT!  #GAWRGURA #HololiveEnglish",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:21:17",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 588000,
+      "thumbnail": "https://i.ytimg.com/vi/pAVJQj5ZBHo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDuqolSIGvskUStUnu7nhmkxHX6IA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pAVJQj5ZBHo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "NHqeoW8918Q",
+      "title": "[DEAD BY DAYLIGHT] run. #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "4:10:50",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 949000,
+      "thumbnail": "https://i.ytimg.com/vi/NHqeoW8918Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCTCbLzaliCVOk5jiilomFlpZaC0g",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=NHqeoW8918Q",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "YGDy7j2rQPA",
+      "title": "[LEFT4DEAD2] YA BETTER RUN #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:08:31",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1100000,
+      "thumbnail": "https://i.ytimg.com/vi/YGDy7j2rQPA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD1-2y9WilzIp8WhjgKkbjHNTFyIg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YGDy7j2rQPA",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "372fjz1T80I",
+      "title": "[AMONG US] I CAN SMELL YOU #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:29:26",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1000000,
+      "thumbnail": "https://i.ytimg.com/vi/372fjz1T80I/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAsHVYuHHK9Owjz0Rsp9sSysRO-OQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=372fjz1T80I",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "DkvVS3C0hdY",
+      "title": "[MINECRAFT] We're not lost.....right?",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:56:40",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1600000,
+      "thumbnail": "https://i.ytimg.com/vi/DkvVS3C0hdY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD8wEilgUlAYI2U1X9LXdQOtJO0mw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DkvVS3C0hdY",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "hDGsg-X6kTk",
+      "title": "[AMONG US] SHARK IS NOT SUS #holoAmon9us",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:31:23",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1300000,
+      "thumbnail": "https://i.ytimg.com/vi/hDGsg-X6kTk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAMrRQN5LPrLwA2J2HWn9Zko5rOXQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hDGsg-X6kTk",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "YTbvDqCYID8",
+      "title": "[MINECRAFT] MOM? IM LOST. #GAWRGURA #HololiveEnglish",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:21:56",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1000000,
+      "thumbnail": "https://i.ytimg.com/vi/YTbvDqCYID8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDCnwdH4fSHV1kV-4BSgUwIqylX5Q",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YTbvDqCYID8",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "J0PP9sRtS1I",
+      "title": "[SUPERCHAT READING] Thank you.",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:35:56",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 836000,
+      "thumbnail": "https://i.ytimg.com/vi/J0PP9sRtS1I/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCfC2BXA_8WgQ4Mmbfj38Ql508NWw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=J0PP9sRtS1I",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "HvUqcK9VZn8",
+      "title": "[MINECRAFT] MISCHIEF #GAWRGURA #HololiveEnglish",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "2:13:54",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1100000,
+      "thumbnail": "https://i.ytimg.com/vi/HvUqcK9VZn8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBTvOADSTO-AjbFjFk0nJDC_Fm3cQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HvUqcK9VZn8",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "TLlOzfKKyak",
+      "title": "[AMNESIA REBIRTH] ZOOOOM! #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:19:31",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 606000,
+      "thumbnail": "https://i.ytimg.com/vi/TLlOzfKKyak/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB0mtLtULdOULPbn3r3rnGLHz-FaQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TLlOzfKKyak",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "_SPMBagUQjw",
+      "title": "[AMNESIA REBIRTH] INTO THE DARKNESS WE GO! #GAWRGURA",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:02:56",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 855000,
+      "thumbnail": "https://i.ytimg.com/vi/_SPMBagUQjw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAjL9S5xavfRXhSVkmQFONenXK9RA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_SPMBagUQjw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "w1cjfFxHvgg",
+      "title": "[MINECRAFT] DIAMOND #GAWRGURA #HololiveEnglish",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "4:59:59",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1100000,
+      "thumbnail": "https://i.ytimg.com/vi/w1cjfFxHvgg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCnQvC9HBE1-Ond-OY9DCNiJJ24JQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=w1cjfFxHvgg",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "pZSsFzCFqJM",
+      "title": "[MINECRAFT] NETHER  #HololiveEnglish",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "1:52:58",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 739000,
+      "thumbnail": "https://i.ytimg.com/vi/pZSsFzCFqJM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDB9YuODG1_KsnnDtCuMdt8lxbM5g",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pZSsFzCFqJM",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+    },
+    {
+      "id": "hrgLfb-uLe8",
+      "title": "[DARK DECEPTION] CLOWN! #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": null,
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "unknown",
+      "duration": "3:14:35",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 990000,
+      "thumbnail": "https://i.ytimg.com/vi/hrgLfb-uLe8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBjBBqp3eyKIH6YbPl2fOuI2LhNEQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hrgLfb-uLe8",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
     }
   ],
   "works": []
-}
+}\n
