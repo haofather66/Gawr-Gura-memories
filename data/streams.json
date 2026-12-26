@@ -8890,10 +8890,10 @@
     {
       "id": "bJjNnsWK_4U",
       "title": "[SOMA] OH MAN",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-21",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:48:26",
       "type": "直播",
       "status": "youtube",
@@ -8906,15 +8906,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "ZmTcW28YEgo",
       "title": "[MINECRAFT] MINECRAFT",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-20",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:02:53",
       "type": "直播",
       "status": "youtube",
@@ -8927,15 +8927,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "b8gI18LlvGc",
       "title": "[PASSPARTOUT] I AM HUNGRY ARTIST",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-20",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:37:52",
       "type": "直播",
       "status": "youtube",
@@ -8948,15 +8948,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "A-nYDXNafUU",
       "title": "[MINECRAFT] More like BUILDcraft",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-17",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:49:40",
       "type": "直播",
       "status": "youtube",
@@ -8969,15 +8969,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "lMFrn59TN_c",
       "title": "[MINECRAFT] WHERE AM I? #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-15",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:33:01",
       "type": "直播",
       "status": "youtube",
@@ -8990,15 +8990,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "fFnWORBQZJg",
       "title": "[OUTLAST: WHISTLE BLOWER] MILES? #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-14",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:33:38",
       "type": "直播",
       "status": "youtube",
@@ -9011,7 +9011,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "oU2V7KHBj5I",
