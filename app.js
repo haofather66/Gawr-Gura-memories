@@ -54,6 +54,7 @@ function renderStats() {
   const works = state.data.works || [];
   const replayCount = streams.filter((stream) => stream.sources?.some((source) => source.url)).length;
   const pendingCount = streams.filter((stream) => !stream.status || stream.status === "pending").length;
+  const datePendingCount = streams.filter((stream) => !(stream.actual_start || stream.scheduled_start)).length;
   const confirmedCount = streams.filter((stream) => ["confirmed", "youtube", "bilibili"].includes(stream.status)).length;
   const total = streams.length;
   $("#stat-streams").textContent = total;
@@ -62,8 +63,10 @@ function renderStats() {
   $("#stat-works").textContent = works.length;
   $("#progress-label").textContent = `${confirmedCount} / ${total}`;
   $("#progress-fill").style.width = total ? `${Math.round((confirmedCount / total) * 100)}%` : "0%";
-  $("#archive-status").textContent = total ? `${confirmedCount} 场已确认` : "准备收录";
-  $("#archive-subtitle").textContent = total ? `${pendingCount} 场仍需补充来源。` : "先建立直播主索引，再逐场补齐回放。";
+  $("#archive-status").textContent = total ? `${confirmedCount} 场已收录` : "准备收录";
+  $("#archive-subtitle").textContent = total
+    ? (pendingCount ? `${pendingCount} 场仍需补充来源，${datePendingCount} 场日期待核实。` : `${datePendingCount} 场日期待核实，首场已校正为 2020-09-13。`)
+    : "先建立直播主索引，再逐场补齐回放。";
   $("#data-note").textContent = total
     ? `${state.data.meta.collection_note || `当前收录 ${total} 场直播，二创与切片 ${works.length} 条。`}`
     : "暂无直播数据。将数据写入 data/streams.json 后，页面会自动渲染。";
