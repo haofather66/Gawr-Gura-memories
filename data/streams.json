@@ -20,32 +20,11 @@
       "Gawr Gura archive"
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
-    "collection_status": "public_youtube_fully_rechecked",
-    "collection_note": "已直接读取 YouTube 公开视频主页日期，449 场直播日期均已核对。",
+    "collection_status": "public_youtube_rechecked_with_earliest_list",
+    "collection_note": "Rechecked earliest channel list and added 19 omitted early streams.",
     "last_imported_at": "2026-12-26T07:02:50.096Z"
   },
   "streams": [
-    {
-      "id": "EAdh6m3E3UI",
-      "title": "【Graduation 3D Mini Live - Gawr Gura】",
-      "scheduled_start": "2025-04-30",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "26:19",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 2899574,
-      "thumbnail": "https://i.ytimg.com/vi/EAdh6m3E3UI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD4nTP5rHwkPdCfm0LU9lMqa4l8tg",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=EAdh6m3E3UI",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
     {
       "id": "D5XrQD2RkUw",
       "title": "【UNO】myth 5 ever!",
@@ -62,6 +41,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=D5XrQD2RkUw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "EAdh6m3E3UI",
+      "title": "【Graduation 3D Mini Live - Gawr Gura】",
+      "scheduled_start": "2025-04-30",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "26:19",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 2899574,
+      "thumbnail": "https://i.ytimg.com/vi/EAdh6m3E3UI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD4nTP5rHwkPdCfm0LU9lMqa4l8tg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EAdh6m3E3UI",
           "label": "原始回放"
         }
       ],
@@ -3911,27 +3911,6 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "ZKN4N7ED3X8",
-      "title": "【 ARK 】 shARK",
-      "scheduled_start": "2022-01-22",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:18:37",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 898126,
-      "thumbnail": "https://i.ytimg.com/vi/ZKN4N7ED3X8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDRU8gUKTUmkFPuMpV3eVWbzkffsA",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ZKN4N7ED3X8",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
       "id": "NytRuJWwU-w",
       "title": "【Crypt of the NecroDancer】hop to the beat!",
       "scheduled_start": "2022-01-22",
@@ -3947,6 +3926,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=NytRuJWwU-w",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "ZKN4N7ED3X8",
+      "title": "【 ARK 】 shARK",
+      "scheduled_start": "2022-01-22",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:18:37",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 898126,
+      "thumbnail": "https://i.ytimg.com/vi/ZKN4N7ED3X8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDRU8gUKTUmkFPuMpV3eVWbzkffsA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZKN4N7ED3X8",
           "label": "原始回放"
         }
       ],
@@ -4583,27 +4583,6 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "ty_w5XDmFmE",
-      "title": "[DEVIL MAY CRY 4] just busting wbu",
-      "scheduled_start": "2021-11-12",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "2:06:55",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 298685,
-      "thumbnail": "https://i.ytimg.com/vi/ty_w5XDmFmE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjiSdQJLKOGvUOADhZtLPXf6EKNQ",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ty_w5XDmFmE",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
       "id": "9n7_TUJZVdo",
       "title": "【HATSUNE MIKU: COLORFUL STAGE!】 release the miku",
       "scheduled_start": "2021-11-12",
@@ -4619,6 +4598,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=9n7_TUJZVdo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "ty_w5XDmFmE",
+      "title": "[DEVIL MAY CRY 4] just busting wbu",
+      "scheduled_start": "2021-11-12",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:06:55",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 298685,
+      "thumbnail": "https://i.ytimg.com/vi/ty_w5XDmFmE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjiSdQJLKOGvUOADhZtLPXf6EKNQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ty_w5XDmFmE",
           "label": "原始回放"
         }
       ],
@@ -5003,27 +5003,6 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "y8JEGqgFlQA",
-      "title": "METROID DREAD",
-      "scheduled_start": "2021-10-08",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "2:07:29",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 414293,
-      "thumbnail": "https://i.ytimg.com/vi/y8JEGqgFlQA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDCpQh5DeQ8JSJWY9KY0lpDQiZMDQ",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=y8JEGqgFlQA",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
       "id": "odlK05JTJE8",
       "title": "[DBD] chasing my friends !",
       "scheduled_start": "2021-10-08",
@@ -5039,6 +5018,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=odlK05JTJE8",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "y8JEGqgFlQA",
+      "title": "METROID DREAD",
+      "scheduled_start": "2021-10-08",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:07:29",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 414293,
+      "thumbnail": "https://i.ytimg.com/vi/y8JEGqgFlQA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDCpQh5DeQ8JSJWY9KY0lpDQiZMDQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=y8JEGqgFlQA",
           "label": "原始回放"
         }
       ],
@@ -5444,27 +5444,6 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "19Zze0UrLQ4",
-      "title": "[DBD] chase human FUN gao :3",
-      "scheduled_start": "2021-08-27",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "2:36:40",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 540721,
-      "thumbnail": "https://i.ytimg.com/vi/19Zze0UrLQ4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCrKSZLFZcVyKG3s36ZieEiU_5eWw",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=19Zze0UrLQ4",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
       "id": "000D-wUx7kQ",
       "title": "【MARIO KART 8DX TOURNAMENT】nyooooom PRO RACING SHARK gao",
       "scheduled_start": "2021-08-27",
@@ -5480,6 +5459,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=000D-wUx7kQ",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "19Zze0UrLQ4",
+      "title": "[DBD] chase human FUN gao :3",
+      "scheduled_start": "2021-08-27",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:36:40",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 540721,
+      "thumbnail": "https://i.ytimg.com/vi/19Zze0UrLQ4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCrKSZLFZcVyKG3s36ZieEiU_5eWw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=19Zze0UrLQ4",
           "label": "原始回放"
         }
       ],
@@ -6137,6 +6137,27 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
+      "id": "_CEEbyjh4Wo",
+      "title": "[JAWS] Movie watch-along!",
+      "scheduled_start": "2021-06-20",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:17:11",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 373648,
+      "thumbnail": "https://i.ytimg.com/vi/_CEEbyjh4Wo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAb3DGzLB4qhJuj-CXLkvuACLp0HA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_CEEbyjh4Wo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
       "id": "86UdOrzFXxQ",
       "title": "BIRTHDAY PARTY!! #GURABIRTHDAY2021",
       "scheduled_start": "2021-06-20",
@@ -6158,21 +6179,42 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "_CEEbyjh4Wo",
-      "title": "[JAWS] Movie watch-along!",
+      "id": "v84sTgJ-2cE",
+      "title": "[DBD] WITH FRIENDS! #HOLODBD",
       "scheduled_start": "2021-06-20",
       "actual_start": null,
       "actual_end": null,
       "date_precision": "day",
-      "duration": "2:17:11",
+      "duration": "1:57:33",
       "type": "直播",
       "status": "youtube",
-      "view_count": 373648,
-      "thumbnail": "https://i.ytimg.com/vi/_CEEbyjh4Wo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAb3DGzLB4qhJuj-CXLkvuACLp0HA",
+      "view_count": 423000,
+      "thumbnail": "https://i.ytimg.com/vi/v84sTgJ-2cE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAtQjgJOtN9vGdZCOn7PtrseAzcrg",
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=_CEEbyjh4Wo",
+          "url": "https://www.youtube.com/watch?v=v84sTgJ-2cE",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "fL60MVHAZpY",
+      "title": "decorating my birthday cake!",
+      "scheduled_start": "2021-06-19",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:39:29",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 420000,
+      "thumbnail": "https://i.ytimg.com/vi/fL60MVHAZpY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAHOUgBnHgCjkF3uh9HfsO2h1-D8Q",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fL60MVHAZpY",
           "label": "原始回放"
         }
       ],
@@ -6263,6 +6305,48 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
+      "id": "xxspLx0GcOw",
+      "title": "[SCARLET NEXUS] New recruit shark girl reporting in! #HololiveEnglish #ad",
+      "scheduled_start": "2021-06-12",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:25:17",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 411000,
+      "thumbnail": "https://i.ytimg.com/vi/xxspLx0GcOw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDyhX7xvsGWjq6DZMzbMwmHqxPKwA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xxspLx0GcOw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "oVX9pWvd9B0",
+      "title": "[Bowsers Fury] BOWSERS A WHAT?",
+      "scheduled_start": "2021-06-11",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:05:43",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 435000,
+      "thumbnail": "https://i.ytimg.com/vi/oVX9pWvd9B0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDFPgdyNvLcX91HSZ49e9fDDRtBRg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oVX9pWvd9B0",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
       "id": "brpnFGiUgMg",
       "title": "[The Henry Stickmin Collection] hewo hewo",
       "scheduled_start": "2021-06-06",
@@ -6347,6 +6431,48 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
+      "id": "2QPTyJ_HCKs",
+      "title": "[SUBNAUTICA: BELOW ZERO] I own these waters.",
+      "scheduled_start": "2021-05-30",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "5:06:25",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 756000,
+      "thumbnail": "https://i.ytimg.com/vi/2QPTyJ_HCKs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCQvMZlJnOXRyqCbXLUMy7qki25QQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2QPTyJ_HCKs",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "HGJJfAqcZJw",
+      "title": "[DBD] shark is hungry for ...human",
+      "scheduled_start": "2021-05-28",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:34:48",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 803000,
+      "thumbnail": "https://i.ytimg.com/vi/HGJJfAqcZJw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLArdlSfsDV3ICQm3ElVak3pEfO0NA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HGJJfAqcZJw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
       "id": "54ysrFu09hA",
       "title": "[DEVIL MAY CRY 3] I am Awakened",
       "scheduled_start": "2021-05-24",
@@ -6410,279 +6536,6 @@
       "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
-      "id": "yF3WCi2q2-o",
-      "title": "【Resident Evil Village】Finale! Again!【SPOILER WARNING】",
-      "scheduled_start": "2021-05-19",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "5:08:34",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 692904,
-      "thumbnail": "https://i.ytimg.com/vi/yF3WCi2q2-o/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBXDPU1IUA9goYK124iCcnNL1HL4A",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yF3WCi2q2-o",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "NZxgr2SIAVg",
-      "title": "【Resident Evil Village】LETS GOO",
-      "scheduled_start": "2021-05-10",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "5:28:02",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 1472302,
-      "thumbnail": "https://i.ytimg.com/vi/NZxgr2SIAVg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBcZwDRYd1mm4jyCra6Vf0Z0ugU0w",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=NZxgr2SIAVg",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "xOBfWkV1N7w",
-      "title": "【MINECRAFT】hello everynyan",
-      "scheduled_start": "2021-05-09",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:12:56",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 834637,
-      "thumbnail": "https://i.ytimg.com/vi/xOBfWkV1N7w/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDlasgzw5sJeGXJ0Itg_JawYkUvbA",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xOBfWkV1N7w",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "ZutroiuVQUE",
-      "title": "[Monster Hunter Rise] Learn Hammer",
-      "scheduled_start": "2021-04-27",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "5:19:31",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 493272,
-      "thumbnail": "https://i.ytimg.com/vi/ZutroiuVQUE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCk18M6SIvtvcEE8i3MPFVfS4Q4PQ",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ZutroiuVQUE",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "htSesevc0fw",
-      "title": "[SUPER METROID] Crocomire!!",
-      "scheduled_start": "2021-04-18",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:57:08",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 337368,
-      "thumbnail": "https://i.ytimg.com/vi/htSesevc0fw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCNywLkltmvNM2fdE3FyUaTXkCs-Q",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=htSesevc0fw",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "LBpVThIosJo",
-      "title": "[Monster Hunter Rise] charge blade lol",
-      "scheduled_start": "2021-04-08",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "4:34:01",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 538171,
-      "thumbnail": "https://i.ytimg.com/vi/LBpVThIosJo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCJ92Ireo6ebeFaZ8WN5npXV6BrPw",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LBpVThIosJo",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "dBK0gKW61NU",
-      "title": "[DEBUT STREAM] SHAAAAAARK #hololiveEnglish #holoMyth",
-      "scheduled_start": "2020-09-13",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "53:20",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 6202824,
-      "thumbnail": "https://i.ytimg.com/vi/dBK0gKW61NU/hq720.jpg",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=dBK0gKW61NU",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "Gawr Gura 首场公开直播，日期已由公开视频资料核对为 2020-09-13。"
-    },
-    {
-      "id": "v84sTgJ-2cE",
-      "title": "[DBD] WITH FRIENDS! #HOLODBD",
-      "scheduled_start": "2021-06-20",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "1:57:33",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 423000,
-      "thumbnail": "https://i.ytimg.com/vi/v84sTgJ-2cE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAtQjgJOtN9vGdZCOn7PtrseAzcrg",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=v84sTgJ-2cE",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "fL60MVHAZpY",
-      "title": "decorating my birthday cake!",
-      "scheduled_start": "2021-06-19",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "1:39:29",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 420000,
-      "thumbnail": "https://i.ytimg.com/vi/fL60MVHAZpY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAHOUgBnHgCjkF3uh9HfsO2h1-D8Q",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=fL60MVHAZpY",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "xxspLx0GcOw",
-      "title": "[SCARLET NEXUS] New recruit shark girl reporting in! #HololiveEnglish #ad",
-      "scheduled_start": "2021-06-12",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "2:25:17",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 411000,
-      "thumbnail": "https://i.ytimg.com/vi/xxspLx0GcOw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDyhX7xvsGWjq6DZMzbMwmHqxPKwA",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xxspLx0GcOw",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "oVX9pWvd9B0",
-      "title": "[Bowsers Fury] BOWSERS A WHAT?",
-      "scheduled_start": "2021-06-11",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:05:43",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 435000,
-      "thumbnail": "https://i.ytimg.com/vi/oVX9pWvd9B0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDFPgdyNvLcX91HSZ49e9fDDRtBRg",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=oVX9pWvd9B0",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "2QPTyJ_HCKs",
-      "title": "[SUBNAUTICA: BELOW ZERO] I own these waters.",
-      "scheduled_start": "2021-05-30",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "5:06:25",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 756000,
-      "thumbnail": "https://i.ytimg.com/vi/2QPTyJ_HCKs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCQvMZlJnOXRyqCbXLUMy7qki25QQ",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=2QPTyJ_HCKs",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
-      "id": "HGJJfAqcZJw",
-      "title": "[DBD] shark is hungry for ...human",
-      "scheduled_start": "2021-05-28",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:34:48",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 803000,
-      "thumbnail": "https://i.ytimg.com/vi/HGJJfAqcZJw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLArdlSfsDV3ICQm3ElVak3pEfO0NA",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HGJJfAqcZJw",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
-    },
-    {
       "id": "rkBw64E8Tu4",
       "title": "【Resident Evil Village】Finale! Make baby!【SPOILER WARNING】",
       "scheduled_start": "2021-05-19",
@@ -6702,6 +6555,27 @@
         }
       ],
       "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
+    },
+    {
+      "id": "yF3WCi2q2-o",
+      "title": "【Resident Evil Village】Finale! Again!【SPOILER WARNING】",
+      "scheduled_start": "2021-05-19",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "5:08:34",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 692904,
+      "thumbnail": "https://i.ytimg.com/vi/yF3WCi2q2-o/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBXDPU1IUA9goYK124iCcnNL1HL4A",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=yF3WCi2q2-o",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
       "id": "XBmvbhiLADY",
@@ -6744,6 +6618,48 @@
         }
       ],
       "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
+    },
+    {
+      "id": "NZxgr2SIAVg",
+      "title": "【Resident Evil Village】LETS GOO",
+      "scheduled_start": "2021-05-10",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "5:28:02",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 1472302,
+      "thumbnail": "https://i.ytimg.com/vi/NZxgr2SIAVg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBcZwDRYd1mm4jyCra6Vf0Z0ugU0w",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=NZxgr2SIAVg",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
+      "id": "xOBfWkV1N7w",
+      "title": "【MINECRAFT】hello everynyan",
+      "scheduled_start": "2021-05-09",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:12:56",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 834637,
+      "thumbnail": "https://i.ytimg.com/vi/xOBfWkV1N7w/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDlasgzw5sJeGXJ0Itg_JawYkUvbA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xOBfWkV1N7w",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
       "id": "vltsTKKqzBo",
@@ -6872,6 +6788,27 @@
       "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
     },
     {
+      "id": "ZutroiuVQUE",
+      "title": "[Monster Hunter Rise] Learn Hammer",
+      "scheduled_start": "2021-04-27",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "5:19:31",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 493272,
+      "thumbnail": "https://i.ytimg.com/vi/ZutroiuVQUE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCk18M6SIvtvcEE8i3MPFVfS4Q4PQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZutroiuVQUE",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+    },
+    {
       "id": "l5WIG1onKSk",
       "title": "[BATHTUB PIZZA] THE STREAM",
       "scheduled_start": "2021-04-25",
@@ -6954,6 +6891,27 @@
         }
       ],
       "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
+    },
+    {
+      "id": "htSesevc0fw",
+      "title": "[SUPER METROID] Crocomire!!",
+      "scheduled_start": "2021-04-18",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:57:08",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 337368,
+      "thumbnail": "https://i.ytimg.com/vi/htSesevc0fw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCNywLkltmvNM2fdE3FyUaTXkCs-Q",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=htSesevc0fw",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
       "id": "YYz0Bd5GHxs",
@@ -7059,6 +7017,27 @@
         }
       ],
       "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "LBpVThIosJo",
+      "title": "[Monster Hunter Rise] charge blade lol",
+      "scheduled_start": "2021-04-08",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "4:34:01",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 538171,
+      "thumbnail": "https://i.ytimg.com/vi/LBpVThIosJo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCJ92Ireo6ebeFaZ8WN5npXV6BrPw",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LBpVThIosJo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
     },
     {
       "id": "ZdjM4ND53IM",
@@ -7817,27 +7796,6 @@
       "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
-      "id": "By19Fr1_mgc",
-      "title": "[AMNESIA: THE DARK DECENT] A game",
-      "scheduled_start": "2021-02-02",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:34:27",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 484000,
-      "thumbnail": "https://i.ytimg.com/vi/By19Fr1_mgc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBCdOLUa52DszUuBa9EVDvUa5IIhQ",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=By19Fr1_mgc",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
-    },
-    {
       "id": "3uMjvR_t30k",
       "title": "[SKYRIM]  MASTER LEVEL SUFFERING",
       "scheduled_start": "2021-02-02",
@@ -7853,6 +7811,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=3uMjvR_t30k",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "By19Fr1_mgc",
+      "title": "[AMNESIA: THE DARK DECENT] A game",
+      "scheduled_start": "2021-02-02",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:34:27",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 484000,
+      "thumbnail": "https://i.ytimg.com/vi/By19Fr1_mgc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBCdOLUa52DszUuBa9EVDvUa5IIhQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=By19Fr1_mgc",
           "label": "原始回放"
         }
       ],
@@ -7901,27 +7880,6 @@
       "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
-      "id": "OhTgLnLjZ-8",
-      "title": "[AMNESIA: THE DARK DECENT] SANITY LOW",
-      "scheduled_start": "2021-01-29",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "2:55:23",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 567000,
-      "thumbnail": "https://i.ytimg.com/vi/OhTgLnLjZ-8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCxZY6I22pY5QlLks130C0PsdFyIQ",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=OhTgLnLjZ-8",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
-    },
-    {
       "id": "jJ8EkajpnAo",
       "title": "[RDR2] yeehaw mode",
       "scheduled_start": "2021-01-29",
@@ -7937,6 +7895,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=jJ8EkajpnAo",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "OhTgLnLjZ-8",
+      "title": "[AMNESIA: THE DARK DECENT] SANITY LOW",
+      "scheduled_start": "2021-01-29",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:55:23",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 567000,
+      "thumbnail": "https://i.ytimg.com/vi/OhTgLnLjZ-8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCxZY6I22pY5QlLks130C0PsdFyIQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OhTgLnLjZ-8",
           "label": "原始回放"
         }
       ],
@@ -8489,27 +8468,6 @@
       "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
-      "id": "FUe8Fuhfisc",
-      "title": "[PASSPARTOUT] Still hungry, still artist.",
-      "scheduled_start": "2020-12-13",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "2:08:59",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 477000,
-      "thumbnail": "https://i.ytimg.com/vi/FUe8Fuhfisc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA6oHETbZlXZWO4r8-gDoMbFoiQ4w",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=FUe8Fuhfisc",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
-    },
-    {
       "id": "4BNOrF7Y3eQ",
       "title": "[MOVIE WATCH-ALONG: DIE HARD] Holly Jolly Hot Blazing Action",
       "scheduled_start": "2020-12-13",
@@ -8525,6 +8483,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=4BNOrF7Y3eQ",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "FUe8Fuhfisc",
+      "title": "[PASSPARTOUT] Still hungry, still artist.",
+      "scheduled_start": "2020-12-13",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:08:59",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 477000,
+      "thumbnail": "https://i.ytimg.com/vi/FUe8Fuhfisc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA6oHETbZlXZWO4r8-gDoMbFoiQ4w",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FUe8Fuhfisc",
           "label": "原始回放"
         }
       ],
@@ -8552,27 +8531,6 @@
       "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
-      "id": "HV7bmb6GOiQ",
-      "title": "[Mario Kart 8DX] ZOOOOOOMBA ZOOM",
-      "scheduled_start": "2020-12-11",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "1:02:45",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 346000,
-      "thumbnail": "https://i.ytimg.com/vi/HV7bmb6GOiQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjBHYsIlz2tmw9MvRQ7YdG7PNkHA",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HV7bmb6GOiQ",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
-    },
-    {
       "id": "hUAd3O5NkwA",
       "title": "[SSBU] PRACTICE MAKES PROGRESS!",
       "scheduled_start": "2020-12-11",
@@ -8588,6 +8546,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=hUAd3O5NkwA",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "HV7bmb6GOiQ",
+      "title": "[Mario Kart 8DX] ZOOOOOOMBA ZOOM",
+      "scheduled_start": "2020-12-11",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:02:45",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 346000,
+      "thumbnail": "https://i.ytimg.com/vi/HV7bmb6GOiQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjBHYsIlz2tmw9MvRQ7YdG7PNkHA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HV7bmb6GOiQ",
           "label": "原始回放"
         }
       ],
@@ -8615,27 +8594,6 @@
       "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
-      "id": "lOoEMQBAcEg",
-      "title": "[MINECRAFT] Fancy some Minecraft, bud?",
-      "scheduled_start": "2020-12-09",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "2:30:38",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 668000,
-      "thumbnail": "https://i.ytimg.com/vi/lOoEMQBAcEg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCQLXMfp9XM-aIgbMwTztTe20d8FA",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=lOoEMQBAcEg",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
-    },
-    {
       "id": "-3pzq5ytMko",
       "title": "[APEX] WE ARE APEX",
       "scheduled_start": "2020-12-09",
@@ -8651,6 +8609,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=-3pzq5ytMko",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "lOoEMQBAcEg",
+      "title": "[MINECRAFT] Fancy some Minecraft, bud?",
+      "scheduled_start": "2020-12-09",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:30:38",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 668000,
+      "thumbnail": "https://i.ytimg.com/vi/lOoEMQBAcEg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCQLXMfp9XM-aIgbMwTztTe20d8FA",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lOoEMQBAcEg",
           "label": "原始回放"
         }
       ],
@@ -8846,27 +8825,6 @@
       "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
-      "id": "iJQYVRQZsWM",
-      "title": "[DONT STARVE TOGETHER] BUT I'm.. hungry",
-      "scheduled_start": "2020-11-22",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "1:33:12",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 384000,
-      "thumbnail": "https://i.ytimg.com/vi/iJQYVRQZsWM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD6tuDZVkIkfCxtgzhvZdJ9FySH9Q",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=iJQYVRQZsWM",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
-    },
-    {
       "id": "7VTwCQCxFxM",
       "title": "[SUPERLIMINAL] Time for brain exercise",
       "scheduled_start": "2020-11-22",
@@ -8882,6 +8840,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=7VTwCQCxFxM",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "iJQYVRQZsWM",
+      "title": "[DONT STARVE TOGETHER] BUT I'm.. hungry",
+      "scheduled_start": "2020-11-22",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:33:12",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 384000,
+      "thumbnail": "https://i.ytimg.com/vi/iJQYVRQZsWM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD6tuDZVkIkfCxtgzhvZdJ9FySH9Q",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=iJQYVRQZsWM",
           "label": "原始回放"
         }
       ],
@@ -8909,27 +8888,6 @@
       "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
-      "id": "ZmTcW28YEgo",
-      "title": "[MINECRAFT] MINECRAFT",
-      "scheduled_start": "2020-11-20",
-      "actual_start": null,
-      "actual_end": null,
-      "date_precision": "day",
-      "duration": "3:02:53",
-      "type": "直播",
-      "status": "youtube",
-      "view_count": 835000,
-      "thumbnail": "https://i.ytimg.com/vi/ZmTcW28YEgo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAsVwKAsQD6nc3PPCjeIMRPPii4OQ",
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ZmTcW28YEgo",
-          "label": "原始回放"
-        }
-      ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
-    },
-    {
       "id": "b8gI18LlvGc",
       "title": "[PASSPARTOUT] I AM HUNGRY ARTIST",
       "scheduled_start": "2020-11-20",
@@ -8945,6 +8903,27 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=b8gI18LlvGc",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "ZmTcW28YEgo",
+      "title": "[MINECRAFT] MINECRAFT",
+      "scheduled_start": "2020-11-20",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "3:02:53",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 835000,
+      "thumbnail": "https://i.ytimg.com/vi/ZmTcW28YEgo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAsVwKAsQD6nc3PPCjeIMRPPii4OQ",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZmTcW28YEgo",
           "label": "原始回放"
         }
       ],
@@ -9453,6 +9432,426 @@
         }
       ],
       "notes": "日期直接读取自 YouTube 公开视频主页。"
+    },
+    {
+      "id": "oLfPxPzDt5M",
+      "title": "[MINECRAFT] ADVENTURE!! #GAWRGURA #HololiveEnglish",
+      "scheduled_start": "2020-10-14",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/oLfPxPzDt5M/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oLfPxPzDt5M",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "xo3z5bEYTE8",
+      "title": "[ASK GURA!] LETS CHAT! #GAWRGURA #HololiveEnglish",
+      "scheduled_start": "2020-10-13",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/xo3z5bEYTE8/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xo3z5bEYTE8",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "3_mDtToNWLQ",
+      "title": "[MINECRAFT] TIME TO ENCHANT #GAWRGURA #HololiveEnglish",
+      "scheduled_start": "2020-10-12",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/3_mDtToNWLQ/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3_mDtToNWLQ",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "NS3_sNTwIRw",
+      "title": "[MINECRAFT] HOLO EN SERVER #HololiveEnglish",
+      "scheduled_start": "2020-10-11",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/NS3_sNTwIRw/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=NS3_sNTwIRw",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "OlJQItn5Z2o",
+      "title": "[MINECRAFT] BUILD ATLANTIS #GAWRGURA #HololiveEnglish",
+      "scheduled_start": "2020-10-09",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/OlJQItn5Z2o/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OlJQItn5Z2o",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "70a8vmWrGKU",
+      "title": "[BIPED] CERTIFIED CO OP PROS #GAWRGURA #HololiveEnglish",
+      "scheduled_start": "2020-10-08",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/70a8vmWrGKU/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=70a8vmWrGKU",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "6p058FW3BVQ",
+      "title": "[DARK DECEPTION] AGAIN! #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-10-06",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/6p058FW3BVQ/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=6p058FW3BVQ",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "KwCqLkbo9BA",
+      "title": "[DEADY BY DAYLIGHT] WE LOOP #GAWRGURA #HololiveEnglish",
+      "scheduled_start": "2020-10-03",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/KwCqLkbo9BA/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=KwCqLkbo9BA",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "1AIMAiWweOA",
+      "title": "[OUTLAST] I AM RUNNING",
+      "scheduled_start": "2020-10-02",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/1AIMAiWweOA/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1AIMAiWweOA",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "wVFL5nf9t5M",
+      "title": "[FALL GUYS] SHARKOUR!! #GAWRGURA #HololiveEnglish",
+      "scheduled_start": "2020-10-01",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/wVFL5nf9t5M/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wVFL5nf9t5M",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "TAGu-XSRmD4",
+      "title": "[DEAD BY DAYLIGHT] APEX SENSES #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-26",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/TAGu-XSRmD4/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TAGu-XSRmD4",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "IWRRxHDuqlU",
+      "title": "[TABS] Gura is Battle Master #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-24",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/IWRRxHDuqlU/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=IWRRxHDuqlU",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "lChz0VWSnwA",
+      "title": "[SURGEON SIMULATOR 2] We are CERTIFIED #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-23",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/lChz0VWSnwA/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lChz0VWSnwA",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "nnE0fyh-E8w",
+      "title": "[DARK DECEPTION] MONKEY #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-20",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/nnE0fyh-E8w/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nnE0fyh-E8w",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "gbFmjh8ucSo",
+      "title": "YOU ARE SUPER, SHARK! #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-19",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/gbFmjh8ucSo/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gbFmjh8ucSo",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "97w16cYskVI",
+      "title": "[BIG NEWS] SHARK SHARK SHARK!! #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-17",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/97w16cYskVI/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=97w16cYskVI",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "cCOJqSrbiIA",
+      "title": "[PLUG & PLAY] FACE GOES WHERE? #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-17",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/cCOJqSrbiIA/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cCOJqSrbiIA",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "9LwxW7WUTKs",
+      "title": "[TABS] THIS BATTLE WILL BE LEGENDARY #GAWRGURA #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-16",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/9LwxW7WUTKs/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9LwxW7WUTKs",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "cOo10ndXtmk",
+      "title": "[MANEATER] I am hungry #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-14",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": null,
+      "type": "直播",
+      "status": "youtube",
+      "view_count": null,
+      "thumbnail": "https://i.ytimg.com/vi/cOo10ndXtmk/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cOo10ndXtmk",
+          "label": "original replay"
+        }
+      ],
+      "notes": "Added from earliest channel list and checked against public YouTube page."
+    },
+    {
+      "id": "dBK0gKW61NU",
+      "title": "[DEBUT STREAM] SHAAAAAARK #hololiveEnglish #holoMyth",
+      "scheduled_start": "2020-09-13",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "53:20",
+      "type": "直播",
+      "status": "youtube",
+      "view_count": 6202824,
+      "thumbnail": "https://i.ytimg.com/vi/dBK0gKW61NU/hq720.jpg",
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dBK0gKW61NU",
+          "label": "原始回放"
+        }
+      ],
+      "notes": "Gawr Gura 首场公开直播，日期已由公开视频资料核对为 2020-09-13。"
     }
   ],
   "works": []
