@@ -7630,10 +7630,10 @@
     {
       "id": "oSSeSivktnM",
       "title": "[Papers, Please] Pwease, Sir",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-17",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:11:08",
       "type": "直播",
       "status": "youtube",
@@ -7646,15 +7646,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "_5DUrOyIvm0",
       "title": "[BAKING] Valentines Cake Bake !",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-15",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:04:59",
       "type": "直播",
       "status": "youtube",
@@ -7667,15 +7667,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "75dUDnCujT4",
       "title": "[MINECRAFT] SpeedRun Practice",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-14",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:04:07",
       "type": "直播",
       "status": "youtube",
@@ -7688,15 +7688,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "s9w2oIVjhLg",
       "title": "[Journey To The Savage Planet]  DUM²",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-13",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:00:46",
       "type": "直播",
       "status": "youtube",
@@ -7709,15 +7709,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "kYChcl_6rvs",
       "title": "[STORYTIME] Let's read Konosuba!",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-11",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:38:23",
       "type": "直播",
       "status": "youtube",
@@ -7730,15 +7730,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "ykwwxmhsgWk",
       "title": "[MINECRAFT] Hardcore until I  d i e",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-09",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:49:44",
       "type": "直播",
       "status": "youtube",
@@ -7751,7 +7751,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "chBRFpaViVA",
