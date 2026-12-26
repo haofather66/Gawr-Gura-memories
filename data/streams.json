@@ -7756,10 +7756,10 @@
     {
       "id": "chBRFpaViVA",
       "title": "【A Hat in Time & Dead by Daylight】Shark girl stream",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-08",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "6:05:51",
       "type": "直播",
       "status": "youtube",
@@ -7772,15 +7772,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Kb62_lYilFI",
       "title": "【LUIGI'S MANSION 3】beatin' up ghosts",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-06",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:07:24",
       "type": "直播",
       "status": "youtube",
@@ -7793,15 +7793,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "HxV9UAMN12o",
       "title": "[LUIGI'S MANSION 3] with shark girl",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-05",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:58:07",
       "type": "直播",
       "status": "youtube",
@@ -7814,15 +7814,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "By19Fr1_mgc",
       "title": "[AMNESIA: THE DARK DECENT] A game",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-02",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:34:27",
       "type": "直播",
       "status": "youtube",
@@ -7835,15 +7835,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "3uMjvR_t30k",
       "title": "[SKYRIM]  MASTER LEVEL SUFFERING",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-02",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:11:11",
       "type": "直播",
       "status": "youtube",
@@ -7856,15 +7856,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "w5IDuM98LpM",
       "title": "[BATTLEBLOCK THEATRE] with Ame!",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-01",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:40:19",
       "type": "直播",
       "status": "youtube",
@@ -7877,7 +7877,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "eJ5OuEhbNcE",
