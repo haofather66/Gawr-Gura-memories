@@ -7378,10 +7378,10 @@
     {
       "id": "95A5EwWke9E",
       "title": "[TERRARIA] Shark girl plays Terraria (Wow!!!)",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-08",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "5:50:07",
       "type": "直播",
       "status": "youtube",
@@ -7394,15 +7394,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "F2Aju2oxhco",
       "title": "[DBD] two tiny terrors walk into your lobby",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-06",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:38:46",
       "type": "直播",
       "status": "youtube",
@@ -7415,15 +7415,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "txUVTMzyKsM",
       "title": "[Papers, Please] small shark, big power",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-05",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:00:53",
       "type": "直播",
       "status": "youtube",
@@ -7436,15 +7436,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "vrieJkshneU",
       "title": "[MINECRAFT] super minecraft bro's",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-04",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:22:18",
       "type": "直播",
       "status": "youtube",
@@ -7457,15 +7457,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Ds-7Ibf381Y",
       "title": "[MINECRAFT] EN Server *jazz hands*",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-27",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:04:37",
       "type": "直播",
       "status": "youtube",
@@ -7478,15 +7478,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "9OhogiIvppE",
       "title": "[PASSPARTOUT] shark girl make art",
-      "scheduled_start": null,
+      "scheduled_start": "2021-02-26",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:14:33",
       "type": "直播",
       "status": "youtube",
@@ -7499,7 +7499,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "gLcGkbFqvfU",
