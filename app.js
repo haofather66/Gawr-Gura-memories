@@ -84,8 +84,9 @@ function renderStreams() {
     const [label, className] = statusLabel(stream);
     const replayCount = (stream.sources || []).filter((source) => source.url).length;
     return `<article class="stream-card" data-id="${escapeHtml(stream.id)}">
-      <div class="stream-date">${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start))}<small>${escapeHtml(stream.type || "直播")}</small></div>
-      <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span>${stream.notes ? `<span>${escapeHtml(stream.notes)}</span>` : ""}</div></div>
+      <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" loading="lazy" />` : `<span>GURA</span>`}</div>
+      <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start))}<small>${escapeHtml(stream.type || "直播")}</small></div>
+      <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span></div></div></div>
       <span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>
     </article>`;
   }).join("");
