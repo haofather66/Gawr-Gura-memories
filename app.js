@@ -19,6 +19,8 @@ function formatDate(value, includeTime = false) {
   if (!value) return "时间待确认";
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
+  const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(String(value));
+  if (includeTime && dateOnly) return new Intl.DateTimeFormat("zh-CN", { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" }).format(date);
   return new Intl.DateTimeFormat("zh-CN", includeTime
     ? { timeZone: "UTC", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }
     : { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" }).format(date);
@@ -62,7 +64,7 @@ function renderStats() {
   $("#archive-status").textContent = total ? `${confirmedCount} 场已确认` : "准备收录";
   $("#archive-subtitle").textContent = total ? `${pendingCount} 场仍需补充来源。` : "先建立直播主索引，再逐场补齐回放。";
   $("#data-note").textContent = total
-    ? `当前收录 ${total} 场直播，二创与切片 ${works.length} 条。`
+    ? `${state.data.meta.collection_note || `当前收录 ${total} 场直播，二创与切片 ${works.length} 条。`}`
     : "暂无直播数据。将数据写入 data/streams.json 后，页面会自动渲染。";
 }
 
@@ -82,7 +84,7 @@ function renderStreams() {
     const replayCount = (stream.sources || []).filter((source) => source.url).length;
     return `<article class="stream-card" data-id="${escapeHtml(stream.id)}">
       <div class="stream-date">${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start))}<small>${escapeHtml(stream.type || "直播")}</small></div>
-      <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span><span>${replayCount} 个回放来源</span>${stream.notes ? `<span>${escapeHtml(stream.notes)}</span>` : ""}</div></div>
+      <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span>${stream.notes ? `<span>${escapeHtml(stream.notes)}</span>` : ""}</div></div>
       <span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>
     </article>`;
   }).join("");

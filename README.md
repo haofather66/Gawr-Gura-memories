@@ -51,4 +51,15 @@ Gawr Gura 的历史直播档案站，收录直播事件、YouTube 与 Bilibili �
 ```bash
 node scripts/validate-data.mjs
 ```
+
+## 导入公开 YouTube 直播页
+
+可以用 Node 直接读取频道 Live 页面当前可见的直播，并合并到数据文件：
+
+```bash
+node scripts/import-youtube-page.mjs
+node scripts/validate-data.mjs
+```
+
+这个脚本只导入公开页面能确认的记录。删档、会限和 Bilibili 替代回放仍然需要单独检索和人工确认。
 A historical archive of Gawr Gura's streams, replays, clips, and fan works.
