@@ -20,8 +20,8 @@
       "Gawr Gura archive"
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
-    "collection_status": "public_youtube_rechecked",
-    "collection_note": "已直接读取 YouTube 公开视频主页日期，剩余记录继续分批核对。",
+    "collection_status": "public_youtube_fully_rechecked",
+    "collection_note": "已直接读取 YouTube 公开视频主页日期，449 场直播日期均已核对。",
     "last_imported_at": "2026-12-26T07:02:50.096Z"
   },
   "streams": [
@@ -9394,10 +9394,10 @@
     {
       "id": "w1cjfFxHvgg",
       "title": "[MINECRAFT] DIAMOND #GAWRGURA #HololiveEnglish",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-20",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:59:59",
       "type": "直播",
       "status": "youtube",
@@ -9410,15 +9410,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "pZSsFzCFqJM",
       "title": "[MINECRAFT] NETHER  #HololiveEnglish",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-18",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:52:58",
       "type": "直播",
       "status": "youtube",
@@ -9431,15 +9431,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "hrgLfb-uLe8",
       "title": "[DARK DECEPTION] CLOWN! #GAWRGURA #hololiveEnglish #holoMyth",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-16",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:14:35",
       "type": "直播",
       "status": "youtube",
@@ -9452,7 +9452,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     }
   ],
   "works": []
