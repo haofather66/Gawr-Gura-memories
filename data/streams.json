@@ -7105,10 +7105,10 @@
     {
       "id": "gGmE3SJiJaI",
       "title": "[Monster Hunter Rise] May the hunt BEGIN",
-      "scheduled_start": null,
+      "scheduled_start": "2021-04-04",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "6:13:58",
       "type": "直播",
       "status": "youtube",
@@ -7121,7 +7121,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "QMBUJnHSPts",
@@ -7147,10 +7147,10 @@
     {
       "id": "Yqb2Fo213Cg",
       "title": "[RDR2] HQ yeehaw",
-      "scheduled_start": null,
+      "scheduled_start": "2021-04-01",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:34:39",
       "type": "直播",
       "status": "youtube",
@@ -7163,15 +7163,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "JELLJ3osUUQ",
       "title": "[RESIDENT EVIL: 2] X GON' GIV'IT TO YA",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-31",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:22:51",
       "type": "直播",
       "status": "youtube",
@@ -7184,15 +7184,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "-T9OfKE3KRY",
       "title": "[DJMAX RESPECT] press x to pay respect",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-26",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:15:24",
       "type": "直播",
       "status": "youtube",
@@ -7205,15 +7205,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "C0RdvGE2WVI",
       "title": "[BPM] PEW PEW RHYTHM",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-24",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "6:10:11",
       "type": "直播",
       "status": "youtube",
@@ -7226,15 +7226,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "mysPbUH-PBM",
       "title": "[SUPER METROID] SUPER SHARK",
-      "scheduled_start": null,
+      "scheduled_start": "2021-03-20",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:19:46",
       "type": "直播",
       "status": "youtube",
@@ -7247,7 +7247,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "ChVf67Gcz34",
