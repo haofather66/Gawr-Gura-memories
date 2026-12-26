@@ -9142,10 +9142,10 @@
     {
       "id": "hsRdNVPlYCE",
       "title": "[PHASMOPHOBIA] WHO YA GONNA CALL? #GAWRGURA #HololiveEN",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-03",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:04:43",
       "type": "直播",
       "status": "youtube",
@@ -9158,15 +9158,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "pAVJQj5ZBHo",
       "title": "[SECRET NEIGHBOR]  TRICK OR TREAT!  #GAWRGURA #HololiveEnglish",
-      "scheduled_start": null,
+      "scheduled_start": "2020-11-01",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:21:17",
       "type": "直播",
       "status": "youtube",
@@ -9179,15 +9179,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "NHqeoW8918Q",
       "title": "[DEAD BY DAYLIGHT] run. #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-31",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:10:50",
       "type": "直播",
       "status": "youtube",
@@ -9200,15 +9200,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "YGDy7j2rQPA",
       "title": "[LEFT4DEAD2] YA BETTER RUN #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-30",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:08:31",
       "type": "直播",
       "status": "youtube",
@@ -9221,15 +9221,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "372fjz1T80I",
       "title": "[AMONG US] I CAN SMELL YOU #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-29",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:29:26",
       "type": "直播",
       "status": "youtube",
@@ -9242,15 +9242,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "DkvVS3C0hdY",
       "title": "[MINECRAFT] We're not lost.....right?",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-27",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:56:40",
       "type": "直播",
       "status": "youtube",
@@ -9263,7 +9263,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "hDGsg-X6kTk",
