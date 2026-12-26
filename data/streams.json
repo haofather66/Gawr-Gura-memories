@@ -9268,10 +9268,10 @@
     {
       "id": "hDGsg-X6kTk",
       "title": "[AMONG US] SHARK IS NOT SUS #holoAmon9us",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-24",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:31:23",
       "type": "直播",
       "status": "youtube",
@@ -9284,15 +9284,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "YTbvDqCYID8",
       "title": "[MINECRAFT] MOM? IM LOST. #GAWRGURA #HololiveEnglish",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-24",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:21:56",
       "type": "直播",
       "status": "youtube",
@@ -9305,15 +9305,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "J0PP9sRtS1I",
       "title": "[SUPERCHAT READING] Thank you.",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-23",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:35:56",
       "type": "直播",
       "status": "youtube",
@@ -9326,15 +9326,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "HvUqcK9VZn8",
       "title": "[MINECRAFT] MISCHIEF #GAWRGURA #HololiveEnglish",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-22",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:13:54",
       "type": "直播",
       "status": "youtube",
@@ -9347,15 +9347,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "TLlOzfKKyak",
       "title": "[AMNESIA REBIRTH] ZOOOOM! #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-22",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:19:31",
       "type": "直播",
       "status": "youtube",
@@ -9368,15 +9368,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "_SPMBagUQjw",
       "title": "[AMNESIA REBIRTH] INTO THE DARKNESS WE GO! #GAWRGURA",
-      "scheduled_start": null,
+      "scheduled_start": "2020-10-21",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:02:56",
       "type": "直播",
       "status": "youtube",
@@ -9389,7 +9389,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "w1cjfFxHvgg",
