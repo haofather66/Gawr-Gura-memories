@@ -8008,10 +8008,10 @@
     {
       "id": "3gpkqxvtppM",
       "title": "[PHOGS!] WOOF WOOF with Watson",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-19",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:11:11",
       "type": "直播",
       "status": "youtube",
@@ -8024,15 +8024,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Fn_-41k38DE",
       "title": "[SKYRIM] FUS RO DA [MASTER LEVEL]",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-18",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "5:17:16",
       "type": "直播",
       "status": "youtube",
@@ -8045,15 +8045,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "3R_lziAXdzI",
       "title": "[RDR2] cowboy time",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-17",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:16:14",
       "type": "直播",
       "status": "youtube",
@@ -8066,15 +8066,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "EhQlnDw2c_I",
       "title": "[VISAGE] Shark Scream Simulator",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-12",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:34:42",
       "type": "直播",
       "status": "youtube",
@@ -8087,15 +8087,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "1viouXswSRA",
       "title": "[RED DEAD REDEMPTION 2] YEEEEEEHAW",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-11",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:21:36",
       "type": "直播",
       "status": "youtube",
@@ -8108,15 +8108,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Lq2ItuAxm-4",
       "title": "[RING FIT ADVENTURE] SCORE CHALLENGE",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-10",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "55:31",
       "type": "直播",
       "status": "youtube",
@@ -8129,7 +8129,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "xarzp5IY26Q",
