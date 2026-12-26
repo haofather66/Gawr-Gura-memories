@@ -8134,10 +8134,10 @@
     {
       "id": "xarzp5IY26Q",
       "title": "[MINECRAFT] Comfy nightime building",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-09",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:04:01",
       "type": "直播",
       "status": "youtube",
@@ -8150,15 +8150,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "huOiq5otFaY",
       "title": "[MINECRAFT] BLAZE RODS",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-08",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:08:29",
       "type": "直播",
       "status": "youtube",
@@ -8171,15 +8171,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "crlXJYrlX8E",
       "title": "[Mario Kart 8DX] DRIFT",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-07",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:01:18",
       "type": "直播",
       "status": "youtube",
@@ -8192,15 +8192,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "Ol6fOYndCn8",
       "title": "[RING FIT ADVENTURE] Level 30 MAX SWEAT",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-03",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:25:36",
       "type": "直播",
       "status": "youtube",
@@ -8213,15 +8213,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "o6lnSnqn3Uc",
       "title": "[LET'S COOK] ...MEATLOAF... asmr",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-02",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "1:31:51",
       "type": "直播",
       "status": "youtube",
@@ -8234,15 +8234,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "K6P9kaXPrqQ",
       "title": "[HAPPY NEW YEAR 2021] Happy A Year",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-01",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:03:14",
       "type": "直播",
       "status": "youtube",
@@ -8255,7 +8255,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "LVmhc1vsDEs",
