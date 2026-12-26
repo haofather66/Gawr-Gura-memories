@@ -7882,10 +7882,10 @@
     {
       "id": "eJ5OuEhbNcE",
       "title": "[MINI KARAOKE] Ft. Princess Connect! Re: Dive!",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-31",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "56:42",
       "type": "直播",
       "status": "youtube",
@@ -7898,15 +7898,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "OhTgLnLjZ-8",
       "title": "[AMNESIA: THE DARK DECENT] SANITY LOW",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-29",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "2:55:23",
       "type": "直播",
       "status": "youtube",
@@ -7919,15 +7919,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "jJ8EkajpnAo",
       "title": "[RDR2] yeehaw mode",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-29",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:16:33",
       "type": "直播",
       "status": "youtube",
@@ -7940,15 +7940,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "gHuDd_myOUE",
       "title": "[MINECRAFT] mmm lets build somethin",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-28",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:37:49",
       "type": "直播",
       "status": "youtube",
@@ -7961,15 +7961,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "qTwHCC4stu8",
       "title": "[2MILLION PARTY] HOLOLIVE KARAOKE!! #gurats2M",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-23",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "4:24:03",
       "type": "直播",
       "status": "youtube",
@@ -7982,15 +7982,15 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "wuUpQStQ6Ss",
       "title": "[VISAGE] HORROR GAME OF HORRORS",
-      "scheduled_start": null,
+      "scheduled_start": "2021-01-21",
       "actual_start": null,
       "actual_end": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "duration": "3:33:46",
       "type": "直播",
       "status": "youtube",
@@ -8003,7 +8003,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "已从 YouTube 公开 Live 页面识别，日期详情页暂时受限，待补充准确日期和 Bilibili 替代来源。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。"
     },
     {
       "id": "3gpkqxvtppM",
