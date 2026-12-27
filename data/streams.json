@@ -9854,5 +9854,32 @@
       "notes": "Gawr Gura 首场公开直播，日期已由公开视频资料核对为 2020-09-13。"
     }
   ],
-  "works": []
+  "works": [
+    {
+      "id": "o3t671axxWw",
+      "title": "The FUNNIEST Gawr Gura moments of her entire career!",
+      "type": "切片",
+      "creator": "dloow",
+      "published_at": "2025-04-30",
+      "view_count": 223680,
+      "url": "https://www.youtube.com/watch?v=o3t671axxWw",
+      "tags": [
+        "Gawr Gura",
+        "Hololive EN"
+      ]
+    },
+    {
+      "id": "pizi8jD-mCE",
+      "title": "The FUNNIEST Gawr Gura moments of 2024!",
+      "type": "切片",
+      "creator": "dloow",
+      "published_at": "2025-03-20",
+      "view_count": 53458,
+      "url": "https://www.youtube.com/watch?v=pizi8jD-mCE",
+      "tags": [
+        "Gawr Gura",
+        "Hololive EN"
+      ]
+    }
+  ]
 }

@@ -12,6 +12,11 @@ const state = {
   marked: "all",
   sort: "desc",
   view: "list",
+  workQuery: "",
+  workType: "all",
+  workFrom: "",
+  workTo: "",
+  workSort: "desc",
   saved: { favorite: new Set(), later: new Set() },
 };
 
@@ -209,12 +214,28 @@ function renderTimeline() {
 
 function renderWorks() {
   const list = $("#works-list");
-  const works = state.data.works || [];
+  const query = state.workQuery.toLowerCase();
+  const works = (state.data.works || []).filter((work) => {
+    const haystack = [work.title, work.creator, work.type, ...(work.tags || [])].join(" ").toLowerCase();
+    const date = String(work.published_at || "");
+    return haystack.includes(query)
+      && (state.workType === "all" || (work.type || "other") === state.workType)
+      && (!state.workFrom || date >= state.workFrom)
+      && (!state.workTo || date <= state.workTo);
+  }).sort((a, b) => {
+    const aDate = new Date(a.published_at || 0).getTime();
+    const bDate = new Date(b.published_at || 0).getTime();
+    return state.workSort === "asc" ? aDate - bDate : bDate - aDate;
+  });
   if (!works.length) {
-    list.innerHTML = `<div class="empty-state"><strong>二创和切片将在直播档案后加入</strong><p>二创图片使用 #gawrt，切片优先保留每场播放量较高的作品。</p></div>`;
+    list.innerHTML = `<div class="empty-state"><strong>${state.data.works?.length ? "没有符合条件的作品" : "二创和切片将在直播档案后加入"}</strong><p>${state.data.works?.length ? "换一个关键词、类型或日期范围试试。" : "二创图片使用 #gawrt，切片优先保留每场播放量较高的作品。"}</p></div>`;
     return;
   }
-  list.innerHTML = works.map((work) => `<article class="work-card"><span class="work-type">${escapeHtml(work.type || "FAN WORK")}</span><h3>${escapeHtml(work.title || "未命名作品")}</h3><p>${escapeHtml(work.creator || "作者待确认")} · ${escapeHtml(formatDate(work.published_at))}</p></article>`).join("");
+  list.innerHTML = works.map((work) => {
+    const details = [work.creator || "作者待确认", formatDate(work.published_at), work.view_count ? `${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(work.view_count)} 次观看` : ""].filter(Boolean).join(" · ");
+    const content = `<span class="work-type">${escapeHtml(work.type || "FAN WORK")}</span><h3>${escapeHtml(work.title || "未命名作品")}</h3><p>${escapeHtml(details)}</p>`;
+    return work.url ? `<a class="work-card" href="${escapeHtml(work.url)}" target="_blank" rel="noreferrer">${content}<span class="work-open">打开原作 ↗</span></a>` : `<article class="work-card">${content}</article>`;
+  }).join("");
 }
 
 function openStream(id) {
@@ -248,6 +269,11 @@ function bindNavigation() {
     state.marked = state.marked === "later" ? "all" : "later";
     renderStreams();
   });
+  $("#work-search").addEventListener("input", (event) => { state.workQuery = event.target.value.trim(); renderWorks(); });
+  $("#work-type").addEventListener("change", (event) => { state.workType = event.target.value; renderWorks(); });
+  $("#work-from").addEventListener("change", (event) => { state.workFrom = event.target.value; renderWorks(); });
+  $("#work-to").addEventListener("change", (event) => { state.workTo = event.target.value; renderWorks(); });
+  $("#work-sort").addEventListener("change", (event) => { state.workSort = event.target.value; renderWorks(); });
   $("#dialog-close").addEventListener("click", () => $("#stream-dialog").close());
   $("#stream-dialog").addEventListener("click", (event) => { if (event.target === $("#stream-dialog")) $("#stream-dialog").close(); });
 }
