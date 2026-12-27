@@ -15,10 +15,17 @@ Gawr Gura 的历史直播档案站，收录直播事件、YouTube 与 Bilibili �
 ## 数据整理规则
 
 - 以 YouTube 频道的直播事件为主线
-- 删档和会限优先用 Bilibili 搜索补回放
+- YouTube 可观看的直播统一归入“YouTube 公开”
+- 会限和其他无法观看的直播统一归入“删档”
+- 已删档的唱歌直播归入“歌回”，不再叠加“会限”标签
+- Bilibili 只收录完整回放，分段、剪辑和切片不作为正式回放
 - 初始关键词包含 `gura会限`、`gura删档歌回` 和 `gura歌回`
 - 二创图片使用 `#gawrt`
 - 切片使用直播前 7 天到直播后 30 天的扩展窗口，并优先保留高播放量作品
+
+### Bilibili 回放来源
+
+优先从长期整理 Gura 完整回放的 UP 主主页和合集批量核对，再用直播日期、标题、时长和原始直播 ID 交叉确认。当前已确认 `MYTH神话观测协会` 的月度生肉合集，并收录 3 场完整歌回。
 
 ## 添加直播
 
@@ -42,7 +49,7 @@ Gawr Gura 的历史直播档案站，收录直播事件、YouTube 与 Bilibili �
 }
 ```
 
-状态可以使用 `youtube`、`bilibili`、`deleted`、`confirmed` 或 `pending`。
+状态可以使用 `youtube`、`bilibili`、`deleted`、`confirmed` 或 `pending`。分类字段可以使用 `youtube`、`song` 或 `deleted`。
 
 ## 校验数据
 
