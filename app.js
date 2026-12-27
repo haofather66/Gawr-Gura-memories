@@ -310,7 +310,7 @@ function openStream(id, updateHash = true) {
   detailPage.innerHTML = `<div class="stream-detail-shell">
     <a class="detail-back" href="#streams">← 返回直播列表</a>
     <article class="stream-detail-card">
-      <div class="stream-detail-cover">${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" />` : `<span>GURA</span>`}</div>
+      <div class="stream-detail-cover" data-detail-cover>${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" />` : `<span>GURA</span>`}<button class="detail-cover-toggle" type="button" data-detail-cover-toggle aria-expanded="false">展开完整封面 ↓</button></div>
       <div class="stream-detail-content">
         <p class="detail-kicker">STREAM EVENT</p>
         <h1 class="detail-title">${escapeHtml(stream.title || "未命名直播")}</h1>
@@ -325,10 +325,17 @@ function openStream(id, updateHash = true) {
         <section class="detail-note"><h2>直播简介</h2><p>${description ? escapeHtml(description) : ""}</p></section>
         <div class="detail-links">${sources.length ? sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label || source.platform || "打开回放")} ↗</a>`).join("") : `<span class="muted">暂无可用回放链接</span>`}</div>
         ${stream.notes ? `<section class="detail-note"><h2>资料备注</h2><p>${escapeHtml(stream.notes)}</p></section>` : ""}
-        ${related.length ? `<section class="detail-related"><h2>同游戏其他场次</h2><div class="detail-related-list">${related.map((item) => `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || "未命名直播")}</strong><small>${escapeHtml(item.duration || "时长待确认")}</small></a>`).join("")}</div></section>` : ""}
+        ${related.length ? `<section class="detail-related"><h2>同游戏其他场次</h2><div class="detail-related-list">${related.map((item) => { const [itemLabel, itemClass] = statusLabel(item); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><div class="detail-related-thumb">${item.thumbnail ? `<img src="${escapeHtml(item.thumbnail)}" alt="${escapeHtml(item.title || "直播封面")}" loading="lazy" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || "未命名直播")}</strong><small>${escapeHtml(item.duration || "时长待确认")}</small></div><span class="status-chip ${itemClass}">${escapeHtml(itemLabel)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></section>` : ""}
       </div>
     </article>
   </div>`;
+  const coverToggle = detailPage.querySelector("[data-detail-cover-toggle]");
+  if (coverToggle) coverToggle.addEventListener("click", () => {
+    const cover = detailPage.querySelector("[data-detail-cover]");
+    const expanded = cover.classList.toggle("is-expanded");
+    coverToggle.setAttribute("aria-expanded", String(expanded));
+    coverToggle.textContent = expanded ? "收起封面 ↑" : "展开完整封面 ↓";
+  });
   $("main").hidden = true;
   detailPage.hidden = false;
   document.title = `${stream.title || "直播详情"} · Gawr Gura Memories`;
