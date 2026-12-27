@@ -186,6 +186,8 @@ function renderStats() {
   const streams = state.data.streams;
   const works = state.data.works || [];
   const replayCount = streams.filter((stream) => stream.sources?.some((source) => source.url)).length;
+  const bilibiliStreams = streams.filter((stream) => stream.status === "bilibili");
+  const bilibiliUploaderCount = new Set(bilibiliStreams.flatMap((stream) => stream.sources || []).map((source) => source.uploader).filter(Boolean)).size;
   const pendingCount = streams.filter((stream) => !stream.status || stream.status === "pending").length;
   const datePendingCount = streams.filter((stream) => !(stream.actual_start || stream.scheduled_start)).length;
   const confirmedCount = streams.filter((stream) => ["confirmed", "youtube", "bilibili"].includes(stream.status)).length;
@@ -201,7 +203,7 @@ function renderStats() {
     ? (pendingCount ? `${pendingCount} 场仍需补充来源，${datePendingCount} 场日期待核实。` : `${datePendingCount} 场日期待核实，首场已校正为 2020-09-13。`)
     : "先建立直播主索引，再逐场补齐回放。";
   $("#data-note").textContent = total
-    ? `${state.data.meta.collection_note || `当前收录 ${total} 场直播，二创与切片 ${works.length} 条。`}`
+    ? `YouTube 公开直播已整理完成。当前收录 ${total} 场直播，其中 ${bilibiliStreams.length} 场为 Bilibili 完整歌回，来源 UP 主 ${bilibiliUploaderCount} 个，二创与切片 ${works.length} 条。`
     : "暂无直播数据。将数据写入 data/streams.json 后，页面会自动渲染。";
 }
 
