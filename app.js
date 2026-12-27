@@ -76,6 +76,19 @@ function streamDateValue(stream) {
   return stream.scheduled_start || stream.actual_start;
 }
 
+function streamSeriesKey(stream) {
+  const value = stream.series_id || stream.game;
+  return value ? String(value).trim().toLowerCase() : "";
+}
+
+function relatedStreamsFor(stream) {
+  const key = streamSeriesKey(stream);
+  if (!key) return [];
+  return state.data.streams
+    .filter((item) => item.id !== stream.id && streamSeriesKey(item) === key)
+    .sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b)));
+}
+
 function loadSaved() {
   Object.entries(STORAGE_KEYS).forEach(([kind, key]) => {
     try {
@@ -271,13 +284,66 @@ function renderWorks() {
   }).join("");
 }
 
-function openStream(id) {
+function showArchive() {
+  $("main").hidden = false;
+  $("#stream-detail-page").hidden = true;
+  document.title = "Gawr Gura Memories · 历史档案";
+}
+
+function openStream(id, updateHash = true) {
   const stream = state.data.streams.find((item) => item.id === id);
   if (!stream) return;
+  const detailPage = $("#stream-detail-page");
+  if (updateHash) {
+    const nextHash = `#stream=${encodeURIComponent(id)}`;
+    if (location.hash !== nextHash) {
+      location.hash = nextHash;
+      return;
+    }
+  }
   const [label, className] = statusLabel(stream);
   const sources = (stream.sources || []).filter((source) => source.url);
-  $("#dialog-content").innerHTML = `<p class="dialog-kicker">STREAM EVENT</p><h2 class="dialog-title">${escapeHtml(stream.title || "未命名直播")}</h2><div class="dialog-grid"><div class="dialog-field"><span>时间</span><strong>${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start, true))}</strong></div><div class="dialog-field"><span>状态</span><strong class="${className}">${escapeHtml(label)}</strong></div><div class="dialog-field"><span>时长</span><strong>${escapeHtml(stream.duration || "待确认")}</strong></div></div><div class="dialog-links">${sources.length ? sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.platform || "打开来源")} ↗</a>`).join("") : `<span class="muted">暂无可用回放链接</span>`}</div>${stream.notes ? `<p class="muted" style="margin:20px 0 0;font-size:13px">${escapeHtml(stream.notes)}</p>` : ""}`;
-  $("#stream-dialog").showModal();
+  const related = relatedStreamsFor(stream);
+  const replayCount = sources.length;
+  const views = stream.view_count ? `${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count)} 次观看` : "观看数待确认";
+  const description = stream.description || "";
+  detailPage.innerHTML = `<div class="stream-detail-shell">
+    <a class="detail-back" href="#streams">← 返回直播列表</a>
+    <article class="stream-detail-card">
+      <div class="stream-detail-cover">${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" />` : `<span>GURA</span>`}</div>
+      <div class="stream-detail-content">
+        <p class="detail-kicker">STREAM EVENT</p>
+        <h1 class="detail-title">${escapeHtml(stream.title || "未命名直播")}</h1>
+        <div class="detail-status-row"><span class="status-chip ${className}">${escapeHtml(label)}</span><span class="muted">${escapeHtml(stream.type || "直播")}</span></div>
+        <div class="detail-facts">
+          <div><span>时间</span><strong>${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start, true))}</strong></div>
+          <div><span>时长</span><strong>${escapeHtml(stream.duration || "待确认")}</strong></div>
+          <div><span>观看量</span><strong>${escapeHtml(views)}</strong></div>
+          <div><span>回放来源</span><strong>${replayCount} 个</strong></div>
+        </div>
+        ${stream.game ? `<p class="detail-game"><span>游戏</span><strong>${escapeHtml(stream.game)}</strong></p>` : ""}
+        <section class="detail-note"><h2>直播简介</h2><p>${description ? escapeHtml(description) : ""}</p></section>
+        <div class="detail-links">${sources.length ? sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label || source.platform || "打开回放")} ↗</a>`).join("") : `<span class="muted">暂无可用回放链接</span>`}</div>
+        ${stream.notes ? `<section class="detail-note"><h2>资料备注</h2><p>${escapeHtml(stream.notes)}</p></section>` : ""}
+        ${related.length ? `<section class="detail-related"><h2>同游戏其他场次</h2><div class="detail-related-list">${related.map((item) => `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || "未命名直播")}</strong><small>${escapeHtml(item.duration || "时长待确认")}</small></a>`).join("")}</div></section>` : ""}
+      </div>
+    </article>
+  </div>`;
+  $("main").hidden = true;
+  detailPage.hidden = false;
+  document.title = `${stream.title || "直播详情"} · Gawr Gura Memories`;
+  window.scrollTo({ top: 0, behavior: "auto" });
+}
+
+function renderRoute() {
+  const match = location.hash.match(/^#stream=(.+)$/);
+  if (!match) {
+    showArchive();
+    return;
+  }
+  const id = decodeURIComponent(match[1]);
+  if (state.data.streams.some((stream) => stream.id === id)) openStream(id, false);
+  else showArchive();
 }
 
 function bindNavigation() {
@@ -310,8 +376,7 @@ function bindNavigation() {
   $("#back-to-top").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   window.addEventListener("scroll", updateBackToTopButton, { passive: true });
   updateBackToTopButton();
-  $("#dialog-close").addEventListener("click", () => $("#stream-dialog").close());
-  $("#stream-dialog").addEventListener("click", (event) => { if (event.target === $("#stream-dialog")) $("#stream-dialog").close(); });
+  window.addEventListener("hashchange", renderRoute);
 }
 
 async function loadData() {
@@ -331,6 +396,7 @@ async function loadData() {
   renderStreams();
   renderTimeline();
   renderWorks();
+  renderRoute();
 }
 
 loadSaved();
