@@ -21,8 +21,8 @@
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
     "collection_status": "public_youtube_rechecked_with_bilibili_replay_batch",
-    "collection_note": "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会、LouisMercer、蘸术核咸卡和 rikusrocks 的长期整理页面确认 18 场完整歌回，后续继续按 UP 主批量核对。",
-    "last_imported_at": "2026-12-27T15:17:12.084Z",
+    "collection_note": "YouTube 公开直播已整理完成。当前收录 486 场直播，其中 18 场为 Bilibili 完整歌回，来源 UP 主 4 个，二创与切片 2 条。",
+    "last_imported_at": "2026-12-27T17:28:15.084Z",
     "bilibili_replay_uploaders": [
       {
         "name": "MYTH神话观测协会",

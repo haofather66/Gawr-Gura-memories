@@ -349,7 +349,7 @@ for (const stream of data.streams) {
 
 data.meta.collection_status = "public_youtube_rechecked_with_bilibili_replay_batch";
 data.meta.bilibili_replay_uploaders = [sourceUploader, louisUploader, sprinkleUploader, rikusUploader];
-data.meta.collection_note = "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会、LouisMercer、蘸术核咸卡和 rikusrocks 的长期整理页面确认 18 场完整歌回，后续继续按 UP 主批量核对。";
+data.meta.collection_note = "YouTube 公开直播已整理完成。当前收录 486 场直播，其中 18 场为 Bilibili 完整歌回，来源 UP 主 4 个，二创与切片 2 条。";
 data.meta.last_imported_at = new Date().toISOString();
 
 fs.writeFileSync(dataPath, `${JSON.stringify(data, null, 2)}\n`);
