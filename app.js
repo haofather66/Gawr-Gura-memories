@@ -1,12 +1,18 @@
 const DATA_URL = "data/streams.json";
 const EMBEDDED_DATA = window.__GURA_ARCHIVE_DATA__ || null;
+const STORAGE_KEYS = {
+  favorite: "gura-memories-favorites",
+  later: "gura-memories-watch-later",
+};
 
 const state = {
   data: { meta: {}, streams: [], works: [] },
   query: "",
   status: "all",
+  marked: "all",
   sort: "desc",
   view: "list",
+  saved: { favorite: new Set(), later: new Set() },
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -45,9 +51,90 @@ function statusMatches(stream, filter) {
   return stream.status === filter;
 }
 
+function markedMatches(stream) {
+  return state.marked === "all" || state.saved[state.marked].has(stream.id);
+}
+
+function loadSaved() {
+  Object.entries(STORAGE_KEYS).forEach(([kind, key]) => {
+    try {
+      const value = JSON.parse(localStorage.getItem(key) || "[]");
+      state.saved[kind] = new Set(Array.isArray(value) ? value.filter((id) => typeof id === "string") : []);
+    } catch {
+      state.saved[kind] = new Set();
+    }
+  });
+}
+
+function persistSaved(kind) {
+  try {
+    localStorage.setItem(STORAGE_KEYS[kind], JSON.stringify([...state.saved[kind]]));
+  } catch {
+    // Private browsing can disable localStorage. The current page still keeps the mark in memory.
+  }
+}
+
+function renderSavedControls() {
+  const favoriteCount = state.saved.favorite.size;
+  const laterCount = state.saved.later.size;
+  $("#favorites-count").textContent = favoriteCount;
+  $("#later-count").textContent = laterCount;
+  [
+    ["favorites-filter", "favorite"],
+    ["later-filter", "later"],
+  ].forEach(([id, kind]) => {
+    const button = $(`#${id}`);
+    button.classList.toggle("is-active", state.marked === kind);
+    button.setAttribute("aria-pressed", String(state.marked === kind));
+  });
+
+  const jumpList = $("#saved-jump-list");
+  const markedStreams = state.data.streams
+    .filter((stream) => state.saved.favorite.has(stream.id) || state.saved.later.has(stream.id))
+    .sort((a, b) => new Date(b.actual_start || b.scheduled_start || 0) - new Date(a.actual_start || a.scheduled_start || 0));
+  if (!markedStreams.length) {
+    jumpList.hidden = true;
+    jumpList.innerHTML = "";
+    return;
+  }
+  jumpList.hidden = false;
+  jumpList.innerHTML = `<span class="saved-jump-label">已标记直播</span><div class="saved-jump-items">${markedStreams.map((stream) => {
+    const marks = [
+      state.saved.favorite.has(stream.id) ? "♥ 喜欢" : "",
+      state.saved.later.has(stream.id) ? "◷ 稍后" : "",
+    ].filter(Boolean).join(" · ");
+    return `<button class="saved-jump" type="button" data-jump-id="${escapeHtml(stream.id)}"><span>${escapeHtml(marks)}</span>${escapeHtml(stream.title || "未命名直播")}</button>`;
+  }).join("")}</div>`;
+  jumpList.querySelectorAll("[data-jump-id]").forEach((button) => button.addEventListener("click", () => jumpToStream(button.dataset.jumpId)));
+}
+
+function toggleSaved(kind, id) {
+  const collection = state.saved[kind];
+  if (collection.has(id)) collection.delete(id);
+  else collection.add(id);
+  persistSaved(kind);
+  renderStreams();
+}
+
+function jumpToStream(id) {
+  state.marked = "all";
+  state.query = "";
+  state.status = "all";
+  $("#stream-search").value = "";
+  $("#stream-status").value = "all";
+  renderStreams();
+  requestAnimationFrame(() => {
+    const target = document.getElementById(`stream-card-${id}`);
+    if (!target) return;
+    target.scrollIntoView({ behavior: "smooth", block: "center" });
+    target.classList.add("is-target");
+    window.setTimeout(() => target.classList.remove("is-target"), 1800);
+  });
+}
+
 function streamMatches(stream) {
   const haystack = [stream.title, stream.notes, stream.type, ...(stream.tags || [])].join(" ").toLowerCase();
-  return haystack.includes(state.query.toLowerCase()) && statusMatches(stream, state.status);
+  return haystack.includes(state.query.toLowerCase()) && statusMatches(stream, state.status) && markedMatches(stream);
 }
 
 function renderStats() {
@@ -75,6 +162,7 @@ function renderStats() {
 
 function renderStreams() {
   const list = $("#stream-list");
+  renderSavedControls();
   list.classList.toggle("is-grid", state.view === "grid");
   const streams = state.data.streams.filter(streamMatches).sort((a, b) => {
     const aTime = new Date(a.actual_start || a.scheduled_start || 0).getTime();
@@ -88,14 +176,25 @@ function renderStreams() {
   list.innerHTML = streams.map((stream) => {
     const [label, className] = statusLabel(stream);
     const replayCount = (stream.sources || []).filter((source) => source.url).length;
-    return `<article class="stream-card" data-id="${escapeHtml(stream.id)}">
+    const favorite = state.saved.favorite.has(stream.id);
+    const later = state.saved.later.has(stream.id);
+    return `<article class="stream-card" id="stream-card-${escapeHtml(stream.id)}" data-id="${escapeHtml(stream.id)}">
       <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" loading="lazy" />` : `<span>GURA</span>`}</div>
       <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start))}<small>${escapeHtml(stream.type || "直播")}</small></div>
       <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span></div></div></div>
-      <span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>
+      <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span><div class="stream-actions" role="group" aria-label="直播标记"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? "取消喜欢" : "标记喜欢"}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? "取消喜欢" : "标记喜欢"}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? "移除稍后观看" : "加入稍后观看"}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? "移除稍后观看" : "加入稍后观看"}</span></button></div></div>
     </article>`;
   }).join("");
-  list.querySelectorAll(".stream-card").forEach((card) => card.addEventListener("click", () => openStream(card.dataset.id)));
+  list.querySelectorAll(".stream-card").forEach((card) => {
+    card.addEventListener("click", (event) => {
+      if (event.target.closest("[data-mark-action]")) return;
+      openStream(card.dataset.id);
+    });
+    card.querySelectorAll("[data-mark-action]").forEach((button) => button.addEventListener("click", (event) => {
+      event.stopPropagation();
+      toggleSaved(button.dataset.markAction, card.dataset.id);
+    }));
+  });
 }
 
 function renderTimeline() {
@@ -141,6 +240,14 @@ function bindNavigation() {
     button.textContent = state.view === "grid" ? "列表显示" : "宫格显示";
     renderStreams();
   });
+  $("#favorites-filter").addEventListener("click", () => {
+    state.marked = state.marked === "favorite" ? "all" : "favorite";
+    renderStreams();
+  });
+  $("#later-filter").addEventListener("click", () => {
+    state.marked = state.marked === "later" ? "all" : "later";
+    renderStreams();
+  });
   $("#dialog-close").addEventListener("click", () => $("#stream-dialog").close());
   $("#stream-dialog").addEventListener("click", (event) => { if (event.target === $("#stream-dialog")) $("#stream-dialog").close(); });
 }
@@ -164,5 +271,6 @@ async function loadData() {
   renderWorks();
 }
 
+loadSaved();
 bindNavigation();
 loadData();
