@@ -350,6 +350,22 @@ const records = [
     sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV1ST4y1D7pQ/", label: "完整回放", complete: true, uploader: rikusUploader.name }],
     notes: "Bilibili 完整回放。rikusrocks 页面标题明确标注原直播日期 2022-02-21 和删档歌回，播放器显示单视频时长 1:30:37。",
   },
+  {
+    id: "bili-BV14G41137Do",
+    title: "删档歌回 + 公告",
+    scheduled_start: "2022-09-15",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "1:09:42",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 1832,
+    thumbnail: "https://i.ytimg.com/vi/O-qJ2cN8WXI/hq720.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV14G41137Do/", label: "完整回放", complete: true, uploader: sprinkleUploader.name, original_url: "https://www.youtube.com/watch?v=O-qJ2cN8WXI" }],
+    notes: "Bilibili 完整回放。页面标题标注删档歌回，播放器显示单视频时长 1:09:42，简介保留原始 YouTube 视频 ID。原直播日期按 Bilibili 页面日期和公开排期记录交叉核对为 2022-09-15。",
+  },
 ];
 
 const existing = new Set(data.streams.map((stream) => stream.id));
