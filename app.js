@@ -103,12 +103,13 @@ function renderSavedControls() {
     return;
   }
   jumpList.hidden = false;
-  jumpList.innerHTML = `<span class="saved-jump-label">已标记直播</span><div class="saved-jump-items">${markedStreams.map((stream) => {
+  jumpList.innerHTML = `<span class="saved-jump-label">已标记直播 · 点击条目定位到完整直播列表</span><div class="saved-jump-items">${markedStreams.map((stream) => {
     const marks = [
       state.saved.favorite.has(stream.id) ? "♥ 喜欢" : "",
       state.saved.later.has(stream.id) ? "◷ 稍后" : "",
     ].filter(Boolean).join(" · ");
-    return `<button class="saved-jump" type="button" data-jump-id="${escapeHtml(stream.id)}"><span>${escapeHtml(marks)}</span>${escapeHtml(stream.title || "未命名直播")}</button>`;
+    const date = formatDate(stream.actual_start || stream.scheduled_start);
+    return `<button class="saved-jump" type="button" data-jump-id="${escapeHtml(stream.id)}"><span>${escapeHtml(marks)} · ${escapeHtml(date)}</span>${escapeHtml(stream.title || "未命名直播")}<small>定位到完整列表 ↗</small></button>`;
   }).join("")}</div>`;
   jumpList.querySelectorAll("[data-jump-id]").forEach((button) => button.addEventListener("click", () => jumpToStream(button.dataset.jumpId)));
 }
@@ -125,14 +126,20 @@ function jumpToStream(id) {
   state.marked = "all";
   state.query = "";
   state.status = "all";
+  state.view = "list";
   $("#stream-search").value = "";
   $("#stream-status").value = "all";
+  const viewToggle = $("#stream-view-toggle");
+  viewToggle.setAttribute("aria-pressed", "false");
+  viewToggle.textContent = "宫格显示";
   renderStreams();
   requestAnimationFrame(() => {
     const target = document.getElementById(`stream-card-${id}`);
     if (!target) return;
     target.scrollIntoView({ behavior: "smooth", block: "center" });
     target.classList.add("is-target");
+    target.setAttribute("tabindex", "-1");
+    target.focus({ preventScroll: true });
     window.setTimeout(() => target.classList.remove("is-target"), 1800);
   });
 }
