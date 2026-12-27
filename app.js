@@ -134,12 +134,11 @@ function jumpToStream(id) {
   state.marked = "all";
   state.query = "";
   state.status = "all";
-  state.view = "list";
   $("#stream-search").value = "";
   $("#stream-status").value = "all";
   const viewToggle = $("#stream-view-toggle");
-  viewToggle.setAttribute("aria-pressed", "false");
-  viewToggle.textContent = "宫格显示";
+  viewToggle.setAttribute("aria-pressed", String(state.view === "grid"));
+  viewToggle.textContent = state.view === "grid" ? "列表显示" : "宫格显示";
   renderStreams();
   requestAnimationFrame(() => {
     const target = document.getElementById(`stream-card-${id}`);
@@ -150,6 +149,11 @@ function jumpToStream(id) {
     target.focus({ preventScroll: true });
     window.setTimeout(() => target.classList.remove("is-target"), 1800);
   });
+}
+
+function updateBackToTopButton() {
+  const button = $("#back-to-top");
+  if (button) button.hidden = window.scrollY < 480;
 }
 
 function streamMatches(stream) {
@@ -290,6 +294,9 @@ function bindNavigation() {
   $("#work-from").addEventListener("change", (event) => { state.workFrom = event.target.value; renderWorks(); });
   $("#work-to").addEventListener("change", (event) => { state.workTo = event.target.value; renderWorks(); });
   $("#work-sort").addEventListener("change", (event) => { state.workSort = event.target.value; renderWorks(); });
+  $("#back-to-top").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  window.addEventListener("scroll", updateBackToTopButton, { passive: true });
+  updateBackToTopButton();
   $("#dialog-close").addEventListener("click", () => $("#stream-dialog").close());
   $("#stream-dialog").addEventListener("click", (event) => { if (event.target === $("#stream-dialog")) $("#stream-dialog").close(); });
 }
