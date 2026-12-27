@@ -57,6 +57,28 @@ const records = [
     }],
     notes: "Bilibili 完整回放。来自《2021年九月合集·生鲜鲨鱼肉》第 11 集，标题明确标注为不留档爵士乐歌回。",
   },
+  {
+    id: "bili-BV1Rm4y1c7Gv-p1",
+    title: "【KARAOKE】CITY POP SHARK 🎵",
+    scheduled_start: "2022-10-16",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "1:43:52",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: null,
+    thumbnail: "https://i0.hdslb.com/bfs/archive/2418a165a238a591a2a392b9687caccba6a1d993.png@1200w_630h",
+    sources: [{
+      platform: "bilibili",
+      url: "https://www.bilibili.com/video/BV1Rm4y1c7Gv/?p=1",
+      label: "完整回放",
+      complete: true,
+      uploader: sourceUploader.name,
+    }],
+    notes: "Bilibili 完整回放。UP 主页面标注原始直播日期为 2022-10-16，标题含 Gawr Gura Ch. 和原始直播 ID。",
+  },
 ];
 
 const existing = new Set(data.streams.map((stream) => stream.id));
