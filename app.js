@@ -18,6 +18,7 @@ const state = {
   workTo: "",
   workSort: "desc",
   saved: { favorite: new Set(), later: new Set() },
+  highlightedStreamId: null,
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -143,11 +144,11 @@ function jumpToStream(id) {
   requestAnimationFrame(() => {
     const target = document.getElementById(`stream-card-${id}`);
     if (!target) return;
+    state.highlightedStreamId = id;
     target.scrollIntoView({ behavior: "smooth", block: "center" });
     target.classList.add("is-target");
     target.setAttribute("tabindex", "-1");
     target.focus({ preventScroll: true });
-    window.setTimeout(() => target.classList.remove("is-target"), 1800);
   });
 }
 
@@ -203,7 +204,8 @@ function renderStreams() {
     const replayCount = (stream.sources || []).filter((source) => source.url).length;
     const favorite = state.saved.favorite.has(stream.id);
     const later = state.saved.later.has(stream.id);
-    return `<article class="stream-card" id="stream-card-${escapeHtml(stream.id)}" data-id="${escapeHtml(stream.id)}">
+    const highlighted = state.highlightedStreamId === stream.id ? " is-target" : "";
+    return `<article class="stream-card${highlighted}" id="stream-card-${escapeHtml(stream.id)}" data-id="${escapeHtml(stream.id)}">
       <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" loading="lazy" />` : `<span>GURA</span>`}</div>
       <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(streamDateValue(stream)))}<small>${escapeHtml(stream.type || "直播")}</small></div>
       <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span></div></div></div>
@@ -213,6 +215,10 @@ function renderStreams() {
   list.querySelectorAll(".stream-card").forEach((card) => {
     card.addEventListener("click", (event) => {
       if (event.target.closest("[data-mark-action]")) return;
+      if (state.highlightedStreamId === card.dataset.id) {
+        state.highlightedStreamId = null;
+        card.classList.remove("is-target");
+      }
       openStream(card.dataset.id);
     });
     card.querySelectorAll("[data-mark-action]").forEach((button) => button.addEventListener("click", (event) => {
