@@ -22,7 +22,7 @@
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
     "collection_status": "public_youtube_rechecked_with_bilibili_replay_batch",
     "collection_note": "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会、LouisMercer、蘸术核咸卡和 rikusrocks 的长期整理页面确认 18 场完整歌回，后续继续按 UP 主批量核对。",
-    "last_imported_at": "2026-12-27T15:16:00.509Z",
+    "last_imported_at": "2026-12-27T15:17:12.084Z",
     "bilibili_replay_uploaders": [
       {
         "name": "MYTH神话观测协会",
@@ -33,6 +33,11 @@
         "name": "LouisMercer",
         "space_url": "https://space.bilibili.com/4354006",
         "role": "长期整理 Gura 删档歌回完整录播"
+      },
+      {
+        "name": "蘸术核咸卡",
+        "space_url": "https://space.bilibili.com/45242364",
+        "role": "长期整理 Gura 删档歌回和完整录播"
       },
       {
         "name": "rikusrocks",

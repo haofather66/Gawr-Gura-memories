@@ -19,6 +19,11 @@ const rikusUploader = {
   space_url: "https://space.bilibili.com/165825",
   role: "长期保存 Gura 删档和会员歌回录播",
 };
+const sprinkleUploader = {
+  name: "蘸术核咸卡",
+  space_url: "https://space.bilibili.com/45242364",
+  role: "长期整理 Gura 删档歌回和完整录播",
+};
 
 const replayPage = "https://www.bilibili.com/video/BV1sq4y1T7bH";
 const cover = "https://i0.hdslb.com/bfs/archive/141ee39420055b356fb6a09a8c35973f615bdf70.jpg@1200w_630h";
@@ -343,7 +348,7 @@ for (const stream of data.streams) {
 }
 
 data.meta.collection_status = "public_youtube_rechecked_with_bilibili_replay_batch";
-data.meta.bilibili_replay_uploaders = [sourceUploader, louisUploader, rikusUploader];
+data.meta.bilibili_replay_uploaders = [sourceUploader, louisUploader, sprinkleUploader, rikusUploader];
 data.meta.collection_note = "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会、LouisMercer、蘸术核咸卡和 rikusrocks 的长期整理页面确认 18 场完整歌回，后续继续按 UP 主批量核对。";
 data.meta.last_imported_at = new Date().toISOString();
 
