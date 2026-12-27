@@ -9,6 +9,11 @@ const sourceUploader = {
   space_url: "https://space.bilibili.com/441164276",
   role: "长期整理 Gura / holoEN 完整生肉回放",
 };
+const louisUploader = {
+  name: "LouisMercer",
+  space_url: "https://space.bilibili.com/4354006",
+  role: "长期整理 Gura 删档歌回完整录播",
+};
 
 const replayPage = "https://www.bilibili.com/video/BV1sq4y1T7bH";
 const cover = "https://i0.hdslb.com/bfs/archive/141ee39420055b356fb6a09a8c35973f615bdf70.jpg@1200w_630h";
@@ -79,6 +84,102 @@ const records = [
     }],
     notes: "Bilibili 完整回放。UP 主页面标注原始直播日期为 2022-10-16，标题含 Gawr Gura Ch. 和原始直播 ID。",
   },
+  {
+    id: "bili-BV16K4y1n7fj",
+    title: "情人节尤克里里弹唱歌回",
+    scheduled_start: "2021-02-14",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "1:00:57",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 17000,
+    thumbnail: "https://i.ytimg.com/vi/CvfjuEOQsEk/hq720.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV16K4y1n7fj/", label: "完整回放", complete: true, uploader: louisUploader.name, original_url: "https://www.youtube.com/watch?v=CvfjuEOQsEk" }],
+    notes: "Bilibili 完整回放。LouisMercer 简介明确写明为情人节删档歌回，并保留原始 YouTube 链接。",
+  },
+  {
+    id: "bili-BV1uf4y1e7BY",
+    title: "12.20 圣诞歌回",
+    scheduled_start: "2020-12-20",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "58:06",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 10000,
+    thumbnail: "https://i.ytimg.com/vi/V2QJAx8g_f8/hq720.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV1uf4y1e7BY/", label: "完整回放", complete: true, uploader: louisUploader.name, original_url: "https://www.youtube.com/watch?v=V2QJAx8g_f8" }],
+    notes: "Bilibili 完整回放。标题明确标注已删档，简介保留 12 月 20 日圣诞歌回曲目和原始 YouTube 链接。",
+  },
+  {
+    id: "bili-BV1Qq4y1J7kf",
+    title: "4.15 超耐久歌回 Sing sing sing",
+    scheduled_start: "2021-04-15",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "3:02:05",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 4562,
+    thumbnail: "https://i.ytimg.com/vi/m24P4hUEOjs/hq720.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV1Qq4y1J7kf/", label: "完整回放", complete: true, uploader: louisUploader.name, original_url: "https://www.youtube.com/watch?v=m24P4hUEOjs" }],
+    notes: "Bilibili 完整回放。标题明确标注已删档，简介写明原始直播为 4 月 15 日超耐久歌回并附 YouTube 链接。",
+  },
+  {
+    id: "bili-BV1Hy4y1z7DM",
+    title: "11.13 I sing 歌回",
+    scheduled_start: "2020-11-13",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "1:09:31",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 23000,
+    thumbnail: "https://i.ytimg.com/vi/MWuIqMbfmS4/hq720.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV1Hy4y1z7DM/", label: "完整回放", complete: true, uploader: louisUploader.name, original_url: "https://www.youtube.com/watch?v=MWuIqMbfmS4" }],
+    notes: "Bilibili 完整回放。简介说明这是因收益化原因删档的歌回，并保留原始 YouTube 链接。",
+  },
+  {
+    id: "bili-BV1d54y1h7Ut",
+    title: "2.23 Shark Girl Sings for You",
+    scheduled_start: "2021-02-23",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "1:21:39",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 4313,
+    thumbnail: "https://i.ytimg.com/vi/Rix5OM7N5FY/hq720.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV1d54y1h7Ut/", label: "完整回放", complete: true, uploader: louisUploader.name, original_url: "https://www.youtube.com/watch?v=Rix5OM7N5FY" }],
+    notes: "Bilibili 完整回放。LouisMercer 页面保留原始 YouTube 链接，标题标注 2 月 23 日删档歌回。",
+  },
+  {
+    id: "bili-BV12q4y1J75d",
+    title: "5.02 篝火歌回 Gather Round Ya",
+    scheduled_start: "2021-05-02",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "1:25:35",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 2307,
+    thumbnail: "https://i.ytimg.com/vi/HEAhpryU1nY/hq720.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV12q4y1J75d/", label: "完整回放", complete: true, uploader: louisUploader.name, original_url: "https://www.youtube.com/watch?v=HEAhpryU1nY" }],
+    notes: "Bilibili 完整回放。标题明确标注删档歌回，简介写明 5 月 2 日篝火歌回并保留原始 YouTube 链接。",
+  },
 ];
 
 const existing = new Set(data.streams.map((stream) => stream.id));
@@ -93,8 +194,8 @@ for (const stream of data.streams) {
 }
 
 data.meta.collection_status = "public_youtube_rechecked_with_bilibili_replay_batch";
-data.meta.bilibili_replay_uploaders = [sourceUploader];
-data.meta.collection_note = "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会的长期合集确认 2 场完整歌回，后续继续按 UP 主批量核对。";
+data.meta.bilibili_replay_uploaders = [sourceUploader, louisUploader];
+data.meta.collection_note = "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会和 LouisMercer 的长期整理页面确认 9 场完整歌回，后续继续按 UP 主批量核对。";
 data.meta.last_imported_at = new Date().toISOString();
 
 fs.writeFileSync(dataPath, `${JSON.stringify(data, null, 2)}\n`);
