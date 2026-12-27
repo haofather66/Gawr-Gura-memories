@@ -180,6 +180,22 @@ const records = [
     sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV12q4y1J75d/", label: "完整回放", complete: true, uploader: louisUploader.name, original_url: "https://www.youtube.com/watch?v=HEAhpryU1nY" }],
     notes: "Bilibili 完整回放。标题明确标注删档歌回，简介写明 5 月 2 日篝火歌回并保留原始 YouTube 链接。",
   },
+  {
+    id: "bili-BV1wS4y1R7VP",
+    title: "恐龙唱歌",
+    scheduled_start: "2021-11-17",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "1:10:04",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 12000,
+    thumbnail: "https://i.ytimg.com/vi/PdLjOMSkcbs/hq720.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV1wS4y1R7VP/", label: "完整回放", complete: true, uploader: "蘸术核咸卡", original_url: "https://www.youtube.com/watch?v=PdLjOMSkcbs" }],
+    notes: "Bilibili 完整回放。UP 主简介明确写有原始直播日期 2021 年 11 月 17 日，并附原始 YouTube 链接。",
+  },
 ];
 
 const existing = new Set(data.streams.map((stream) => stream.id));
@@ -195,7 +211,7 @@ for (const stream of data.streams) {
 
 data.meta.collection_status = "public_youtube_rechecked_with_bilibili_replay_batch";
 data.meta.bilibili_replay_uploaders = [sourceUploader, louisUploader];
-data.meta.collection_note = "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会和 LouisMercer 的长期整理页面确认 9 场完整歌回，后续继续按 UP 主批量核对。";
+data.meta.collection_note = "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会、LouisMercer 和蘸术核咸卡的长期整理页面确认 10 场完整歌回，后续继续按 UP 主批量核对。";
 data.meta.last_imported_at = new Date().toISOString();
 
 fs.writeFileSync(dataPath, `${JSON.stringify(data, null, 2)}\n`);
