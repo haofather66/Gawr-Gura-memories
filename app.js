@@ -60,6 +60,14 @@ function markedMatches(stream) {
   return state.marked === "all" || state.saved[state.marked].has(stream.id);
 }
 
+function streamSortValue(stream) {
+  return stream.actual_start || stream.ordering_timestamp || stream.scheduled_start || 0;
+}
+
+function streamDateValue(stream) {
+  return stream.scheduled_start || stream.actual_start;
+}
+
 function loadSaved() {
   Object.entries(STORAGE_KEYS).forEach(([kind, key]) => {
     try {
@@ -96,7 +104,7 @@ function renderSavedControls() {
   const jumpList = $("#saved-jump-list");
   const markedStreams = state.data.streams
     .filter((stream) => state.saved.favorite.has(stream.id) || state.saved.later.has(stream.id))
-    .sort((a, b) => new Date(b.actual_start || b.scheduled_start || 0) - new Date(a.actual_start || a.scheduled_start || 0));
+    .sort((a, b) => new Date(streamSortValue(b)) - new Date(streamSortValue(a)));
   if (!markedStreams.length) {
     jumpList.hidden = true;
     jumpList.innerHTML = "";
@@ -108,7 +116,7 @@ function renderSavedControls() {
       state.saved.favorite.has(stream.id) ? "♥ 喜欢" : "",
       state.saved.later.has(stream.id) ? "◷ 稍后" : "",
     ].filter(Boolean).join(" · ");
-    const date = formatDate(stream.actual_start || stream.scheduled_start);
+    const date = formatDate(streamDateValue(stream));
     return `<button class="saved-jump" type="button" data-jump-id="${escapeHtml(stream.id)}"><span>${escapeHtml(marks)} · ${escapeHtml(date)}</span>${escapeHtml(stream.title || "未命名直播")}<small>定位到完整列表 ↗</small></button>`;
   }).join("")}</div>`;
   jumpList.querySelectorAll("[data-jump-id]").forEach((button) => button.addEventListener("click", () => jumpToStream(button.dataset.jumpId)));
@@ -177,9 +185,10 @@ function renderStreams() {
   renderSavedControls();
   list.classList.toggle("is-grid", state.view === "grid");
   const streams = state.data.streams.filter(streamMatches).sort((a, b) => {
-    const aTime = new Date(a.actual_start || a.scheduled_start || 0).getTime();
-    const bTime = new Date(b.actual_start || b.scheduled_start || 0).getTime();
-    return state.sort === "asc" ? aTime - bTime : bTime - aTime;
+    const aTime = new Date(streamSortValue(a)).getTime();
+    const bTime = new Date(streamSortValue(b)).getTime();
+    if (aTime !== bTime) return state.sort === "asc" ? aTime - bTime : bTime - aTime;
+    return String(a.id).localeCompare(String(b.id));
   });
   if (!streams.length) {
     list.innerHTML = `<div class="empty-state"><strong>${state.data.streams.length ? "没有符合条件的直播" : "直播档案正在建立"}</strong><p>${state.data.streams.length ? "换一个关键词或筛选条件试试。" : "把已确认的直播写入 data/streams.json，这里会自动显示。"}</p></div>`;
@@ -192,7 +201,7 @@ function renderStreams() {
     const later = state.saved.later.has(stream.id);
     return `<article class="stream-card" id="stream-card-${escapeHtml(stream.id)}" data-id="${escapeHtml(stream.id)}">
       <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" loading="lazy" />` : `<span>GURA</span>`}</div>
-      <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start))}<small>${escapeHtml(stream.type || "直播")}</small></div>
+      <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(streamDateValue(stream)))}<small>${escapeHtml(stream.type || "直播")}</small></div>
       <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span></div></div></div>
       <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span><div class="stream-actions" role="group" aria-label="直播标记"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? "取消喜欢" : "标记喜欢"}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? "取消喜欢" : "标记喜欢"}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? "移除稍后观看" : "加入稍后观看"}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? "移除稍后观看" : "加入稍后观看"}</span></button></div></div>
     </article>`;
@@ -211,12 +220,12 @@ function renderStreams() {
 
 function renderTimeline() {
   const list = $("#timeline-list");
-  const streams = [...state.data.streams].sort((a, b) => new Date(a.actual_start || a.scheduled_start || 0) - new Date(b.actual_start || b.scheduled_start || 0));
+  const streams = [...state.data.streams].sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b)));
   if (!streams.length) {
     list.innerHTML = `<div class="empty-state"><strong>时间线还没有事件</strong><p>直播资料加入后，直播事件会按时间出现在这里。</p></div>`;
     return;
   }
-  list.innerHTML = streams.map((stream) => `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start))}</div><div class="timeline-body"><span class="timeline-dot"></span><h3>${escapeHtml(stream.title || "未命名直播")}</h3><p>${escapeHtml(stream.type || "直播")} · ${escapeHtml((statusLabel(stream)[0]))}</p></div></article>`).join("");
+  list.innerHTML = streams.map((stream) => `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(streamDateValue(stream)))}</div><div class="timeline-body"><span class="timeline-dot"></span><h3>${escapeHtml(stream.title || "未命名直播")}</h3><p>${escapeHtml(stream.type || "直播")} · ${escapeHtml((statusLabel(stream)[0]))}</p></div></article>`).join("");
 }
 
 function renderWorks() {

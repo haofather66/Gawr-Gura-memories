@@ -21,7 +21,7 @@
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
     "collection_status": "public_youtube_rechecked_with_earliest_list",
-    "collection_note": "Rechecked earliest channel list, added omitted early streams, and filled their durations.",
+    "collection_note": "已核对同日期直播顺序，使用公开回放页的 UTC 公开视频时间排序，直播日期仍保留原日期。",
     "last_imported_at": "2026-12-26T07:02:50.096Z"
   },
   "streams": [
@@ -44,7 +44,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2025-04-30T23:10:35Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=D5XrQD2RkUw"
     },
     {
       "id": "EAdh6m3E3UI",
@@ -65,7 +67,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2025-05-01T00:40:43Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=EAdh6m3E3UI"
     },
     {
       "id": "kLF-1PndbXQ",
@@ -674,7 +678,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2024-06-21T05:28:24Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=JUvdnKuBMDQ"
     },
     {
       "id": "uIloWxQ3Rpo",
@@ -695,7 +701,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2024-06-21T01:49:12Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=uIloWxQ3Rpo"
     },
     {
       "id": "SDMWdI6bazo",
@@ -3803,7 +3811,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2022-01-29T05:14:59Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=DXJfqW5lB74"
     },
     {
       "id": "hjdsUPEtNoA",
@@ -3824,7 +3834,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2022-01-29T00:39:52Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=hjdsUPEtNoA"
     },
     {
       "id": "XYy-4jsp3Ko",
@@ -3929,7 +3941,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2022-01-23T03:07:28Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=NytRuJWwU-w"
     },
     {
       "id": "ZKN4N7ED3X8",
@@ -3950,7 +3964,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2022-01-23T08:24:31Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ZKN4N7ED3X8"
     },
     {
       "id": "8D1HlqdAeJg",
@@ -4223,7 +4239,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-12-20T06:57:57Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=N6uIOTI2EMA"
     },
     {
       "id": "n8n3VaLEvkU",
@@ -4244,7 +4262,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-12-20T02:51:42Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=n8n3VaLEvkU"
     },
     {
       "id": "F3Mx3-2W164",
@@ -4601,7 +4621,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-11-12T23:46:53Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=9n7_TUJZVdo"
     },
     {
       "id": "ty_w5XDmFmE",
@@ -4622,7 +4644,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-11-13T03:30:00Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ty_w5XDmFmE"
     },
     {
       "id": "Jm5prJAYamA",
@@ -4748,7 +4772,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-10-28T06:30:36Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=gEr9Is2tja4"
     },
     {
       "id": "pFn4gJ3VBVI",
@@ -4769,7 +4795,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-10-28T02:39:06Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=pFn4gJ3VBVI"
     },
     {
       "id": "h58GDofFy_8",
@@ -4958,7 +4986,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-10-14T05:30:25Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=L5Az9YXNUUg"
     },
     {
       "id": "s0Tae_MdgPQ",
@@ -4979,7 +5009,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-10-14T01:31:38Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=s0Tae_MdgPQ"
     },
     {
       "id": "KrnKyWHTZg0",
@@ -5021,7 +5053,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-10-09T03:04:50Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=odlK05JTJE8"
     },
     {
       "id": "y8JEGqgFlQA",
@@ -5042,7 +5076,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-10-09T05:44:15Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=y8JEGqgFlQA"
     },
     {
       "id": "BJm9wpttSO8",
@@ -5147,7 +5183,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-09-27T09:46:22Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=bLh4qogv8ag"
     },
     {
       "id": "xwBv13OvnnA",
@@ -5168,7 +5206,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-09-27T04:41:35Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=xwBv13OvnnA"
     },
     {
       "id": "W7gUkrx2KPk",
@@ -5210,7 +5250,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-09-24T02:03:52Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=LoYa4IRtWMc"
     },
     {
       "id": "VKOxmMnMNHM",
@@ -5231,7 +5273,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-09-23T23:34:34Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=VKOxmMnMNHM"
     },
     {
       "id": "UKKpA1vQlqM",
@@ -5462,7 +5506,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-08-27T14:59:54Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=000D-wUx7kQ"
     },
     {
       "id": "19Zze0UrLQ4",
@@ -5483,7 +5529,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-08-28T02:54:12Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=19Zze0UrLQ4"
     },
     {
       "id": "yGnIulwq8dI",
@@ -6155,7 +6203,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-06-20T22:27:17Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=_CEEbyjh4Wo"
     },
     {
       "id": "86UdOrzFXxQ",
@@ -6176,7 +6226,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-06-21T01:48:41Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=86UdOrzFXxQ"
     },
     {
       "id": "v84sTgJ-2cE",
@@ -6197,7 +6249,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-06-20T15:21:07Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=v84sTgJ-2cE"
     },
     {
       "id": "fL60MVHAZpY",
@@ -6218,7 +6272,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-06-20T01:52:59Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=fL60MVHAZpY"
     },
     {
       "id": "ptclL0HkWKM",
@@ -6239,7 +6295,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-06-19T22:15:40Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ptclL0HkWKM"
     },
     {
       "id": "eAGllMWOJ-4",
@@ -6260,7 +6318,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-06-18T02:01:22Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=eAGllMWOJ-4"
     },
     {
       "id": "szZ6Q2VMQcc",
@@ -6281,7 +6341,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-06-17T22:27:55Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=szZ6Q2VMQcc"
     },
     {
       "id": "AyBH0OS-eps",
@@ -6554,7 +6616,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
+      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。",
+      "ordering_timestamp": "2021-05-19T03:46:11Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=rkBw64E8Tu4"
     },
     {
       "id": "yF3WCi2q2-o",
@@ -6575,7 +6639,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-05-20T06:55:17Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=yF3WCi2q2-o"
     },
     {
       "id": "XBmvbhiLADY",
@@ -6785,7 +6851,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
+      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。",
+      "ordering_timestamp": "2021-04-27T05:56:40Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=iH2ZcHxKBpk"
     },
     {
       "id": "ZutroiuVQUE",
@@ -6806,7 +6874,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-04-28T06:08:52Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ZutroiuVQUE"
     },
     {
       "id": "l5WIG1onKSk",
@@ -6974,7 +7044,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2021-04-12T06:28:53Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=agXlzwEGrWU"
     },
     {
       "id": "ztBs-2I6AMw",
@@ -6995,7 +7067,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
+      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。",
+      "ordering_timestamp": "2021-04-12T01:30:38Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ztBs-2I6AMw"
     },
     {
       "id": "eeTy-o1q5dU",
@@ -7037,7 +7111,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "ordering_timestamp": "2021-04-09T04:23:38Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=LBpVThIosJo"
     },
     {
       "id": "ZdjM4ND53IM",
@@ -7058,7 +7134,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。"
+      "notes": "日期由 YouTube 公开记录与 Vtuber 视频索引交叉核对。",
+      "ordering_timestamp": "2021-04-08T03:34:30Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ZdjM4ND53IM"
     },
     {
       "id": "Q0a4WivJ_3c",
@@ -7289,7 +7367,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2021-03-14T06:18:21Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=Jpeu86Cg5-U"
     },
     {
       "id": "m5wfUscXJOw",
@@ -7310,7 +7390,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2021-03-14T02:35:53Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=m5wfUscXJOw"
     },
     {
       "id": "ouOSumKRFto",
@@ -7814,7 +7896,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2021-02-01T21:35:54Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=3uMjvR_t30k"
     },
     {
       "id": "By19Fr1_mgc",
@@ -7835,7 +7919,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2021-02-02T05:54:16Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=By19Fr1_mgc"
     },
     {
       "id": "w5IDuM98LpM",
@@ -7898,7 +7984,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2021-01-28T21:37:53Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=jJ8EkajpnAo"
     },
     {
       "id": "OhTgLnLjZ-8",
@@ -7919,7 +8007,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2021-01-29T05:13:42Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=OhTgLnLjZ-8"
     },
     {
       "id": "gHuDd_myOUE",
@@ -8486,7 +8576,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-12-13T02:59:45Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=4BNOrF7Y3eQ"
     },
     {
       "id": "FUe8Fuhfisc",
@@ -8507,7 +8599,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-12-13T07:05:47Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=FUe8Fuhfisc"
     },
     {
       "id": "E7CRmvzB7l4",
@@ -8549,7 +8643,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-12-11T02:18:35Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=hUAd3O5NkwA"
     },
     {
       "id": "HV7bmb6GOiQ",
@@ -8570,7 +8666,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-12-11T04:16:03Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=HV7bmb6GOiQ"
     },
     {
       "id": "bwB5dfHnK_M",
@@ -8612,7 +8710,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-12-09T03:47:33Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=-3pzq5ytMko"
     },
     {
       "id": "lOoEMQBAcEg",
@@ -8633,7 +8733,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-12-09T07:16:52Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=lOoEMQBAcEg"
     },
     {
       "id": "4OqdMmdmAlg",
@@ -8654,7 +8756,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-12-06T16:27:15Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=4OqdMmdmAlg"
     },
     {
       "id": "GrocXhe9W1s",
@@ -8675,7 +8779,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-12-06T03:35:17Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=GrocXhe9W1s"
     },
     {
       "id": "xvIOa3lafmk",
@@ -8843,7 +8949,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-11-22T02:26:31Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=7VTwCQCxFxM"
     },
     {
       "id": "iJQYVRQZsWM",
@@ -8864,7 +8972,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-11-22T04:52:02Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=iJQYVRQZsWM"
     },
     {
       "id": "bJjNnsWK_4U",
@@ -8906,7 +9016,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-11-20T02:48:32Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=b8gI18LlvGc"
     },
     {
       "id": "ZmTcW28YEgo",
@@ -8927,7 +9039,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-11-20T06:32:21Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ZmTcW28YEgo"
     },
     {
       "id": "A-nYDXNafUU",
@@ -9074,7 +9188,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-11-06T09:13:01Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=4ejfLJKUasw"
     },
     {
       "id": "QEk3MsGsL4o",
@@ -9095,7 +9211,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-11-06T04:28:25Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=QEk3MsGsL4o"
     },
     {
       "id": "59ZVfIubzn0",
@@ -9263,7 +9381,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-10-24T14:42:59Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=hDGsg-X6kTk"
     },
     {
       "id": "YTbvDqCYID8",
@@ -9284,7 +9404,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-10-24T04:03:41Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=YTbvDqCYID8"
     },
     {
       "id": "J0PP9sRtS1I",
@@ -9326,7 +9448,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-10-22T16:50:26Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=HvUqcK9VZn8"
     },
     {
       "id": "TLlOzfKKyak",
@@ -9347,7 +9471,9 @@
           "label": "原始回放"
         }
       ],
-      "notes": "日期直接读取自 YouTube 公开视频主页。"
+      "notes": "日期直接读取自 YouTube 公开视频主页。",
+      "ordering_timestamp": "2020-10-22T05:44:37Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=TLlOzfKKyak"
     },
     {
       "id": "_SPMBagUQjw",
@@ -9767,7 +9893,9 @@
           "label": "original replay"
         }
       ],
-      "notes": "Added from earliest channel list and checked against public YouTube page."
+      "notes": "Added from earliest channel list and checked against public YouTube page.",
+      "ordering_timestamp": "2020-09-17T22:21:45Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=97w16cYskVI"
     },
     {
       "id": "cCOJqSrbiIA",
@@ -9788,7 +9916,9 @@
           "label": "original replay"
         }
       ],
-      "notes": "Added from earliest channel list and checked against public YouTube page."
+      "notes": "Added from earliest channel list and checked against public YouTube page.",
+      "ordering_timestamp": "2020-09-17T03:00:48Z",
+      "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=cCOJqSrbiIA"
     },
     {
       "id": "9LwxW7WUTKs",
