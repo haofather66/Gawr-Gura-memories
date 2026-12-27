@@ -334,6 +334,22 @@ const records = [
     sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV15W4y1r78h/", label: "完整回放", complete: true, uploader: rikusUploader.name }],
     notes: "Bilibili 完整回放。rikusrocks 页面标题明确标注原直播日期 2022-06-20 和删档歌回，接口确认单视频时长。",
   },
+  {
+    id: "bili-BV1ST4y1D7pQ",
+    title: "删档歌回 2022-02-21",
+    scheduled_start: "2022-02-21",
+    actual_start: null,
+    actual_end: null,
+    date_precision: "day",
+    duration: "1:30:37",
+    type: "歌回",
+    status: "bilibili",
+    category: "song",
+    view_count: 887,
+    thumbnail: "https://i2.hdslb.com/bfs/archive/ee1febaa40ca2d98927c39aff3d035c8a2270462.jpg",
+    sources: [{ platform: "bilibili", url: "https://www.bilibili.com/video/BV1ST4y1D7pQ/", label: "完整回放", complete: true, uploader: rikusUploader.name }],
+    notes: "Bilibili 完整回放。rikusrocks 页面标题明确标注原直播日期 2022-02-21 和删档歌回，播放器显示单视频时长 1:30:37。",
+  },
 ];
 
 const existing = new Set(data.streams.map((stream) => stream.id));
@@ -349,7 +365,9 @@ for (const stream of data.streams) {
 
 data.meta.collection_status = "public_youtube_rechecked_with_bilibili_replay_batch";
 data.meta.bilibili_replay_uploaders = [sourceUploader, louisUploader, sprinkleUploader, rikusUploader];
-data.meta.collection_note = "YouTube 公开直播已整理完成。当前收录 486 场直播，其中 18 场为 Bilibili 完整歌回，来源 UP 主 4 个，二创与切片 2 条。";
+const bilibiliStreams = data.streams.filter((stream) => stream.status === "bilibili");
+const uploaderCount = new Set(bilibiliStreams.flatMap((stream) => stream.sources ?? []).map((source) => source.uploader).filter(Boolean)).size;
+data.meta.collection_note = `YouTube 公开直播已整理完成。当前收录 ${data.streams.length} 场直播，其中 ${bilibiliStreams.length} 场为 Bilibili 完整歌回，来源 UP 主 ${uploaderCount} 个，二创与切片 ${data.works.length} 条。`;
 data.meta.last_imported_at = new Date().toISOString();
 
 fs.writeFileSync(dataPath, `${JSON.stringify(data, null, 2)}\n`);
