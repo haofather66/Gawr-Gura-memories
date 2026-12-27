@@ -20,9 +20,16 @@
       "Gawr Gura archive"
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
-    "collection_status": "public_youtube_rechecked_with_earliest_list",
-    "collection_note": "已核对同日期直播顺序，使用公开回放页的 UTC 公开视频时间排序，直播日期仍保留原日期。",
-    "last_imported_at": "2026-12-26T07:02:50.096Z"
+    "collection_status": "public_youtube_rechecked_with_bilibili_replay_batch",
+    "collection_note": "YouTube 公开直播已整理完成。删档和会限统一从 Bilibili 查找完整回放，歌回单独归类。当前已从 MYTH神话观测协会的长期合集确认 2 场完整歌回，后续继续按 UP 主批量核对。",
+    "last_imported_at": "2026-12-27T09:29:33.289Z",
+    "bilibili_replay_uploaders": [
+      {
+        "name": "MYTH神话观测协会",
+        "space_url": "https://space.bilibili.com/441164276",
+        "role": "长期整理 Gura / holoEN 完整生肉回放"
+      }
+    ]
   },
   "streams": [
     {
@@ -44,7 +51,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2025-04-30T23:10:35Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=D5XrQD2RkUw"
     },
@@ -67,7 +74,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2025-05-01T00:40:43Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=EAdh6m3E3UI"
     },
@@ -90,7 +97,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ZP8E9WH71OU",
@@ -111,7 +118,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "3pS6f3_veik",
@@ -132,7 +139,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "7WFg2wq10rw",
@@ -153,7 +160,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "qgYK9k2KF7Q",
@@ -174,7 +181,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "56JvXvA51ls",
@@ -195,7 +202,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "iOK-8J6l_ak",
@@ -216,7 +223,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ALdqozsw3sw",
@@ -237,7 +244,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "set_fCDhJgs",
@@ -258,7 +265,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "qhTP_DIrSA8",
@@ -279,7 +286,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "NhmiChHf56Q",
@@ -300,7 +307,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "7W_Bo6OSi78",
@@ -321,7 +328,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "4y4Vgl5XDIE",
@@ -342,7 +349,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "jb2_MtMdWhk",
@@ -363,7 +370,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "S1szHs0aIZU",
@@ -384,7 +391,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ChCNTVq739I",
@@ -405,7 +412,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "kmLBOT9Sz3Y",
@@ -426,7 +433,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "NJ5jozV74K0",
@@ -447,7 +454,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "No6n9zCs_8A",
@@ -468,7 +475,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "29UwCwTyOqc",
@@ -489,7 +496,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "cIb5yHw4mvk",
@@ -510,7 +517,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "72SJQRQ7qi0",
@@ -531,7 +538,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "bOIlLaFiiE4",
@@ -552,7 +559,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "PJtapc2_7ok",
@@ -573,7 +580,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Fmf0vIp8jNw",
@@ -594,7 +601,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "weXElwsQlh8",
@@ -615,7 +622,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "eyIubrMru0s",
@@ -636,7 +643,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "1irUIiD3z80",
@@ -657,7 +664,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "JUvdnKuBMDQ",
@@ -678,7 +685,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2024-06-21T05:28:24Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=JUvdnKuBMDQ"
     },
@@ -701,7 +708,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2024-06-21T01:49:12Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=uIloWxQ3Rpo"
     },
@@ -724,7 +731,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "jhdi8QEtvdY",
@@ -745,7 +752,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_tyyyLvXVaY",
@@ -766,7 +773,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "nUYz6DF_ick",
@@ -787,7 +794,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "OqmfjW1fqfw",
@@ -808,7 +815,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "09BAuOlOans",
@@ -829,7 +836,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "z1-fnkrs5Rk",
@@ -850,7 +857,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "MCH5VHtF1bY",
@@ -871,7 +878,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "8wKHHONbWW8",
@@ -892,7 +899,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "LPSY8NOz4LE",
@@ -913,7 +920,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "NuNkFhobZp8",
@@ -934,7 +941,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "b8g0HWn-Zas",
@@ -955,7 +962,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "J4mM_rgkT4Q",
@@ -976,7 +983,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "wsKENZOuG5k",
@@ -997,7 +1004,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "oECSHqzxQSc",
@@ -1018,7 +1025,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_sFXU_o5C4Q",
@@ -1039,7 +1046,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Eg1I7rOfU2A",
@@ -1060,7 +1067,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "VDE9T4iSL5Y",
@@ -1081,7 +1088,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "qJPAdRcvQA0",
@@ -1102,7 +1109,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "aPS85patDaQ",
@@ -1123,7 +1130,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "4ssxbuXp9rQ",
@@ -1144,7 +1151,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "YDE376Lqjn8",
@@ -1165,7 +1172,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "GmMWKmxtm2A",
@@ -1186,7 +1193,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "261ufBcGewA",
@@ -1207,7 +1214,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "VuO0HMa8kiQ",
@@ -1228,7 +1235,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "J3w3hY_3XnM",
@@ -1249,7 +1256,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "9bvn2i-wGAo",
@@ -1270,7 +1277,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "z_-7Fh8Nl4c",
@@ -1291,7 +1298,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "a1rXaL26g-A",
@@ -1312,7 +1319,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "dfygPHZhjv0",
@@ -1333,7 +1340,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "k7dTnCl2pVA",
@@ -1354,7 +1361,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "WkZJuVv2as0",
@@ -1375,7 +1382,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "3N7tWk5m7SU",
@@ -1396,7 +1403,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "lfaPS6d_TTE",
@@ -1417,7 +1424,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "jezcO5btF_Q",
@@ -1438,7 +1445,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "tI2Y9G6ghuE",
@@ -1459,7 +1466,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "4Y0GCDcmSQg",
@@ -1480,7 +1487,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_Br7Oc1VmdY",
@@ -1501,7 +1508,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "JC_stWFkVdE",
@@ -1522,7 +1529,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "yqlJcjo_00g",
@@ -1543,7 +1550,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "soxPA0d4Afc",
@@ -1564,7 +1571,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "coRZ53dyr0c",
@@ -1585,7 +1592,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "FA8FJcgCWdM",
@@ -1606,7 +1613,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "dh4s0bBrPx0",
@@ -1627,7 +1634,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "14pt35XLqzs",
@@ -1648,7 +1655,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "0wArI3n7Qu4",
@@ -1669,7 +1676,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "pYutA8gUu-E",
@@ -1690,7 +1697,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "yp2wvsYGSyQ",
@@ -1711,7 +1718,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "vfsuo2Q1dEM",
@@ -1732,7 +1739,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "aHbiwZbmkuQ",
@@ -1753,7 +1760,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ZMEyYtc7Bzg",
@@ -1774,7 +1781,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "L3tOeOV2VOo",
@@ -1795,7 +1802,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "IZkOQdNYoa4",
@@ -1816,7 +1823,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "4GGkDCAprEs",
@@ -1837,7 +1844,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "OKFm4d20NJU",
@@ -1858,7 +1865,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "a4DrJVovnls",
@@ -1879,7 +1886,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "diW3LFhYj4E",
@@ -1900,7 +1907,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "cP0nbodPoME",
@@ -1921,7 +1928,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "K_wjbpiFjAE",
@@ -1942,7 +1949,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "gb4UUa5Uwpk",
@@ -1963,7 +1970,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "GdbTqjAF9n8",
@@ -1984,7 +1991,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "pKa8iAs0gb0",
@@ -2005,7 +2012,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "2xhjywqd7Uc",
@@ -2026,7 +2033,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "1SD_XUXQac4",
@@ -2047,7 +2054,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "zP7DU-GLnLw",
@@ -2068,7 +2075,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_5JLtrI4yT0",
@@ -2089,7 +2096,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "7z9chAzt_vE",
@@ -2110,7 +2117,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "HA8tMr5cDO0",
@@ -2131,7 +2138,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "-ZODF4v8TGw",
@@ -2152,7 +2159,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "-TPkX7tLj3Q",
@@ -2173,7 +2180,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "GCP1ERiN0hc",
@@ -2194,7 +2201,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "5-hwTE_O8WY",
@@ -2215,7 +2222,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "hmjtQ-58d5o",
@@ -2236,7 +2243,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ee5jkEXRm2c",
@@ -2257,7 +2264,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "zDICSOdPa6Q",
@@ -2278,7 +2285,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "PYYS-xu2uxY",
@@ -2299,7 +2306,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "okCqDd122ak",
@@ -2320,7 +2327,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "dmuGXzYXomo",
@@ -2341,7 +2348,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "3D96coBQZAo",
@@ -2362,7 +2369,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "bZmMvX-KZUQ",
@@ -2383,7 +2390,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ScZy5gEw374",
@@ -2404,7 +2411,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_aeIw9DJnBw",
@@ -2425,7 +2432,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "oQFs3qDDHWQ",
@@ -2446,7 +2453,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "QlcwzBpJn6k",
@@ -2467,7 +2474,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "pPHmidTM_sE",
@@ -2488,7 +2495,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "H9Ycp5JRR88",
@@ -2509,7 +2516,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "6puvpOmoqZY",
@@ -2530,7 +2537,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Cvs7XL60xKM",
@@ -2551,7 +2558,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "JeJI-jUFcaI",
@@ -2572,7 +2579,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "2SuJQKiDdWU",
@@ -2593,7 +2600,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "vlSHzNvoNNM",
@@ -2614,7 +2621,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "2bINiAs2Tus",
@@ -2635,7 +2642,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "k_skfzMMyso",
@@ -2656,7 +2663,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "lsFr7NzVVM8",
@@ -2677,7 +2684,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "u7EWIbzTKAY",
@@ -2698,7 +2705,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "mNq4d4vpe0I",
@@ -2719,7 +2726,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "UHwCaEDeF_M",
@@ -2740,7 +2747,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "oP5AngqV3Ws",
@@ -2761,7 +2768,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "mxkLcYecvMg",
@@ -2782,7 +2789,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "heA_fcPrSV0",
@@ -2803,7 +2810,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "5QPIaKu7hjo",
@@ -2824,7 +2831,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "gSkomsykMI0",
@@ -2845,7 +2852,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "D0Dy1CfuEtw",
@@ -2866,7 +2873,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "c23uYJ-gQKw",
@@ -2887,7 +2894,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "k49Yn5n6NrE",
@@ -2908,7 +2915,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "qKjKUSZHrcA",
@@ -2929,7 +2936,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "F8rVpbR5N4I",
@@ -2950,7 +2957,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "oayX0UD5oEw",
@@ -2971,7 +2978,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_zWJFKXDOyY",
@@ -2992,7 +2999,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "REYIKl0KZwo",
@@ -3013,7 +3020,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "RE3AU0oSEHc",
@@ -3034,7 +3041,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "udCh1Bz966A",
@@ -3055,7 +3062,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "6YAPMUHGaTI",
@@ -3076,7 +3083,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "K71jMo1kCZ8",
@@ -3097,7 +3104,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "BawyTfPg6Os",
@@ -3118,7 +3125,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "pkos8GMAEjE",
@@ -3139,7 +3146,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "WM4cyuUqa_c",
@@ -3160,7 +3167,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "9CjduTxOTdc",
@@ -3181,7 +3188,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "00B097-mwOA",
@@ -3202,7 +3209,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "A1gfjXeDvDk",
@@ -3223,7 +3230,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "xt_8SQ4EpMs",
@@ -3244,7 +3251,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "BJnOn8_H_Z4",
@@ -3265,7 +3272,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "8XiwapsWPU4",
@@ -3286,7 +3293,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "NY2hgaSgmmA",
@@ -3307,7 +3314,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "r12ApuXBpPM",
@@ -3328,7 +3335,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "yUoRAXeBLpQ",
@@ -3349,7 +3356,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "XF2DfMCKcQ0",
@@ -3370,7 +3377,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "a2P165r6_sM",
@@ -3391,7 +3398,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Dstd2LK3QZo",
@@ -3412,7 +3419,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "XcyLS58a_jM",
@@ -3433,7 +3440,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "tFMab8RJH2U",
@@ -3454,7 +3461,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "O2C4oc2Xk_I",
@@ -3475,7 +3482,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "jbmUs-eFjrA",
@@ -3496,7 +3503,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "vHLYLNNoa6o",
@@ -3517,7 +3524,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "i67BoIctAMk",
@@ -3538,7 +3545,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "PjL7Mr3SbfA",
@@ -3559,7 +3566,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "mMVom4c5eOM",
@@ -3580,7 +3587,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Jvvc3nc_TPw",
@@ -3601,7 +3608,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "vlHv4xRh200",
@@ -3622,7 +3629,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "-xZ2BAUD7DA",
@@ -3643,7 +3650,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "xgBXRUsqjsc",
@@ -3664,7 +3671,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ysm_eZW-urw",
@@ -3685,7 +3692,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "1hSMpYUctlk",
@@ -3706,7 +3713,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "EHGTyH6aUr0",
@@ -3727,7 +3734,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Gzsa_B-9mOc",
@@ -3748,7 +3755,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "BRWGlvQrJW4",
@@ -3769,7 +3776,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "gcWPGnkKE2k",
@@ -3790,7 +3797,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "DXJfqW5lB74",
@@ -3811,7 +3818,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2022-01-29T05:14:59Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=DXJfqW5lB74"
     },
@@ -3834,7 +3841,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2022-01-29T00:39:52Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=hjdsUPEtNoA"
     },
@@ -3857,7 +3864,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Swr-O8K85a0",
@@ -3878,7 +3885,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "QDGaF6WxD5o",
@@ -3899,7 +3906,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "SC47pvmL9Yk",
@@ -3920,7 +3927,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "NytRuJWwU-w",
@@ -3941,7 +3948,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2022-01-23T03:07:28Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=NytRuJWwU-w"
     },
@@ -3964,7 +3971,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2022-01-23T08:24:31Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ZKN4N7ED3X8"
     },
@@ -3987,7 +3994,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "1Gv5O0Q1DDc",
@@ -4008,7 +4015,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "-MKBcDhemeU",
@@ -4029,7 +4036,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "NdczOAVJgsI",
@@ -4050,7 +4057,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "nA_dh5agT78",
@@ -4071,7 +4078,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "khNeta1CsAg",
@@ -4092,7 +4099,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "PFM5KGjYQZE",
@@ -4113,7 +4120,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "xJCcx-LTHfA",
@@ -4134,7 +4141,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "jIku1jBMDjI",
@@ -4155,7 +4162,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "vlafJgBMrYk",
@@ -4176,7 +4183,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "UbWBCjw5zJA",
@@ -4197,7 +4204,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "tQGy7KUhcUE",
@@ -4218,7 +4225,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "N6uIOTI2EMA",
@@ -4239,7 +4246,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-12-20T06:57:57Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=N6uIOTI2EMA"
     },
@@ -4262,7 +4269,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-12-20T02:51:42Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=n8n3VaLEvkU"
     },
@@ -4285,7 +4292,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Mg_5TOJJODQ",
@@ -4306,7 +4313,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "cDhNmOgXNdc",
@@ -4327,7 +4334,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "3syYaJzFNPc",
@@ -4348,7 +4355,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "fg0YRiHiJkc",
@@ -4369,7 +4376,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "fH2L5O8CmOM",
@@ -4390,7 +4397,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "jaf_jn5YLLs",
@@ -4411,7 +4418,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "4kUKOKIMG9o",
@@ -4432,7 +4439,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "8J50SJRmAwQ",
@@ -4453,7 +4460,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "6Z8Tb1LEv0Q",
@@ -4474,7 +4481,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "8qESYeTMQ2w",
@@ -4495,7 +4502,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "JZY4R4PmI18",
@@ -4516,7 +4523,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "yL7ndXwvBu4",
@@ -4537,7 +4544,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Pr04FgBOpdM",
@@ -4558,7 +4565,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "aeNcc6RNFUY",
@@ -4579,7 +4586,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "af8tuiJG5eg",
@@ -4600,7 +4607,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "9n7_TUJZVdo",
@@ -4621,7 +4628,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-11-12T23:46:53Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=9n7_TUJZVdo"
     },
@@ -4644,7 +4651,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-11-13T03:30:00Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ty_w5XDmFmE"
     },
@@ -4667,7 +4674,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "dOPRG94jyZE",
@@ -4688,7 +4695,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "IiBHT6yc_wE",
@@ -4709,7 +4716,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "LStxM9a3uKA",
@@ -4730,7 +4737,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "xuj5pAIekyM",
@@ -4751,7 +4758,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "gEr9Is2tja4",
@@ -4772,7 +4779,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-10-28T06:30:36Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=gEr9Is2tja4"
     },
@@ -4795,7 +4802,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-10-28T02:39:06Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=pFn4gJ3VBVI"
     },
@@ -4818,7 +4825,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "O7YfM0WzKdQ",
@@ -4839,7 +4846,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "al8l8J2qDRA",
@@ -4860,7 +4867,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "H2v10hviV6o",
@@ -4881,7 +4888,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "j5pNA-ocDtI",
@@ -4902,7 +4909,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "sQyDvzyXJVE",
@@ -4923,7 +4930,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "q5ctC_sWU4g",
@@ -4944,7 +4951,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "eQMoTtk0xHs",
@@ -4965,7 +4972,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "L5Az9YXNUUg",
@@ -4986,7 +4993,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-10-14T05:30:25Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=L5Az9YXNUUg"
     },
@@ -5009,7 +5016,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-10-14T01:31:38Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=s0Tae_MdgPQ"
     },
@@ -5032,7 +5039,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "odlK05JTJE8",
@@ -5053,7 +5060,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-10-09T03:04:50Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=odlK05JTJE8"
     },
@@ -5076,7 +5083,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-10-09T05:44:15Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=y8JEGqgFlQA"
     },
@@ -5099,7 +5106,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "p-I_GFm_FNE",
@@ -5120,7 +5127,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "cpAIDVE7DhM",
@@ -5141,7 +5148,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "YvU0sJCmFlE",
@@ -5162,7 +5169,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "bLh4qogv8ag",
@@ -5183,7 +5190,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-09-27T09:46:22Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=bLh4qogv8ag"
     },
@@ -5206,7 +5213,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-09-27T04:41:35Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=xwBv13OvnnA"
     },
@@ -5229,7 +5236,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "LoYa4IRtWMc",
@@ -5250,7 +5257,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-09-24T02:03:52Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=LoYa4IRtWMc"
     },
@@ -5273,7 +5280,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-09-23T23:34:34Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=VKOxmMnMNHM"
     },
@@ -5296,7 +5303,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "qgMKIdy4qjg",
@@ -5317,7 +5324,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "UFs72giuMLU",
@@ -5338,7 +5345,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Ww29p-WZ6dg",
@@ -5359,7 +5366,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "l5V-osH1vJ8",
@@ -5380,7 +5387,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "X4Bw7YurCpo",
@@ -5401,7 +5408,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ySJslFpo91U",
@@ -5422,7 +5429,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "js9kTiFB14s",
@@ -5443,7 +5450,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "KXaEq6jQBMI",
@@ -5464,7 +5471,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "J2-scR5INo8",
@@ -5485,7 +5492,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "000D-wUx7kQ",
@@ -5506,7 +5513,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-08-27T14:59:54Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=000D-wUx7kQ"
     },
@@ -5529,7 +5536,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-08-28T02:54:12Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=19Zze0UrLQ4"
     },
@@ -5552,7 +5559,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "zNadRmlBn4k",
@@ -5573,7 +5580,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "nKHypEjnRXE",
@@ -5594,7 +5601,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "34qwR8XmkiI",
@@ -5615,7 +5622,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "TApuosFkpHU",
@@ -5636,7 +5643,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "aAPSCyFo6Ks",
@@ -5657,7 +5664,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "S_wquDzkCvw",
@@ -5678,7 +5685,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "mOD8S1A93FU",
@@ -5699,7 +5706,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "cW2Gu6Wmg8o",
@@ -5720,7 +5727,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "VhM4FoxqdZ8",
@@ -5741,7 +5748,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_7b01SjiiBE",
@@ -5762,7 +5769,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "IFK-GNj8Fts",
@@ -5783,7 +5790,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "e-WXpylijus",
@@ -5804,7 +5811,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "YhmEqefSZZc",
@@ -5825,7 +5832,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "zuIDDWQlUWg",
@@ -5846,7 +5853,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Ds71TFQCr5c",
@@ -5867,7 +5874,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "jPJSTCAgyjE",
@@ -5888,7 +5895,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "JGyaMXShc4g",
@@ -5909,7 +5916,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "vci-RuRSios",
@@ -5930,7 +5937,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "4pmBp7C3C1E",
@@ -5951,7 +5958,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_vldG5PtM44",
@@ -5972,7 +5979,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "rFMoCsSfN1A",
@@ -5993,7 +6000,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "qmAeg8CF54w",
@@ -6014,7 +6021,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "mh5yIIF3yGw",
@@ -6035,7 +6042,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "2k8LP0hKyr0",
@@ -6056,7 +6063,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "Qa7WRAfGIQg",
@@ -6077,7 +6084,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_MiGxbsKyO8",
@@ -6098,7 +6105,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "wD_l2I0qj3E",
@@ -6119,7 +6126,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "OZP4N0edOu0",
@@ -6140,7 +6147,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "XzkusRZ6r8U",
@@ -6161,7 +6168,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "2Rh-vayAfYg",
@@ -6182,7 +6189,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "_CEEbyjh4Wo",
@@ -6203,7 +6210,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-06-20T22:27:17Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=_CEEbyjh4Wo"
     },
@@ -6226,7 +6233,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-06-21T01:48:41Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=86UdOrzFXxQ"
     },
@@ -6249,7 +6256,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-06-20T15:21:07Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=v84sTgJ-2cE"
     },
@@ -6272,7 +6279,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-06-20T01:52:59Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=fL60MVHAZpY"
     },
@@ -6295,7 +6302,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-06-19T22:15:40Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ptclL0HkWKM"
     },
@@ -6318,7 +6325,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-06-18T02:01:22Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=eAGllMWOJ-4"
     },
@@ -6341,7 +6348,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-06-17T22:27:55Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=szZ6Q2VMQcc"
     },
@@ -6364,7 +6371,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "xxspLx0GcOw",
@@ -6385,7 +6392,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "oVX9pWvd9B0",
@@ -6406,7 +6413,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "brpnFGiUgMg",
@@ -6427,7 +6434,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "7Ykkx0loyS8",
@@ -6448,7 +6455,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "To-uQY08mRI",
@@ -6469,7 +6476,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "lNVQfuc6D4Y",
@@ -6490,7 +6497,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "2QPTyJ_HCKs",
@@ -6511,7 +6518,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "HGJJfAqcZJw",
@@ -6532,7 +6539,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "54ysrFu09hA",
@@ -6553,7 +6560,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "ncKLgF54EBU",
@@ -6574,7 +6581,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "SOTADOqG-j4",
@@ -6595,7 +6602,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "rkBw64E8Tu4",
@@ -6639,7 +6646,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-05-20T06:55:17Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=yF3WCi2q2-o"
     },
@@ -6704,7 +6711,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "xOBfWkV1N7w",
@@ -6725,7 +6732,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "vltsTKKqzBo",
@@ -6746,7 +6753,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "QdG2fpj1ybk",
@@ -6830,7 +6837,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "iH2ZcHxKBpk",
@@ -6874,7 +6881,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-04-28T06:08:52Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=ZutroiuVQUE"
     },
@@ -6981,7 +6988,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。"
+      "notes": "来自 YouTube 公开 Live 页面。"
     },
     {
       "id": "YYz0Bd5GHxs",
@@ -7111,7 +7118,7 @@
           "label": "原始回放"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面，待补充准确开始时间和 Bilibili 替代来源。",
+      "notes": "来自 YouTube 公开 Live 页面。",
       "ordering_timestamp": "2021-04-09T04:23:38Z",
       "ordering_timestamp_source": "https://archive.ragtag.moe/watch?v=LBpVThIosJo"
     },
@@ -9982,6 +9989,54 @@
         }
       ],
       "notes": "Gawr Gura 首场公开直播，日期已由公开视频资料核对为 2020-09-13。"
+    },
+    {
+      "id": "bili-BV1sq4y1T7bH-p5",
+      "title": "半熟9.6 不留档歌回",
+      "scheduled_start": "2021-09-06",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:47:49",
+      "type": "歌回",
+      "status": "bilibili",
+      "category": "song",
+      "view_count": null,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/141ee39420055b356fb6a09a8c35973f615bdf70.jpg@1200w_630h",
+      "sources": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1sq4y1T7bH/?p=5",
+          "label": "完整回放",
+          "complete": true,
+          "uploader": "MYTH神话观测协会"
+        }
+      ],
+      "notes": "Bilibili 完整回放。来自《2021年九月合集·生鲜鲨鱼肉》第 5 集，标题明确标注为不留档歌回。"
+    },
+    {
+      "id": "bili-BV1sq4y1T7bH-p11",
+      "title": "9.16 爵士乐歌回（不留档）",
+      "scheduled_start": "2021-09-16",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:21:34",
+      "type": "歌回",
+      "status": "bilibili",
+      "category": "song",
+      "view_count": null,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/141ee39420055b356fb6a09a8c35973f615bdf70.jpg@1200w_630h",
+      "sources": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1sq4y1T7bH/?p=11",
+          "label": "完整回放",
+          "complete": true,
+          "uploader": "MYTH神话观测协会"
+        }
+      ],
+      "notes": "Bilibili 完整回放。来自《2021年九月合集·生鲜鲨鱼肉》第 11 集，标题明确标注为不留档爵士乐歌回。"
     }
   ],
   "works": [

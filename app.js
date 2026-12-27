@@ -42,16 +42,23 @@ function formatDate(value, includeTime = false) {
 
 function statusLabel(stream) {
   const status = stream.status || "pending";
+  const category = stream.category || (status === "youtube" || status === "confirmed" ? "youtube" : ["deleted", "member_only", "private"].includes(status) ? "deleted" : "");
+  if (category === "song") return ["歌回", "song"];
+  if (category === "deleted") return ["删档", "deleted"];
+  if (category === "youtube") return ["YouTube 公开", ""];
   if (status === "confirmed") return ["已确认", ""];
   if (status === "youtube") return ["YouTube 可观看", ""];
   if (status === "bilibili") return ["Bilibili 已找回", "bilibili"];
-  if (["deleted", "member_only", "private"].includes(status)) return ["删档 / 会限", "deleted"];
+  if (["deleted", "member_only", "private"].includes(status)) return ["删档", "deleted"];
   return ["待确认", "pending"];
 }
 
 function statusMatches(stream, filter) {
   if (filter === "all") return true;
-  if (filter === "deleted") return ["deleted", "member_only", "private"].includes(stream.status);
+  const category = stream.category || (stream.status === "youtube" || stream.status === "confirmed" ? "youtube" : ["deleted", "member_only", "private"].includes(stream.status) ? "deleted" : "");
+  if (filter === "youtube") return category === "youtube";
+  if (filter === "song") return category === "song";
+  if (filter === "deleted") return category === "deleted";
   if (filter === "pending") return !stream.status || stream.status === "pending";
   if (filter === "bilibili") return Boolean(stream.sources?.some((source) => source.platform === "bilibili" && source.url));
   return stream.status === filter;
