@@ -101,6 +101,14 @@ function relatedStreamsFor(stream) {
     .sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b)));
 }
 
+function primarySourceFor(stream) {
+  const sources = (stream.sources || []).filter((source) => source && source.url);
+  return sources.find((source) => source.platform === "youtube")
+    || sources.find((source) => source.platform === "bilibili")
+    || sources[0]
+    || null;
+}
+
 function loadSaved() {
   Object.entries(STORAGE_KEYS).forEach(([kind, key]) => {
     try {
@@ -236,6 +244,7 @@ function renderStreams() {
   list.innerHTML = streams.map((stream) => {
     const [label, className] = statusLabel(stream);
     const replayCount = (stream.sources || []).filter((source) => source.url).length;
+    const primarySource = primarySourceFor(stream);
     const favorite = state.saved.favorite.has(stream.id);
     const later = state.saved.later.has(stream.id);
     const highlighted = state.highlightedStreamId === stream.id ? " is-target" : "";
@@ -243,7 +252,7 @@ function renderStreams() {
       <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || "直播封面")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div>
       <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(streamDateValue(stream)))}<small>${escapeHtml(stream.type || "直播")}</small></div>
       <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span></div></div></div>
-      <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span><div class="stream-actions" role="group" aria-label="直播标记"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? "取消喜欢" : "标记喜欢"}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? "取消喜欢" : "标记喜欢"}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? "移除稍后观看" : "加入稍后观看"}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? "移除稍后观看" : "加入稍后观看"}</span></button></div></div>
+      <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>${primarySource ? `<a class="stream-open-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer" data-external-link>打开直播 ↗</a>` : ""}<div class="stream-actions" role="group" aria-label="直播标记"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? "取消喜欢" : "标记喜欢"}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? "取消喜欢" : "标记喜欢"}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? "移除稍后观看" : "加入稍后观看"}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? "移除稍后观看" : "加入稍后观看"}</span></button></div></div>
     </article>`;
   }).join("");
   list.querySelectorAll(".stream-card").forEach((card) => {
@@ -259,6 +268,7 @@ function renderStreams() {
       event.stopPropagation();
       toggleSaved(button.dataset.markAction, card.dataset.id);
     }));
+    card.querySelectorAll("[data-external-link]").forEach((link) => link.addEventListener("click", (event) => event.stopPropagation()));
   });
 }
 
@@ -317,6 +327,8 @@ function openStream(id, updateHash = true) {
   }
   const [label, className] = statusLabel(stream);
   const sources = (stream.sources || []).filter((source) => source.url);
+  const primarySource = primarySourceFor(stream);
+  const secondarySources = primarySource ? sources.filter((source) => source !== primarySource) : sources;
   const related = relatedStreamsFor(stream);
   const replayCount = sources.length;
   const views = stream.view_count ? `${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count)} 次观看` : "观看数待确认";
@@ -337,7 +349,7 @@ function openStream(id, updateHash = true) {
         </div>
         ${stream.game ? `<p class="detail-game"><span>游戏</span><strong>${escapeHtml(stream.game)}</strong></p>` : ""}
         <section class="detail-note"><h2>直播简介</h2><p>${description ? escapeHtml(description) : ""}</p></section>
-        <div class="detail-links">${sources.length ? sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label || source.platform || "打开回放")} ↗</a>`).join("") : `<span class="muted">暂无可用回放链接</span>`}</div>
+        <div class="detail-links">${primarySource ? `<a class="detail-primary-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer">打开直播 ↗</a>` : ""}${secondarySources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label || source.platform || "打开回放")} ↗</a>`).join("") || (!primarySource ? `<span class="muted">暂无可用回放链接</span>` : "")}</div>
         ${stream.notes ? `<section class="detail-note"><h2>资料备注</h2><p>${escapeHtml(stream.notes)}</p></section>` : ""}
         ${related.length ? `<section class="detail-related"><h2>同游戏其他场次</h2><div class="detail-related-list">${related.map((item) => { const [itemLabel, itemClass] = statusLabel(item); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><div class="detail-related-thumb">${item.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(item.thumbnail))}" alt="${escapeHtml(item.title || "直播封面")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || "未命名直播")}</strong><small>${escapeHtml(item.duration || "时长待确认")}</small></div><span class="status-chip ${itemClass}">${escapeHtml(itemLabel)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></section>` : ""}
       </div>
