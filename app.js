@@ -29,6 +29,18 @@ function escapeHtml(value = "") {
   }[char]));
 }
 
+function thumbnailUrl(value) {
+  if (!value) return "";
+  try {
+    const url = new URL(value, window.location.href);
+    if (/\.hdslb\.com$/i.test(url.hostname)) {
+      return `https://wsrv.nl/?url=${encodeURIComponent(url.href)}`;
+    }
+    return url.href;
+  } catch {
+    return value;
+  }
+}
 function formatDate(value, includeTime = false) {
   if (!value) return "时间待确认";
   const date = new Date(value);
@@ -228,7 +240,7 @@ function renderStreams() {
     const later = state.saved.later.has(stream.id);
     const highlighted = state.highlightedStreamId === stream.id ? " is-target" : "";
     return `<article class="stream-card${highlighted}" id="stream-card-${escapeHtml(stream.id)}" data-id="${escapeHtml(stream.id)}">
-      <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div>
+      <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || "直播封面")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div>
       <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(streamDateValue(stream)))}<small>${escapeHtml(stream.type || "直播")}</small></div>
       <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span></div></div></div>
       <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span><div class="stream-actions" role="group" aria-label="直播标记"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? "取消喜欢" : "标记喜欢"}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? "取消喜欢" : "标记喜欢"}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? "移除稍后观看" : "加入稍后观看"}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? "移除稍后观看" : "加入稍后观看"}</span></button></div></div>
@@ -312,7 +324,7 @@ function openStream(id, updateHash = true) {
   detailPage.innerHTML = `<div class="stream-detail-shell">
     <a class="detail-back" href="#streams">← 返回直播列表</a>
     <article class="stream-detail-card">
-      <div class="stream-detail-cover" data-detail-cover>${stream.thumbnail ? `<img src="${escapeHtml(stream.thumbnail)}" alt="${escapeHtml(stream.title || "直播封面")}" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}<button class="detail-cover-toggle" type="button" data-detail-cover-toggle aria-expanded="false">展开完整封面 ↓</button></div>
+      <div class="stream-detail-cover" data-detail-cover>${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || "直播封面")}" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}<button class="detail-cover-toggle" type="button" data-detail-cover-toggle aria-expanded="false">展开完整封面 ↓</button></div>
       <div class="stream-detail-content">
         <p class="detail-kicker">STREAM EVENT</p>
         <h1 class="detail-title">${escapeHtml(stream.title || "未命名直播")}</h1>
@@ -327,7 +339,7 @@ function openStream(id, updateHash = true) {
         <section class="detail-note"><h2>直播简介</h2><p>${description ? escapeHtml(description) : ""}</p></section>
         <div class="detail-links">${sources.length ? sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label || source.platform || "打开回放")} ↗</a>`).join("") : `<span class="muted">暂无可用回放链接</span>`}</div>
         ${stream.notes ? `<section class="detail-note"><h2>资料备注</h2><p>${escapeHtml(stream.notes)}</p></section>` : ""}
-        ${related.length ? `<section class="detail-related"><h2>同游戏其他场次</h2><div class="detail-related-list">${related.map((item) => { const [itemLabel, itemClass] = statusLabel(item); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><div class="detail-related-thumb">${item.thumbnail ? `<img src="${escapeHtml(item.thumbnail)}" alt="${escapeHtml(item.title || "直播封面")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || "未命名直播")}</strong><small>${escapeHtml(item.duration || "时长待确认")}</small></div><span class="status-chip ${itemClass}">${escapeHtml(itemLabel)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></section>` : ""}
+        ${related.length ? `<section class="detail-related"><h2>同游戏其他场次</h2><div class="detail-related-list">${related.map((item) => { const [itemLabel, itemClass] = statusLabel(item); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><div class="detail-related-thumb">${item.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(item.thumbnail))}" alt="${escapeHtml(item.title || "直播封面")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || "未命名直播")}</strong><small>${escapeHtml(item.duration || "时长待确认")}</small></div><span class="status-chip ${itemClass}">${escapeHtml(itemLabel)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></section>` : ""}
       </div>
     </article>
   </div>`;
