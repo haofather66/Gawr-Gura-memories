@@ -21,7 +21,7 @@
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
     "collection_status": "public_youtube_rechecked_with_bilibili_replay_batch",
-    "collection_note": "YouTube 公开直播已整理完成。当前收录 488 场直播，其中 20 场为 Bilibili 完整歌回，来源 UP 主 4 个，二创与切片 2 条。",
+    "collection_note": "YouTube 公开直播已整理完成。当前收录 489 场直播，其中 21 场为 Bilibili 完整歌回，来源 UP 主 5 个，二创与切片 2 条。",
     "last_imported_at": "2026-12-27T17:35:48.777Z",
     "bilibili_replay_uploaders": [
       {
@@ -43,6 +43,11 @@
         "name": "rikusrocks",
         "space_url": "https://space.bilibili.com/165825",
         "role": "长期保存 Gura 删档和会员歌回录播"
+      },
+      {
+        "name": "账号已注销",
+        "space_url": "",
+        "role": "保留 2021-09-05 歌回单场完整回放"
       }
     ],
     "game_tagging": {
@@ -10893,6 +10898,30 @@
         }
       ],
       "notes": "Bilibili 完整回放。页面标题标注删档歌回，播放器显示单视频时长 1:09:42，简介保留原始 YouTube 视频 ID。原直播日期按 Bilibili 页面日期和公开排期记录交叉核对为 2022-09-15。"
+    },
+    {
+      "id": "bili-BV18g411V7QS",
+      "title": "【直播回放】【B限】歌回 2021年9月5日20点场",
+      "scheduled_start": "2021-09-05",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:26:51",
+      "type": "歌回",
+      "status": "bilibili",
+      "category": "song",
+      "view_count": 1904,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/abd267de446c94b1718856587a7d360e79a7a6be.jpg",
+      "sources": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV18g411V7QS",
+          "label": "完整回放",
+          "complete": true,
+          "uploader": "账号已注销"
+        }
+      ],
+      "notes": "Bilibili 完整回放。页面标题明确标注为 2021 年 9 月 5 日歌回，接口确认单视频时长 1:26:51。"
     }
   ],
   "works": [
