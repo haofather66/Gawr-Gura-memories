@@ -21,8 +21,8 @@
     ],
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
     "collection_status": "public_youtube_rechecked_with_bilibili_replay_batch",
-    "collection_note": "YouTube 公开直播已整理完成。当前收录 505 场直播，其中 37 场为 Bilibili 完整歌回，来源 UP 主 7 个，二创与切片 2 条。",
-    "last_imported_at": "2026-12-28T09:43:57.538Z",
+    "collection_note": "YouTube 公开直播已整理完成。当前收录 508 场直播，其中 40 场为 Bilibili 完整歌回，来源 UP 主 8 个，二创与切片 2 条。",
+    "last_imported_at": "2026-12-28T09:54:48.359Z",
     "bilibili_replay_uploaders": [
       {
         "name": "MYTH神话观测协会",
@@ -58,6 +58,11 @@
         "name": "生肉置き所",
         "space_url": null,
         "role": "保存 Hololive 原始直播完整录播"
+      },
+      {
+        "name": "录屏代师扣肉包",
+        "space_url": "https://space.bilibili.com/499948",
+        "role": "保存 Hololive / Gura 歌回完整录播"
       }
     ],
     "game_tagging": {
@@ -4377,9 +4382,17 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=vlafJgBMrYk",
           "label": "原始回放"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV17L411V7Ux/",
+          "label": "完整回放（备用）",
+          "complete": true,
+          "uploader": "录屏代师扣肉包",
+          "original_url": "https://youtube.com/watch?v=uhfIIhmAsl4"
         }
       ],
-      "notes": "来自 YouTube 公开 Live 页面。"
+      "notes": "来自 YouTube 公开 Live 页面。 已补充录屏代师扣肉包备用完整回放。页面标题标注 20211231，简介保留原始 YouTube 链接，播放器显示 44:41。原始标题写作 January 1, 2022，按主档案 2021-12-31 归并。"
     },
     {
       "id": "UbWBCjw5zJA",
@@ -10840,9 +10853,16 @@
           "label": "完整回放",
           "complete": true,
           "uploader": "rikusrocks"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV18JeS6GEKV/",
+          "label": "完整回放（备用）",
+          "complete": true,
+          "uploader": "SamekoGooba"
         }
       ],
-      "notes": "Bilibili 完整回放。rikusrocks 页面标题明确标注 2022-06-16 400 万订阅删档歌回，接口确认单视频时长。"
+      "notes": "Bilibili 完整回放。rikusrocks 页面标题明确标注 2022-06-16 400 万订阅删档歌回，接口确认单视频时长。 已补充 SamekoGooba 备用完整回放。页面标题标注 2022-06-17，播放器显示 1:57:20，与主记录 2022-06-16 视为同一场的时区/标题日期差异，未拆分为新场次。"
     },
     {
       "id": "bili-BV15W4y1r78h",
@@ -10888,9 +10908,16 @@
           "label": "完整回放",
           "complete": true,
           "uploader": "rikusrocks"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1FR4y157tg/",
+          "label": "完整回放（备用）",
+          "complete": true,
+          "uploader": "录屏代师扣肉包"
         }
       ],
-      "notes": "Bilibili 完整回放。rikusrocks 页面标题明确标注原直播日期 2022-02-21 和删档歌回，播放器显示单视频时长 1:30:37。"
+      "notes": "Bilibili 完整回放。rikusrocks 页面标题明确标注原直播日期 2022-02-21 和删档歌回，播放器显示单视频时长 1:30:37。 已补充录屏代师扣肉包备用完整回放。页面标题明确标注原始日期 2022-02-21，播放器显示 1:01:44。"
     },
     {
       "id": "bili-BV14G41137Do",
@@ -11129,9 +11156,17 @@
           "label": "完整回放",
           "complete": true,
           "uploader": "SamekoGooba"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV12P4y1E7bm/",
+          "label": "完整回放（备用）",
+          "complete": true,
+          "uploader": "录屏代师扣肉包",
+          "original_url": "https://youtu.be/Rl4gdXJVrmE"
         }
       ],
-      "notes": "Bilibili 完整回放。SamekoGooba 的 Gura 歌回合集条目，标题明确标注 Gawr Gura、UNARCHIVED 和原始直播日期，页面显示单视频时长。"
+      "notes": "Bilibili 完整回放。SamekoGooba 的 Gura 歌回合集条目，标题明确标注 Gawr Gura、UNARCHIVED 和原始直播日期，页面显示单视频时长。 已补充录屏代师扣肉包备用完整回放。页面标题明确标注原始日期 2022-01-09，播放器显示 1:18:45，并保留原始 YouTube 链接。"
     },
     {
       "id": "bili-BV1Km826QERX",
@@ -11325,6 +11360,79 @@
         }
       ],
       "notes": "Bilibili 完整回放。SamekoGooba 页面带有 GawrGura、Gura 标签，标题明确标注原始直播日期 2022-10-08，播放器显示 3:03:42。"
+    },
+    {
+      "id": "bili-BV1ivun6GEh8",
+      "title": "Chill Karaoke (2021-09-05) - Gawr Gura Unarchived Karaoke",
+      "scheduled_start": "2021-09-05",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:47:48",
+      "type": "歌回",
+      "status": "bilibili",
+      "category": "song",
+      "view_count": 342,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/2c734170077ef61f7a681f1786ad58295d8154c3.jpg@1200w_630h",
+      "sources": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1ivun6GEh8/",
+          "label": "完整回放",
+          "complete": true,
+          "uploader": "SamekoGooba"
+        }
+      ],
+      "notes": "Bilibili 完整回放。SamekoGooba 页面标题明确标注原始直播日期 2021-09-05，播放器显示 1:47:48，页面带 GawrGura、Gura 标签。"
+    },
+    {
+      "id": "bili-BV14ttG6SEGv",
+      "title": "shork sing (2022-02-20) - Gawr Gura Unarchived Karaoke",
+      "scheduled_start": "2022-02-20",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "1:31:46",
+      "type": "歌回",
+      "status": "bilibili",
+      "category": "song",
+      "view_count": 752,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/f1a0440f43cff4ac457066c672d3bb62ebd438b6.jpg@1200w_630h",
+      "sources": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV14ttG6SEGv/",
+          "label": "完整回放",
+          "complete": true,
+          "uploader": "SamekoGooba"
+        }
+      ],
+      "notes": "Bilibili 完整回放。SamekoGooba 页面标题明确标注原始直播日期 2022-02-20，播放器显示 1:31:46，页面带 GawrGura、Gura 标签。"
+    },
+    {
+      "id": "bili-BV1vV411K7uX",
+      "title": "UNARCHIVED KARAOKE 🐟",
+      "scheduled_start": "2023-07-21",
+      "actual_start": null,
+      "actual_end": null,
+      "date_precision": "day",
+      "duration": "2:54:27",
+      "type": "歌回",
+      "status": "bilibili",
+      "category": "song",
+      "view_count": 730,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/e64a2279261a5a616cbf191d0815c4a45d0e02e0.png@1200w_630h",
+      "sources": [
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1vV411K7uX/",
+          "label": "完整回放",
+          "complete": true,
+          "uploader": "生肉置き所",
+          "original_url": "https://www.youtube.com/watch?v=RgC60bbmiaA"
+        }
+      ],
+      "notes": "Bilibili 完整回放。生肉置き所页面简介保留原始 YouTube 链接，并明确写有原始发布日期 20230721，播放器显示 2:54:27。"
     }
   ],
   "works": [
