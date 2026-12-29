@@ -10,8 +10,9 @@ const I18N = {
   zh: {
     navLabel: "主导航", navOverview: "主页", navStreams: "直播", navVideos: "视频", navFanworks: "二创", navTimeline: "时间线", navMethod: "整理说明", brandSubtitle: "历史直播档案", footerText: "非官方粉丝档案 · 链接均指向原始平台",
     switchToEnglish: "切换到英文", switchToChinese: "切换到中文",
-    heroEyebrow: "Gawr Gura · Historical Archive", heroTitleLead: "把每一场直播，", heroTitleEm: "好好留下来。",
-    heroText: "以 YouTube 直播事件为主线，补充 Bilibili 回放、删档说明、高播放量切片和 #gawrt 二创图片。",
+    heroEyebrow: "Gawr Gura Memories", heroTitle: "Domo!! Sa-me desu!!",
+    heroDedication: "此网站献给所有的 chumbuds 和世界上最可爱的小鲨鱼——gura",
+    heroText: "Gura 的生日是 6 月 20 日。这里整理她留下的直播、回放、视频和二创。",
     heroStreamsButton: "查看直播档案", heroMethodButton: "了解整理规则", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "已导入",
     statsLabel: "档案统计", statStreamsLabel: "直播事件", statStreamsNote: "按 YouTube 事件去重", statReplaysLabel: "已找到回放", statReplaysNote: "YouTube 或 Bilibili", statPendingLabel: "待确认", statPendingNote: "需要补充来源", statWorksLabel: "视频与二创", statWorksNote: "按规则逐步收录",
     streamsHeading: "直播档案", streamsDescription: "每场直播是一个独立事件，YouTube 和 Bilibili 回放作为不同来源归档。", openYoutube: "打开 Gura YouTube ↗", streamSearchPlaceholder: "搜索标题、平台或备注", categoryLabel: "分类", allOption: "全部", youtubeOption: "YouTube 公开", songOption: "歌回", deletedOption: "删档", pendingOption: "待确认", sortLabel: "排序", newestOption: "最新在前", oldestOption: "最早在前", gridButton: "宫格显示", listButton: "列表显示", savedLabel: "我的标记", favoriteLabel: "喜欢", laterLabel: "稍后观看",
@@ -23,8 +24,9 @@ const I18N = {
   en: {
     navLabel: "Main navigation", navOverview: "Home", navStreams: "Streams", navVideos: "Videos", navFanworks: "Fan works", navTimeline: "Timeline", navMethod: "About the archive", brandSubtitle: "Historical stream archive", footerText: "Unofficial fan archive · Links point to original platforms",
     switchToEnglish: "Switch to English", switchToChinese: "切换到中文",
-    heroEyebrow: "Gawr Gura · Historical Archive", heroTitleLead: "Keep every stream,", heroTitleEm: "carefully saved.",
-    heroText: "A historical archive built around YouTube streams, with Bilibili replays, deletion notes, high-view clips and #gawrt fan works.",
+    heroEyebrow: "Gawr Gura Memories", heroTitle: "Domo!! Sa-me desu!!",
+    heroDedication: "This site is dedicated to all chumbuds and the cutest little shark in the world — gura",
+    heroText: "Gura’s birthday is June 20. This archive keeps her streams, replays, videos and fan works together.",
     heroStreamsButton: "Browse streams", heroMethodButton: "Archive method", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "Imported",
     statsLabel: "Archive statistics", statStreamsLabel: "Stream events", statStreamsNote: "Deduplicated by YouTube event", statReplaysLabel: "Replays found", statReplaysNote: "YouTube or Bilibili", statPendingLabel: "Pending", statPendingNote: "Sources still needed", statWorksLabel: "Videos and fan works", statWorksNote: "Collected by the archive rules",
     streamsHeading: "Stream archive", streamsDescription: "Each stream is one event. YouTube and Bilibili replays are kept as separate sources.", openYoutube: "Open Gura YouTube ↗", streamSearchPlaceholder: "Search titles, platforms or notes", categoryLabel: "Category", allOption: "All", youtubeOption: "Public on YouTube", songOption: "Karaoke", deletedOption: "Deleted", pendingOption: "Pending", sortLabel: "Sort", newestOption: "Newest first", oldestOption: "Oldest first", gridButton: "Grid view", listButton: "List view", savedLabel: "My marks", favoriteLabel: "Favorite", laterLabel: "Watch later",
@@ -294,17 +296,20 @@ function renderStats() {
   const datePendingCount = streams.filter((stream) => !(stream.actual_start || stream.scheduled_start)).length;
   const confirmedCount = streams.filter((stream) => ["confirmed", "youtube", "bilibili"].includes(stream.status)).length;
   const total = streams.length;
-  $("#stat-streams").textContent = total;
-  $("#stat-replays").textContent = replayCount;
-  $("#stat-pending").textContent = pendingCount;
-  $("#stat-works").textContent = works.length;
-  $("#progress-label").textContent = `${confirmedCount} / ${total}`;
-  $("#progress-fill").style.width = total ? `${Math.round((confirmedCount / total) * 100)}%` : "0%";
-  $("#archive-status").textContent = total ? t("importedStatus", confirmedCount) : (state.lang === "en" ? "Ready to archive" : "准备收录");
-  $("#archive-subtitle").textContent = total
+  [["#stat-streams", total], ["#stat-replays", replayCount], ["#stat-pending", pendingCount], ["#stat-works", works.length], ["#progress-label", `${confirmedCount} / ${total}`]].forEach(([selector, value]) => {
+    const element = $(selector);
+    if (element) element.textContent = value;
+  });
+  const progress = $("#progress-fill");
+  if (progress) progress.style.width = total ? `${Math.round((confirmedCount / total) * 100)}%` : "0%";
+  const archiveStatus = $("#archive-status");
+  if (archiveStatus) archiveStatus.textContent = total ? t("importedStatus", confirmedCount) : (state.lang === "en" ? "Ready to archive" : "准备收录");
+  const archiveSubtitle = $("#archive-subtitle");
+  if (archiveSubtitle) archiveSubtitle.textContent = total
     ? (pendingCount ? t("pendingStatus", pendingCount, datePendingCount) : t("completeStatus", datePendingCount))
     : (state.lang === "en" ? "Build the stream index first, then complete each replay source." : "先建立直播主索引，再逐场补齐回放。");
-  $("#data-note").textContent = total
+  const dataNote = $("#data-note");
+  if (dataNote) dataNote.textContent = total
     ? t("dataNote", total, bilibiliStreams.length, bilibiliUploaderCount, works.length)
     : t("emptyData");
 }
