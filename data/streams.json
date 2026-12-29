@@ -22,7 +22,7 @@
     "channel_id": "UCoSrY_IQQVpmIRZ9Xf-y93g",
     "collection_status": "public_youtube_rechecked_with_bilibili_replay_batch",
     "collection_note": "YouTube 公开直播已整理完成。当前收录 508 场直播，其中 40 场为 Bilibili 完整歌回，来源 UP 主 9 个，二创与切片 2 条。",
-    "last_imported_at": "2026-12-28T11:14:44.975Z",
+    "last_imported_at": "2026-12-29T01:17:09.517Z",
     "bilibili_replay_uploaders": [
       {
         "name": "MYTH神话观测协会",
@@ -10714,9 +10714,17 @@
           "label": "完整回放",
           "complete": true,
           "uploader": "rikusrocks"
+        },
+        {
+          "platform": "bilibili",
+          "url": "https://www.bilibili.com/video/BV1xeGkzVE1F/",
+          "label": "完整回放（备用）",
+          "complete": true,
+          "uploader": "蘸术核咸卡",
+          "original_url": "https://www.youtube.com/watch?v=Pov4uJ2YKww"
         }
       ],
-      "notes": "Bilibili 完整回放。rikusrocks 页面标题明确标注原直播日期 2025-04-30 和删档歌回，接口确认单视频时长。"
+      "notes": "Bilibili 完整回放。rikusrocks 页面标题明确标注原直播日期 2025-04-30 和删档歌回，接口确认单视频时长。 已补充蘸术核咸卡备用完整回放。页面标题明确标注 Gawr Gura 删档歌回，播放器显示 3:04:13，简介保留原始 YouTube 链接。与 2025-04-30 主记录视为同一场。"
     },
     {
       "id": "bili-BV1VvGrz9EPG",
