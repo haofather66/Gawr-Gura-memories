@@ -447,6 +447,11 @@ function applyPageView() {
     stats.hidden = true;
     stats.style.display = "none";
   }
+  const footer = $(".site-footer");
+  if (footer) {
+    footer.hidden = isHome;
+    footer.style.display = isHome ? "none" : "";
+  }
   document.querySelectorAll("[data-page-link]").forEach((link) => {
     link.classList.toggle("active", link.dataset.pageLink === page);
   });
