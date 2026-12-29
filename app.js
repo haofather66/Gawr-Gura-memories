@@ -3,10 +3,41 @@ const EMBEDDED_DATA = window.__GURA_ARCHIVE_DATA__ || null;
 const STORAGE_KEYS = {
   favorite: "gura-memories-favorites",
   later: "gura-memories-watch-later",
+  language: "gura-memories-language",
+};
+
+const I18N = {
+  zh: {
+    navLabel: "主导航", navOverview: "总览", navStreams: "直播", navVideos: "视频", navFanworks: "二创", navTimeline: "时间线", navMethod: "整理说明", brandSubtitle: "历史直播档案", footerText: "非官方粉丝档案 · 链接均指向原始平台",
+    switchToEnglish: "切换到英文", switchToChinese: "切换到中文",
+    heroEyebrow: "Gawr Gura · Historical Archive", heroTitleLead: "把每一场直播，", heroTitleEm: "好好留下来。",
+    heroText: "以 YouTube 直播事件为主线，补充 Bilibili 回放、删档说明、高播放量切片和 #gawrt 二创图片。",
+    heroStreamsButton: "查看直播档案", heroMethodButton: "了解整理规则", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "已导入",
+    statsLabel: "档案统计", statStreamsLabel: "直播事件", statStreamsNote: "按 YouTube 事件去重", statReplaysLabel: "已找到回放", statReplaysNote: "YouTube 或 Bilibili", statPendingLabel: "待确认", statPendingNote: "需要补充来源", statWorksLabel: "视频与二创", statWorksNote: "按规则逐步收录",
+    streamsHeading: "直播档案", streamsDescription: "每场直播是一个独立事件，YouTube 和 Bilibili 回放作为不同来源归档。", openYoutube: "打开 Gura YouTube ↗", streamSearchPlaceholder: "搜索标题、平台或备注", categoryLabel: "分类", allOption: "全部", youtubeOption: "YouTube 公开", songOption: "歌回", deletedOption: "删档", pendingOption: "待确认", sortLabel: "排序", newestOption: "最新在前", oldestOption: "最早在前", gridButton: "宫格显示", listButton: "列表显示", savedLabel: "我的标记", favoriteLabel: "喜欢", laterLabel: "稍后观看",
+    videosHeading: "视频", videosDescription: "这里收录与直播相关的高播放量切片和其他视频。", videoFilterLabel: "视频筛选", videoSearchPlaceholder: "搜索视频、作者或标签",
+    fanworksHeading: "二创", fanworksDescription: "这里收录使用 #gawrt 等标签的二创图片和其他粉丝作品。", fanworkFilterLabel: "二创筛选", fanworkSearchPlaceholder: "搜索作品、作者或标签",
+    fromLabel: "从", toLabel: "到", timelineHeading: "统一时间线", timelineDescription: "直播事件、回放和后续内容会沿同一条时间线排列。", methodHeading: "整理说明", methodDescription: "这是一个静态历史档案站。数据先在本地整理，再发布到网站。", methodIndexTitle: "直播主索引", methodIndexText: "以 Gawr Gura YouTube 频道的第一场到最后一场直播作为活动范围，按直播事件去重。", methodReplayTitle: "回放补全", methodReplayText: "删档和会限优先搜索 Bilibili。使用“gura会限”“gura删档歌回”“gura歌回”等关键词寻找对应回放。", methodRelationTitle: "内容关联", methodRelationText: "切片使用直播前 7 天至直播后 30 天的扩展窗口。二创图片以 #gawrt 为主，并保留原推文链接。", dataStatusLabel: "当前数据状态",
+    noStreams: "没有符合条件的直播", noStreamsHelp: "换一个关键词或筛选条件试试。", noStreamData: "直播档案正在建立", noStreamDataHelp: "把已确认的直播写入 data/streams.json，这里会自动显示。", noTimeline: "时间线还没有事件", noTimelineHelp: "直播资料加入后，直播事件会按时间出现在这里。", noWorks: "没有符合条件的作品", noWorksHelp: "换一个关键词、类型或日期范围试试。", noVideoData: "视频将在直播档案后加入", noFanworkData: "二创作品将在整理后加入", noWorksDataHelp: "切片优先保留每场播放量较高的作品，二创图片使用 #gawrt。", openOriginal: "打开原作 ↗", noName: "未命名作品", authorPending: "作者待确认", timePending: "时长待确认", replaySources: "个回放来源", openStream: "打开直播 ↗", noReplay: "暂无可用回放链接", streamIntro: "直播简介", notes: "资料备注", sameGame: "同游戏其他场次", time: "时间", duration: "时长", views: "观看量", replayCount: "回放来源", game: "游戏", currentStream: "当前场次", statusPublic: "YouTube 公开", statusDeleted: "删档", statusSong: "歌回", statusConfirmed: "已确认", statusBilibili: "Bilibili 已找回", statusPending: "待确认", streamType: "直播", detailBack: "← 返回直播列表", expandCover: "展开完整封面 ↓", collapseCover: "收起封面 ↑", importedStatus: (count) => `${count} 场已收录`, pendingStatus: (pending, dates) => `${pending} 场仍需补充来源，${dates} 场日期待核实。`, completeStatus: (dates) => `${dates} 场日期待核实，首场已校正为 2020-09-13。`, dataNote: (total, bilibili, uploaders, works) => `YouTube 公开直播已整理完成。当前收录 ${total} 场直播，其中 ${bilibili} 场为 Bilibili 完整歌回，来源 UP 主 ${uploaders} 个，视频与二创 ${works} 条。`, emptyData: "暂无直播数据。将数据写入 data/streams.json 后，页面会自动渲染。",
+  },
+  en: {
+    navLabel: "Main navigation", navOverview: "Home", navStreams: "Streams", navVideos: "Videos", navFanworks: "Fan works", navTimeline: "Timeline", navMethod: "About the archive", brandSubtitle: "Historical stream archive", footerText: "Unofficial fan archive · Links point to original platforms",
+    switchToEnglish: "Switch to English", switchToChinese: "切换到中文",
+    heroEyebrow: "Gawr Gura · Historical Archive", heroTitleLead: "Keep every stream,", heroTitleEm: "carefully saved.",
+    heroText: "A historical archive built around YouTube streams, with Bilibili replays, deletion notes, high-view clips and #gawrt fan works.",
+    heroStreamsButton: "Browse streams", heroMethodButton: "Archive method", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "Imported",
+    statsLabel: "Archive statistics", statStreamsLabel: "Stream events", statStreamsNote: "Deduplicated by YouTube event", statReplaysLabel: "Replays found", statReplaysNote: "YouTube or Bilibili", statPendingLabel: "Pending", statPendingNote: "Sources still needed", statWorksLabel: "Videos and fan works", statWorksNote: "Collected by the archive rules",
+    streamsHeading: "Stream archive", streamsDescription: "Each stream is one event. YouTube and Bilibili replays are kept as separate sources.", openYoutube: "Open Gura YouTube ↗", streamSearchPlaceholder: "Search titles, platforms or notes", categoryLabel: "Category", allOption: "All", youtubeOption: "Public on YouTube", songOption: "Karaoke", deletedOption: "Deleted", pendingOption: "Pending", sortLabel: "Sort", newestOption: "Newest first", oldestOption: "Oldest first", gridButton: "Grid view", listButton: "List view", savedLabel: "My marks", favoriteLabel: "Favorite", laterLabel: "Watch later",
+    videosHeading: "Videos", videosDescription: "High-view clips and other videos related to Gura's streams.", videoFilterLabel: "Video filters", videoSearchPlaceholder: "Search videos, creators or tags",
+    fanworksHeading: "Fan works", fanworksDescription: "Fan art and other works collected through tags such as #gawrt.", fanworkFilterLabel: "Fan work filters", fanworkSearchPlaceholder: "Search works, creators or tags",
+    fromLabel: "From", toLabel: "To", timelineHeading: "Unified timeline", timelineDescription: "Streams, replays and related content appear on one timeline.", methodHeading: "Archive method", methodDescription: "This is a static historical archive. Data is organized locally before publication.", methodIndexTitle: "Stream index", methodIndexText: "The archive covers Gawr Gura's YouTube activity from the first to the last identified stream, with one record per event.", methodReplayTitle: "Replay recovery", methodReplayText: "Deleted and member-only streams are searched on Bilibili with terms such as gura karaoke and Gura archive.", methodRelationTitle: "Content links", methodRelationText: "Clips use a wider window from seven days before to thirty days after a stream. Fan art keeps its original post link.", dataStatusLabel: "Current data status",
+    noStreams: "No matching streams", noStreamsHelp: "Try another keyword or filter.", noStreamData: "The stream archive is being built", noStreamDataHelp: "Confirmed streams will appear here after they are added to data/streams.json.", noTimeline: "No timeline events yet", noTimelineHelp: "Stream events will appear here after archive data is added.", noWorks: "No matching works", noWorksHelp: "Try another keyword, type or date range.", noVideoData: "Videos will be added after the stream archive", noFanworkData: "Fan works will appear as they are collected", noWorksDataHelp: "High-view clips are prioritized, while fan art uses #gawrt.", openOriginal: "Open original ↗", noName: "Untitled work", authorPending: "Creator unknown", timePending: "Length unknown", replaySources: " replay source(s)", openStream: "Open stream ↗", noReplay: "No replay link available", streamIntro: "Stream description", notes: "Archive notes", sameGame: "Other streams in this game", time: "Date", duration: "Length", views: "Views", replayCount: "Replay sources", game: "Game", currentStream: "Current stream", statusPublic: "Public on YouTube", statusDeleted: "Deleted", statusSong: "Karaoke", statusConfirmed: "Confirmed", statusBilibili: "Recovered on Bilibili", statusPending: "Pending", streamType: "Stream", detailBack: "← Back to stream list", expandCover: "Show full cover ↓", collapseCover: "Collapse cover ↑", importedStatus: (count) => `${count} archived`, pendingStatus: (pending, dates) => `${pending} still need sources, and ${dates} need date checks.`, completeStatus: (dates) => `${dates} dates still need checking. The first stream is corrected to 2020-09-13.`, dataNote: (total, bilibili, uploaders, works) => `Public YouTube streams are organized. ${total} streams are recorded, including ${bilibili} complete Bilibili karaoke replays from ${uploaders} uploaders, plus ${works} videos and fan works.`, emptyData: "No stream data yet. Add records to data/streams.json and the page will render them.",
+  },
 };
 
 const state = {
   data: { meta: {}, streams: [], works: [] },
+  lang: localStorage.getItem(STORAGE_KEYS.language) === "en" ? "en" : "zh",
   query: "",
   status: "all",
   marked: "all",
@@ -17,11 +48,47 @@ const state = {
   workFrom: "",
   workTo: "",
   workSort: "desc",
+  videoQuery: "",
+  videoFrom: "",
+  videoTo: "",
+  videoSort: "desc",
+  fanworkQuery: "",
+  fanworkFrom: "",
+  fanworkTo: "",
+  fanworkSort: "desc",
   saved: { favorite: new Set(), later: new Set() },
   highlightedStreamId: null,
 };
 
 const $ = (selector) => document.querySelector(selector);
+
+function t(key, ...args) {
+  const value = I18N[state.lang]?.[key] ?? I18N.zh[key] ?? key;
+  return typeof value === "function" ? value(...args) : value;
+}
+
+function applyLanguage() {
+  document.documentElement.lang = state.lang === "en" ? "en" : "zh-CN";
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    element.textContent = t(element.dataset.i18n);
+  });
+  document.querySelectorAll("[data-i18n-attr]").forEach((element) => {
+    element.dataset.i18nAttr.split(",").forEach((pair) => {
+      const [attribute, key] = pair.split(":");
+      if (attribute && key) element.setAttribute(attribute.trim(), t(key.trim()));
+    });
+  });
+  const toggle = $("#lang-toggle");
+  if (toggle) {
+    toggle.textContent = state.lang === "en" ? "中文" : "EN";
+    toggle.setAttribute("aria-label", t(state.lang === "en" ? "switchToChinese" : "switchToEnglish"));
+  }
+  renderStats();
+  renderStreams();
+  renderTimeline();
+  renderVideos();
+  renderFanworks();
+}
 
 function escapeHtml(value = "") {
   return String(value).replace(/[&<>"']/g, (char) => ({
@@ -46,8 +113,9 @@ function formatDate(value, includeTime = false) {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
   const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(String(value));
-  if (includeTime && dateOnly) return new Intl.DateTimeFormat("zh-CN", { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" }).format(date);
-  return new Intl.DateTimeFormat("zh-CN", includeTime
+  const locale = state.lang === "en" ? "en-US" : "zh-CN";
+  if (includeTime && dateOnly) return new Intl.DateTimeFormat(locale, { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" }).format(date);
+  return new Intl.DateTimeFormat(locale, includeTime
     ? { timeZone: "UTC", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }
     : { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" }).format(date);
 }
@@ -55,14 +123,22 @@ function formatDate(value, includeTime = false) {
 function statusLabel(stream) {
   const status = stream.status || "pending";
   const category = stream.category || (status === "youtube" || status === "confirmed" ? "youtube" : ["deleted", "member_only", "private"].includes(status) ? "deleted" : "");
-  if (category === "song") return ["歌回", "song"];
-  if (category === "deleted") return ["删档", "deleted"];
-  if (category === "youtube") return ["YouTube 公开", ""];
-  if (status === "confirmed") return ["已确认", ""];
-  if (status === "youtube") return ["YouTube 可观看", ""];
-  if (status === "bilibili") return ["Bilibili 已找回", "bilibili"];
-  if (["deleted", "member_only", "private"].includes(status)) return ["删档", "deleted"];
-  return ["待确认", "pending"];
+  if (category === "song") return [t("statusSong"), "song"];
+  if (category === "deleted") return [t("statusDeleted"), "deleted"];
+  if (category === "youtube") return [t("statusPublic"), ""];
+  if (status === "confirmed") return [t("statusConfirmed"), ""];
+  if (status === "youtube") return [t("statusPublic"), ""];
+  if (status === "bilibili") return [t("statusBilibili"), "bilibili"];
+  if (["deleted", "member_only", "private"].includes(status)) return [t("statusDeleted"), "deleted"];
+  return [t("statusPending"), "pending"];
+}
+
+function streamTypeLabel(stream) {
+  const category = stream.category || "";
+  if (category === "song" || stream.type === "歌回") return t("statusSong");
+  if (category === "deleted" || ["deleted", "member_only", "private"].includes(stream.status)) return t("statusDeleted");
+  if (stream.type === "直播" || stream.type === "stream") return t("streamType");
+  return stream.type || t("streamType");
 }
 
 function statusMatches(stream, filter) {
@@ -152,13 +228,13 @@ function renderSavedControls() {
     return;
   }
   jumpList.hidden = false;
-  jumpList.innerHTML = `<span class="saved-jump-label">已标记直播 · 点击条目定位到完整直播列表</span><div class="saved-jump-items">${markedStreams.map((stream) => {
+  jumpList.innerHTML = `<span class="saved-jump-label">${state.lang === "en" ? "Marked streams · click to locate in the full list" : "已标记直播 · 点击条目定位到完整直播列表"}</span><div class="saved-jump-items">${markedStreams.map((stream) => {
     const marks = [
       state.saved.favorite.has(stream.id) ? "♥ 喜欢" : "",
       state.saved.later.has(stream.id) ? "◷ 稍后" : "",
     ].filter(Boolean).join(" · ");
     const date = formatDate(streamDateValue(stream));
-    return `<button class="saved-jump" type="button" data-jump-id="${escapeHtml(stream.id)}"><span>${escapeHtml(marks)} · ${escapeHtml(date)}</span>${escapeHtml(stream.title || "未命名直播")}<small>定位到完整列表 ↗</small></button>`;
+    return `<button class="saved-jump" type="button" data-jump-id="${escapeHtml(stream.id)}"><span>${escapeHtml(marks)} · ${escapeHtml(date)}</span>${escapeHtml(stream.title || t("streamType"))}<small>${state.lang === "en" ? "Locate in full list ↗" : "定位到完整列表 ↗"}</small></button>`;
   }).join("")}</div>`;
   jumpList.querySelectorAll("[data-jump-id]").forEach((button) => button.addEventListener("click", () => jumpToStream(button.dataset.jumpId)));
 }
@@ -179,7 +255,7 @@ function jumpToStream(id) {
   $("#stream-status").value = "all";
   const viewToggle = $("#stream-view-toggle");
   viewToggle.setAttribute("aria-pressed", String(state.view === "grid"));
-  viewToggle.textContent = state.view === "grid" ? "列表显示" : "宫格显示";
+  viewToggle.textContent = state.view === "grid" ? t("listButton") : t("gridButton");
   renderStreams();
   requestAnimationFrame(() => {
     const target = document.getElementById(`stream-card-${id}`);
@@ -218,13 +294,13 @@ function renderStats() {
   $("#stat-works").textContent = works.length;
   $("#progress-label").textContent = `${confirmedCount} / ${total}`;
   $("#progress-fill").style.width = total ? `${Math.round((confirmedCount / total) * 100)}%` : "0%";
-  $("#archive-status").textContent = total ? `${confirmedCount} 场已收录` : "准备收录";
+  $("#archive-status").textContent = total ? t("importedStatus", confirmedCount) : (state.lang === "en" ? "Ready to archive" : "准备收录");
   $("#archive-subtitle").textContent = total
-    ? (pendingCount ? `${pendingCount} 场仍需补充来源，${datePendingCount} 场日期待核实。` : `${datePendingCount} 场日期待核实，首场已校正为 2020-09-13。`)
-    : "先建立直播主索引，再逐场补齐回放。";
+    ? (pendingCount ? t("pendingStatus", pendingCount, datePendingCount) : t("completeStatus", datePendingCount))
+    : (state.lang === "en" ? "Build the stream index first, then complete each replay source." : "先建立直播主索引，再逐场补齐回放。");
   $("#data-note").textContent = total
-    ? `YouTube 公开直播已整理完成。当前收录 ${total} 场直播，其中 ${bilibiliStreams.length} 场为 Bilibili 完整歌回，来源 UP 主 ${bilibiliUploaderCount} 个，二创与切片 ${works.length} 条。`
-    : "暂无直播数据。将数据写入 data/streams.json 后，页面会自动渲染。";
+    ? t("dataNote", total, bilibiliStreams.length, bilibiliUploaderCount, works.length)
+    : t("emptyData");
 }
 
 function renderStreams() {
@@ -238,7 +314,7 @@ function renderStreams() {
     return String(a.id).localeCompare(String(b.id));
   });
   if (!streams.length) {
-    list.innerHTML = `<div class="empty-state"><strong>${state.data.streams.length ? "没有符合条件的直播" : "直播档案正在建立"}</strong><p>${state.data.streams.length ? "换一个关键词或筛选条件试试。" : "把已确认的直播写入 data/streams.json，这里会自动显示。"}</p></div>`;
+    list.innerHTML = `<div class="empty-state"><strong>${state.data.streams.length ? t("noStreams") : t("noStreamData")}</strong><p>${state.data.streams.length ? t("noStreamsHelp") : t("noStreamDataHelp")}</p></div>`;
     return;
   }
   list.innerHTML = streams.map((stream) => {
@@ -249,10 +325,10 @@ function renderStreams() {
     const later = state.saved.later.has(stream.id);
     const highlighted = state.highlightedStreamId === stream.id ? " is-target" : "";
     return `<article class="stream-card${highlighted}" id="stream-card-${escapeHtml(stream.id)}" data-id="${escapeHtml(stream.id)}">
-      <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || "直播封面")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div>
-      <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(streamDateValue(stream)))}<small>${escapeHtml(stream.type || "直播")}</small></div>
-      <div><h3 class="stream-title">${escapeHtml(stream.title || "未命名直播")}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || "时长待确认")}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} 次观看</span>` : ""}<span>${replayCount} 个回放来源</span></div></div></div>
-      <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>${primarySource ? `<a class="stream-open-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer" data-external-link>打开直播 ↗</a>` : ""}<div class="stream-actions" role="group" aria-label="直播标记"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? "取消喜欢" : "标记喜欢"}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? "取消喜欢" : "标记喜欢"}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? "移除稍后观看" : "加入稍后观看"}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? "移除稍后观看" : "加入稍后观看"}</span></button></div></div>
+      <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || t("streamType"))}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div>
+      <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(streamDateValue(stream)))}<small>${escapeHtml(streamTypeLabel(stream))}</small></div>
+      <div><h3 class="stream-title">${escapeHtml(stream.title || t("streamType"))}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || t("timePending"))}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} ${state.lang === "en" ? "views" : "次观看"}</span>` : ""}<span>${replayCount} ${t("replaySources")}</span></div></div></div>
+      <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>${primarySource ? `<a class="stream-open-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer" data-external-link>${t("openStream")}</a>` : ""}<div class="stream-actions" role="group" aria-label="${escapeHtml(state.lang === "en" ? "Stream marks" : "直播标记")}"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? (state.lang === "en" ? "Remove favorite" : "取消喜欢") : (state.lang === "en" ? "Add favorite" : "标记喜欢")}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? (state.lang === "en" ? "Remove favorite" : "取消喜欢") : (state.lang === "en" ? "Add favorite" : "标记喜欢")}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? (state.lang === "en" ? "Remove watch later" : "移除稍后观看") : (state.lang === "en" ? "Add to watch later" : "加入稍后观看")}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? (state.lang === "en" ? "Remove watch later" : "移除稍后观看") : (state.lang === "en" ? "Add to watch later" : "加入稍后观看")}</span></button></div></div>
     </article>`;
   }).join("");
   list.querySelectorAll(".stream-card").forEach((card) => {
@@ -276,13 +352,13 @@ function renderTimeline() {
   const list = $("#timeline-list");
   const streams = [...state.data.streams].sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b)));
   if (!streams.length) {
-    list.innerHTML = `<div class="empty-state"><strong>时间线还没有事件</strong><p>直播资料加入后，直播事件会按时间出现在这里。</p></div>`;
+    list.innerHTML = `<div class="empty-state"><strong>${t("noTimeline")}</strong><p>${t("noTimelineHelp")}</p></div>`;
     return;
   }
-  list.innerHTML = streams.map((stream) => `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(streamDateValue(stream)))}</div><div class="timeline-body"><span class="timeline-dot"></span><h3>${escapeHtml(stream.title || "未命名直播")}</h3><p>${escapeHtml(stream.type || "直播")} · ${escapeHtml((statusLabel(stream)[0]))}</p></div></article>`).join("");
+  list.innerHTML = streams.map((stream) => `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(streamDateValue(stream)))}</div><div class="timeline-body"><span class="timeline-dot"></span><h3>${escapeHtml(stream.title || t("streamType"))}</h3><p>${escapeHtml(streamTypeLabel(stream))} · ${escapeHtml((statusLabel(stream)[0]))}</p></div></article>`).join("");
 }
 
-function renderWorks() {
+function renderLegacyWorks() {
   const list = $("#works-list");
   const query = state.workQuery.toLowerCase();
   const works = (state.data.works || []).filter((work) => {
@@ -308,6 +384,46 @@ function renderWorks() {
   }).join("");
 }
 
+function workKind(work) {
+  const type = String(work.type || "").toLowerCase();
+  return type.includes("切片") || type.includes("视频") || type.includes("clip") || type.includes("video") ? "video" : "fanwork";
+}
+
+function renderWorkCollection(kind, listSelector, query, from, to, sort) {
+  const list = $(listSelector);
+  if (!list) return;
+  const normalizedQuery = query.toLowerCase();
+  const works = (state.data.works || []).filter((work) => {
+    const haystack = [work.title, work.creator, work.type, ...(work.tags || [])].join(" ").toLowerCase();
+    const date = String(work.published_at || "");
+    return workKind(work) === kind && haystack.includes(normalizedQuery)
+      && (!from || date >= from) && (!to || date <= to);
+  }).sort((a, b) => {
+    const aDate = new Date(a.published_at || 0).getTime();
+    const bDate = new Date(b.published_at || 0).getTime();
+    return sort === "asc" ? aDate - bDate : bDate - aDate;
+  });
+  if (!works.length) {
+    const hasWorks = (state.data.works || []).some((work) => workKind(work) === kind);
+    const title = hasWorks ? t("noWorks") : (kind === "video" ? t("noVideoData") : t("noFanworkData"));
+    list.innerHTML = `<div class="empty-state"><strong>${title}</strong><p>${hasWorks ? t("noWorksHelp") : t("noWorksDataHelp")}</p></div>`;
+    return;
+  }
+  list.innerHTML = works.map((work) => {
+    const details = [work.creator || t("authorPending"), formatDate(work.published_at), work.view_count ? `${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(work.view_count)} ${state.lang === "en" ? "views" : "次观看"}` : ""].filter(Boolean).join(" · ");
+    const content = `<span class="work-type">${escapeHtml(work.type || (kind === "video" ? "VIDEO" : "FAN WORK"))}</span><h3>${escapeHtml(work.title || t("noName"))}</h3><p>${escapeHtml(details)}</p>`;
+    return work.url ? `<a class="work-card" href="${escapeHtml(work.url)}" target="_blank" rel="noreferrer">${content}<span class="work-open">${t("openOriginal")}</span></a>` : `<article class="work-card">${content}</article>`;
+  }).join("");
+}
+
+function renderVideos() {
+  renderWorkCollection("video", "#videos-list", state.videoQuery, state.videoFrom, state.videoTo, state.videoSort);
+}
+
+function renderFanworks() {
+  renderWorkCollection("fanwork", "#fanworks-list", state.fanworkQuery, state.fanworkFrom, state.fanworkTo, state.fanworkSort);
+}
+
 function showArchive() {
   $("main").hidden = false;
   $("#stream-detail-page").hidden = true;
@@ -331,27 +447,27 @@ function openStream(id, updateHash = true) {
   const secondarySources = primarySource ? sources.filter((source) => source !== primarySource) : sources;
   const related = relatedStreamsFor(stream);
   const replayCount = sources.length;
-  const views = stream.view_count ? `${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count)} 次观看` : "观看数待确认";
+  const views = stream.view_count ? `${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count)} ${state.lang === "en" ? "views" : "次观看"}` : (state.lang === "en" ? "Views unknown" : "观看数待确认");
   const description = stream.description || "";
   detailPage.innerHTML = `<div class="stream-detail-shell">
-    <a class="detail-back" href="#streams">← 返回直播列表</a>
+    <a class="detail-back" href="#streams">${t("detailBack")}</a>
     <article class="stream-detail-card">
-      <div class="stream-detail-cover" data-detail-cover>${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || "直播封面")}" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}<button class="detail-cover-toggle" type="button" data-detail-cover-toggle aria-expanded="false">展开完整封面 ↓</button></div>
+      <div class="stream-detail-cover" data-detail-cover>${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || t("streamType"))}" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}<button class="detail-cover-toggle" type="button" data-detail-cover-toggle aria-expanded="false">${t("expandCover")}</button></div>
       <div class="stream-detail-content">
         <p class="detail-kicker">STREAM EVENT</p>
-        <h1 class="detail-title">${escapeHtml(stream.title || "未命名直播")}</h1>
-        <div class="detail-status-row"><span class="status-chip ${className}">${escapeHtml(label)}</span><span class="muted">${escapeHtml(stream.type || "直播")}</span></div>
+        <h1 class="detail-title">${escapeHtml(stream.title || t("streamType"))}</h1>
+        <div class="detail-status-row"><span class="status-chip ${className}">${escapeHtml(label)}</span><span class="muted">${escapeHtml(streamTypeLabel(stream))}</span></div>
         <div class="detail-facts">
-          <div><span>时间</span><strong>${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start, true))}</strong></div>
-          <div><span>时长</span><strong>${escapeHtml(stream.duration || "待确认")}</strong></div>
-          <div><span>观看量</span><strong>${escapeHtml(views)}</strong></div>
-          <div><span>回放来源</span><strong>${replayCount} 个</strong></div>
+          <div><span>${t("time")}</span><strong>${escapeHtml(formatDate(stream.actual_start || stream.scheduled_start, true))}</strong></div>
+          <div><span>${t("duration")}</span><strong>${escapeHtml(stream.duration || t("timePending"))}</strong></div>
+          <div><span>${t("views")}</span><strong>${escapeHtml(views)}</strong></div>
+          <div><span>${t("replayCount")}</span><strong>${replayCount}</strong></div>
         </div>
-        ${stream.game ? `<p class="detail-game"><span>游戏</span><strong>${escapeHtml(stream.game)}</strong></p>` : ""}
-        <section class="detail-note"><h2>直播简介</h2><p>${description ? escapeHtml(description) : ""}</p></section>
-        <div class="detail-links">${primarySource ? `<a class="detail-primary-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer">打开直播 ↗</a>` : ""}${secondarySources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label || source.platform || "打开回放")} ↗</a>`).join("") || (!primarySource ? `<span class="muted">暂无可用回放链接</span>` : "")}</div>
-        ${stream.notes ? `<section class="detail-note"><h2>资料备注</h2><p>${escapeHtml(stream.notes)}</p></section>` : ""}
-        ${related.length ? `<section class="detail-related"><h2>同游戏其他场次</h2><div class="detail-related-list">${related.map((item) => { const [itemLabel, itemClass] = statusLabel(item); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><div class="detail-related-thumb">${item.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(item.thumbnail))}" alt="${escapeHtml(item.title || "直播封面")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || "未命名直播")}</strong><small>${escapeHtml(item.duration || "时长待确认")}</small></div><span class="status-chip ${itemClass}">${escapeHtml(itemLabel)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></section>` : ""}
+        ${stream.game ? `<p class="detail-game"><span>${t("game")}</span><strong>${escapeHtml(stream.game)}</strong></p>` : ""}
+        <section class="detail-note"><h2>${t("streamIntro")}</h2><p>${description ? escapeHtml(description) : ""}</p></section>
+        <div class="detail-links">${primarySource ? `<a class="detail-primary-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer">${t("openStream")}</a>` : ""}${secondarySources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label || source.platform || (state.lang === "en" ? "Open replay" : "打开回放"))} ↗</a>`).join("") || (!primarySource ? `<span class="muted">${t("noReplay")}</span>` : "")}</div>
+        ${stream.notes ? `<section class="detail-note"><h2>${t("notes")}</h2><p>${escapeHtml(stream.notes)}</p></section>` : ""}
+        ${related.length ? `<section class="detail-related"><h2>${t("sameGame")}</h2><div class="detail-related-list">${related.map((item) => { const [itemLabel, itemClass] = statusLabel(item); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><div class="detail-related-thumb">${item.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(item.thumbnail))}" alt="${escapeHtml(item.title || t("streamType"))}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || t("streamType"))}</strong><small>${escapeHtml(item.duration || t("timePending"))}</small></div><span class="status-chip ${itemClass}">${escapeHtml(itemLabel)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></section>` : ""}
       </div>
     </article>
   </div>`;
@@ -360,7 +476,7 @@ function openStream(id, updateHash = true) {
     const cover = detailPage.querySelector("[data-detail-cover]");
     const expanded = cover.classList.toggle("is-expanded");
     coverToggle.setAttribute("aria-expanded", String(expanded));
-    coverToggle.textContent = expanded ? "收起封面 ↑" : "展开完整封面 ↓";
+    coverToggle.textContent = expanded ? t("collapseCover") : t("expandCover");
   });
   $("main").hidden = true;
   detailPage.hidden = false;
@@ -390,7 +506,7 @@ function bindNavigation() {
     state.view = state.view === "grid" ? "list" : "grid";
     const button = $("#stream-view-toggle");
     button.setAttribute("aria-pressed", String(state.view === "grid"));
-    button.textContent = state.view === "grid" ? "列表显示" : "宫格显示";
+    button.textContent = state.view === "grid" ? t("listButton") : t("gridButton");
     renderStreams();
   });
   $("#favorites-filter").addEventListener("click", () => {
@@ -401,11 +517,19 @@ function bindNavigation() {
     state.marked = state.marked === "later" ? "all" : "later";
     renderStreams();
   });
-  $("#work-search").addEventListener("input", (event) => { state.workQuery = event.target.value.trim(); renderWorks(); });
-  $("#work-type").addEventListener("change", (event) => { state.workType = event.target.value; renderWorks(); });
-  $("#work-from").addEventListener("change", (event) => { state.workFrom = event.target.value; renderWorks(); });
-  $("#work-to").addEventListener("change", (event) => { state.workTo = event.target.value; renderWorks(); });
-  $("#work-sort").addEventListener("change", (event) => { state.workSort = event.target.value; renderWorks(); });
+  $("#video-search").addEventListener("input", (event) => { state.videoQuery = event.target.value.trim(); renderVideos(); });
+  $("#video-from").addEventListener("change", (event) => { state.videoFrom = event.target.value; renderVideos(); });
+  $("#video-to").addEventListener("change", (event) => { state.videoTo = event.target.value; renderVideos(); });
+  $("#video-sort").addEventListener("change", (event) => { state.videoSort = event.target.value; renderVideos(); });
+  $("#fanwork-search").addEventListener("input", (event) => { state.fanworkQuery = event.target.value.trim(); renderFanworks(); });
+  $("#fanwork-from").addEventListener("change", (event) => { state.fanworkFrom = event.target.value; renderFanworks(); });
+  $("#fanwork-to").addEventListener("change", (event) => { state.fanworkTo = event.target.value; renderFanworks(); });
+  $("#fanwork-sort").addEventListener("change", (event) => { state.fanworkSort = event.target.value; renderFanworks(); });
+  $("#lang-toggle").addEventListener("click", () => {
+    state.lang = state.lang === "en" ? "zh" : "en";
+    try { localStorage.setItem(STORAGE_KEYS.language, state.lang); } catch { /* keep in memory */ }
+    applyLanguage();
+  });
   $("#back-to-top").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   window.addEventListener("scroll", updateBackToTopButton, { passive: true });
   updateBackToTopButton();
@@ -422,13 +546,15 @@ async function loadData() {
       state.data = await response.json();
     }
   } catch (error) {
-    $("#data-note").textContent = "数据文件暂时无法读取。请确认 data/streams.json 存在。";
+    $("#data-note").textContent = state.lang === "en" ? "The data file could not be loaded. Check that data/streams.json exists." : "数据文件暂时无法读取。请确认 data/streams.json 存在。";
     console.error(error);
   }
   renderStats();
   renderStreams();
   renderTimeline();
-  renderWorks();
+  renderVideos();
+  renderFanworks();
+  applyLanguage();
   renderRoute();
 }
 
