@@ -6,7 +6,7 @@
     <meta name="description" content="Gawr Gura 的历史直播、回放、切片和二创档案。" />
     <title>Gawr Gura Memories · 历史档案</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css?v=direct-link-1" />
+    <link rel="stylesheet" href="styles.css?v=lang-categories-1" />
   </head>
   <body>
     <div class="app-shell">
@@ -18,113 +18,128 @@
             <small>历史直播档案</small>
           </span>
         </a>
-        <nav class="top-nav" aria-label="主导航">
-          <a href="#overview" data-view-link="overview">总览</a>
-          <a href="#streams" data-view-link="streams">直播档案</a>
-          <a href="#timeline" data-view-link="timeline">时间线</a>
-          <a href="#works" data-view-link="works">二创与切片</a>
-          <a href="#method" data-view-link="method">整理说明</a>
+        <nav class="top-nav" aria-label="主导航" data-i18n-attr="aria-label:navLabel">
+          <a href="#overview" data-view-link="overview" data-i18n="navOverview">总览</a>
+          <a href="#streams" data-view-link="streams" data-i18n="navStreams">直播</a>
+          <a href="#videos" data-view-link="videos" data-i18n="navVideos">视频</a>
+          <a href="#fanworks" data-view-link="fanworks" data-i18n="navFanworks">二创</a>
+          <a href="#timeline" data-view-link="timeline" data-i18n="navTimeline">时间线</a>
+          <a href="#method" data-view-link="method" data-i18n="navMethod">整理说明</a>
+          <button class="language-toggle" id="lang-toggle" type="button" aria-label="切换到英文">EN</button>
         </nav>
       </header>
 
       <main>
         <section class="hero" id="overview" data-view="overview">
           <div class="hero-copy">
-            <p class="eyebrow">Gawr Gura · Historical Archive</p>
-            <h1>把每一场直播，<br /><em>好好留下来。</em></h1>
-            <p class="hero-text">
-              以 YouTube 直播事件为主线，补充 Bilibili 回放、删档说明、高播放量切片和
-              <span class="tag">#gawrt</span> 二创图片。
-            </p>
+            <p class="eyebrow" data-i18n="heroEyebrow">Gawr Gura · Historical Archive</p>
+            <h1><span data-i18n="heroTitleLead">把每一场直播，</span><br /><em data-i18n="heroTitleEm">好好留下来。</em></h1>
+            <p class="hero-text" data-i18n="heroText">以 YouTube 直播事件为主线，补充 Bilibili 回放、删档说明、高播放量切片和 #gawrt 二创图片。</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#streams">查看直播档案 <span>→</span></a>
-              <a class="button button-quiet" href="#method">了解整理规则</a>
+              <a class="button button-primary" href="#streams"><span data-i18n="heroStreamsButton">查看直播档案</span> <span>→</span></a>
+              <a class="button button-quiet" href="#method" data-i18n="heroMethodButton">了解整理规则</a>
             </div>
           </div>
           <div class="hero-card" aria-label="档案状态">
             <div class="hero-card-glow"></div>
-            <p class="card-kicker">ARCHIVE STATUS</p>
+            <p class="card-kicker" data-i18n="archiveStatusLabel">ARCHIVE STATUS</p>
             <div class="status-big" id="archive-status">准备收录</div>
             <p class="muted" id="archive-subtitle">先建立直播主索引，再逐场补齐回放。</p>
             <div class="progress-track"><span id="progress-fill"></span></div>
-            <div class="progress-label"><span>已导入</span><strong id="progress-label">0 / 0</strong></div>
+            <div class="progress-label"><span data-i18n="importedLabel">已导入</span><strong id="progress-label">0 / 0</strong></div>
           </div>
         </section>
 
-        <section class="stats-grid" aria-label="档案统计">
-          <article class="stat-card"><span class="stat-label">直播事件</span><strong id="stat-streams">0</strong><span class="stat-note">按 YouTube 事件去重</span></article>
-          <article class="stat-card"><span class="stat-label">已找到回放</span><strong id="stat-replays">0</strong><span class="stat-note">YouTube 或 Bilibili</span></article>
-          <article class="stat-card"><span class="stat-label">待确认</span><strong id="stat-pending">0</strong><span class="stat-note">需要补充来源</span></article>
-          <article class="stat-card"><span class="stat-label">二创与切片</span><strong id="stat-works">0</strong><span class="stat-note">按规则逐步收录</span></article>
+        <section class="stats-grid" aria-label="档案统计" data-i18n-attr="aria-label:statsLabel">
+          <article class="stat-card"><span class="stat-label" data-i18n="statStreamsLabel">直播事件</span><strong id="stat-streams">0</strong><span class="stat-note" data-i18n="statStreamsNote">按 YouTube 事件去重</span></article>
+          <article class="stat-card"><span class="stat-label" data-i18n="statReplaysLabel">已找到回放</span><strong id="stat-replays">0</strong><span class="stat-note" data-i18n="statReplaysNote">YouTube 或 Bilibili</span></article>
+          <article class="stat-card"><span class="stat-label" data-i18n="statPendingLabel">待确认</span><strong id="stat-pending">0</strong><span class="stat-note" data-i18n="statPendingNote">需要补充来源</span></article>
+          <article class="stat-card"><span class="stat-label" data-i18n="statWorksLabel">视频与二创</span><strong id="stat-works">0</strong><span class="stat-note" data-i18n="statWorksNote">按规则逐步收录</span></article>
         </section>
 
         <section class="content-section" id="streams" data-view="streams">
           <div class="section-heading">
             <div>
               <p class="eyebrow">01 / STREAM ARCHIVE</p>
-              <h2>直播档案</h2>
-              <p>每场直播是一个独立事件，YouTube 和 Bilibili 回放作为不同来源归档。</p>
+              <h2 data-i18n="streamsHeading">直播档案</h2>
+              <p data-i18n="streamsDescription">每场直播是一个独立事件，YouTube 和 Bilibili 回放作为不同来源归档。</p>
             </div>
-            <a class="text-link" href="https://www.youtube.com/@GawrGura" target="_blank" rel="noreferrer">打开 Gura YouTube ↗</a>
+            <a class="text-link" href="https://www.youtube.com/@GawrGura" target="_blank" rel="noreferrer" data-i18n="openYoutube">打开 Gura YouTube ↗</a>
           </div>
           <div class="toolbar">
-            <label class="search-box"><span aria-hidden="true">⌕</span><input id="stream-search" type="search" placeholder="搜索标题、平台或备注" /></label>
-            <label class="select-wrap"><span>分类</span><select id="stream-status"><option value="all">全部</option><option value="youtube">YouTube 公开</option><option value="song">歌回</option><option value="deleted">删档</option><option value="pending">待确认</option></select></label>
-            <label class="select-wrap"><span>排序</span><select id="stream-sort"><option value="desc">最新在前</option><option value="asc">最早在前</option></select></label>
-            <button class="view-toggle" id="stream-view-toggle" type="button" aria-pressed="false">宫格显示</button>
+            <label class="search-box"><span aria-hidden="true">⌕</span><input id="stream-search" type="search" placeholder="搜索标题、平台或备注" data-i18n-attr="placeholder:streamSearchPlaceholder" /></label>
+            <label class="select-wrap"><span data-i18n="categoryLabel">分类</span><select id="stream-status"><option value="all" data-i18n="allOption">全部</option><option value="youtube" data-i18n="youtubeOption">YouTube 公开</option><option value="song" data-i18n="songOption">歌回</option><option value="deleted" data-i18n="deletedOption">删档</option><option value="pending" data-i18n="pendingOption">待确认</option></select></label>
+            <label class="select-wrap"><span data-i18n="sortLabel">排序</span><select id="stream-sort"><option value="desc" data-i18n="newestOption">最新在前</option><option value="asc" data-i18n="oldestOption">最早在前</option></select></label>
+            <button class="view-toggle" id="stream-view-toggle" type="button" aria-pressed="false" data-i18n="gridButton">宫格显示</button>
           </div>
-          <div class="saved-toolbar" aria-label="我的标记">
-            <span class="saved-toolbar-label">我的标记</span>
-            <button class="saved-filter" id="favorites-filter" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <strong id="favorites-count">0</strong></button>
-            <button class="saved-filter" id="later-filter" type="button" aria-pressed="false"><span aria-hidden="true">◷</span> 稍后观看 <strong id="later-count">0</strong></button>
+          <div class="saved-toolbar" aria-label="我的标记" data-i18n-attr="aria-label:savedLabel">
+            <span class="saved-toolbar-label" data-i18n="savedLabel">我的标记</span>
+            <button class="saved-filter" id="favorites-filter" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span data-i18n="favoriteLabel">喜欢</span> <strong id="favorites-count">0</strong></button>
+            <button class="saved-filter" id="later-filter" type="button" aria-pressed="false"><span aria-hidden="true">◷</span> <span data-i18n="laterLabel">稍后观看</span> <strong id="later-count">0</strong></button>
           </div>
           <div class="saved-jump-list" id="saved-jump-list" hidden></div>
           <div class="stream-list" id="stream-list"></div>
         </section>
 
+        <section class="content-section" id="videos" data-view="videos">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">02 / VIDEOS</p>
+              <h2 data-i18n="videosHeading">视频</h2>
+              <p data-i18n="videosDescription">这里收录与直播相关的高播放量切片和其他视频。</p>
+            </div>
+          </div>
+          <div class="works-toolbar" aria-label="视频筛选" data-i18n-attr="aria-label:videoFilterLabel">
+            <label class="search-box"><span aria-hidden="true">⌕</span><input id="video-search" type="search" placeholder="搜索视频、作者或标签" data-i18n-attr="placeholder:videoSearchPlaceholder" /></label>
+            <label class="date-wrap"><span data-i18n="fromLabel">从</span><input id="video-from" type="date" /></label>
+            <label class="date-wrap"><span data-i18n="toLabel">到</span><input id="video-to" type="date" /></label>
+            <label class="select-wrap"><span data-i18n="sortLabel">排序</span><select id="video-sort"><option value="desc" data-i18n="newestOption">最新在前</option><option value="asc" data-i18n="oldestOption">最早在前</option></select></label>
+          </div>
+          <div class="works-grid" id="videos-list"></div>
+        </section>
+
+        <section class="content-section" id="fanworks" data-view="fanworks">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">03 / FAN WORKS</p>
+              <h2 data-i18n="fanworksHeading">二创</h2>
+              <p data-i18n="fanworksDescription">这里收录使用 #gawrt 等标签的二创图片和其他粉丝作品。</p>
+            </div>
+          </div>
+          <div class="works-toolbar" aria-label="二创筛选" data-i18n-attr="aria-label:fanworkFilterLabel">
+            <label class="search-box"><span aria-hidden="true">⌕</span><input id="fanwork-search" type="search" placeholder="搜索作品、作者或标签" data-i18n-attr="placeholder:fanworkSearchPlaceholder" /></label>
+            <label class="date-wrap"><span data-i18n="fromLabel">从</span><input id="fanwork-from" type="date" /></label>
+            <label class="date-wrap"><span data-i18n="toLabel">到</span><input id="fanwork-to" type="date" /></label>
+            <label class="select-wrap"><span data-i18n="sortLabel">排序</span><select id="fanwork-sort"><option value="desc" data-i18n="newestOption">最新在前</option><option value="asc" data-i18n="oldestOption">最早在前</option></select></label>
+          </div>
+          <div class="works-grid" id="fanworks-list"></div>
+        </section>
+
         <section class="content-section timeline-section" id="timeline" data-view="timeline">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">02 / UNIFIED TIMELINE</p>
-              <h2>统一时间线</h2>
-              <p>直播事件、回放和后续内容会沿同一条时间线排列。</p>
+              <p class="eyebrow">04 / UNIFIED TIMELINE</p>
+              <h2 data-i18n="timelineHeading">统一时间线</h2>
+              <p data-i18n="timelineDescription">直播事件、回放和后续内容会沿同一条时间线排列。</p>
             </div>
           </div>
           <div class="timeline" id="timeline-list"></div>
         </section>
 
-        <section class="content-section" id="works" data-view="works">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">03 / FAN WORKS & CLIPS</p>
-              <h2>二创与切片</h2>
-              <p>二创图片使用 <span class="tag">#gawrt</span>，切片优先收录每场播放量高的作品。</p>
-            </div>
-          </div>
-          <div class="works-toolbar" aria-label="二创筛选">
-            <label class="search-box"><span aria-hidden="true">⌕</span><input id="work-search" type="search" placeholder="搜索作品、作者或标签" /></label>
-            <label class="select-wrap"><span>类型</span><select id="work-type"><option value="all">全部</option><option value="切片">切片</option><option value="二创图片">二创图片</option></select></label>
-            <label class="date-wrap"><span>从</span><input id="work-from" type="date" /></label>
-            <label class="date-wrap"><span>到</span><input id="work-to" type="date" /></label>
-            <label class="select-wrap"><span>排序</span><select id="work-sort"><option value="desc">最新在前</option><option value="asc">最早在前</option></select></label>
-          </div>
-          <div class="works-grid" id="works-list"></div>
-        </section>
-
         <section class="content-section method-section" id="method" data-view="method">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">04 / ARCHIVE METHOD</p>
-              <h2>整理说明</h2>
-              <p>这是一个静态历史档案站。数据先在本地整理，再发布到网站。</p>
+              <p class="eyebrow">05 / ARCHIVE METHOD</p>
+              <h2 data-i18n="methodHeading">整理说明</h2>
+              <p data-i18n="methodDescription">这是一个静态历史档案站。数据先在本地整理，再发布到网站。</p>
             </div>
           </div>
           <div class="method-grid">
-            <article class="method-card"><span class="method-number">01</span><h3>直播主索引</h3><p>以 Gawr Gura YouTube 频道的第一场到最后一场直播作为活动范围，按直播事件去重。</p></article>
-            <article class="method-card"><span class="method-number">02</span><h3>回放补全</h3><p>删档和会限优先搜索 Bilibili。使用“gura会限”“gura删档歌回”“gura歌回”等关键词寻找对应回放。</p></article>
-            <article class="method-card"><span class="method-number">03</span><h3>内容关联</h3><p>切片使用直播前 7 天至直播后 30 天的扩展窗口。二创图片以 #gawrt 为主，并保留原推文链接。</p></article>
+            <article class="method-card"><span class="method-number">01</span><h3 data-i18n="methodIndexTitle">直播主索引</h3><p data-i18n="methodIndexText">以 Gawr Gura YouTube 频道的第一场到最后一场直播作为活动范围，按直播事件去重。</p></article>
+            <article class="method-card"><span class="method-number">02</span><h3 data-i18n="methodReplayTitle">回放补全</h3><p data-i18n="methodReplayText">删档和会限优先搜索 Bilibili。使用“gura会限”“gura删档歌回”“gura歌回”等关键词寻找对应回放。</p></article>
+            <article class="method-card"><span class="method-number">03</span><h3 data-i18n="methodRelationTitle">内容关联</h3><p data-i18n="methodRelationText">切片使用直播前 7 天至直播后 30 天的扩展窗口。二创图片以 #gawrt 为主，并保留原推文链接。</p></article>
           </div>
-          <div class="source-note"><strong>当前数据状态</strong><span id="data-note">YouTube 公开直播已整理完成。当前收录 508 场直播，其中 40 场为 Bilibili 完整歌回，来源 UP 主 9 个，二创与切片 2 条。</span></div>
+          <div class="source-note"><strong data-i18n="dataStatusLabel">当前数据状态</strong><span id="data-note">YouTube 公开直播已整理完成。当前收录 508 场直播，其中 40 场为 Bilibili 完整歌回，来源 UP 主 9 个，二创与切片 2 条。</span></div>
         </section>
       </main>
 
@@ -139,7 +154,7 @@
       <span aria-hidden="true">↑</span>
       <span>回到顶部</span>
     </button>
-    <script src="app.js?v=direct-link-1" defer></script>
+    <script src="app.js?v=lang-categories-1" defer></script>
   </body>
 </html>
 
