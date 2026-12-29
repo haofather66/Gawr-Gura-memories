@@ -37,6 +37,7 @@ const I18N = {
 
 const state = {
   data: { meta: {}, streams: [], works: [] },
+  page: new URLSearchParams(window.location.search).get("page") || "home",
   lang: localStorage.getItem(STORAGE_KEYS.language) === "en" ? "en" : "zh",
   query: "",
   status: "all",
@@ -88,6 +89,7 @@ function applyLanguage() {
   renderTimeline();
   renderVideos();
   renderFanworks();
+  applyPageView();
 }
 
 function escapeHtml(value = "") {
@@ -427,7 +429,30 @@ function renderFanworks() {
 function showArchive() {
   $("main").hidden = false;
   $("#stream-detail-page").hidden = true;
-  document.title = "Gawr Gura Memories · 历史档案";
+  applyPageView();
+}
+
+function applyPageView() {
+  const page = ["home", "streams", "videos", "fanworks", "timeline", "method"].includes(state.page) ? state.page : "home";
+  state.page = page;
+  const isHome = page === "home";
+  document.querySelectorAll("[data-view]").forEach((section) => {
+    section.hidden = !isHome && section.dataset.view !== page;
+  });
+  const stats = $(".stats-grid");
+  if (stats) stats.hidden = !isHome;
+  document.querySelectorAll("[data-page-link]").forEach((link) => {
+    link.classList.toggle("active", link.dataset.pageLink === page);
+  });
+  const titles = {
+    home: state.lang === "en" ? "Gawr Gura Memories · Home" : "Gawr Gura Memories · 历史档案",
+    streams: state.lang === "en" ? "Gawr Gura Memories · Streams" : "Gawr Gura Memories · 直播档案",
+    videos: state.lang === "en" ? "Gawr Gura Memories · Videos" : "Gawr Gura Memories · 视频",
+    fanworks: state.lang === "en" ? "Gawr Gura Memories · Fan works" : "Gawr Gura Memories · 二创",
+    timeline: state.lang === "en" ? "Gawr Gura Memories · Timeline" : "Gawr Gura Memories · 时间线",
+    method: state.lang === "en" ? "Gawr Gura Memories · Archive method" : "Gawr Gura Memories · 整理说明",
+  };
+  document.title = titles[page];
 }
 
 function openStream(id, updateHash = true) {
@@ -450,7 +475,7 @@ function openStream(id, updateHash = true) {
   const views = stream.view_count ? `${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count)} ${state.lang === "en" ? "views" : "次观看"}` : (state.lang === "en" ? "Views unknown" : "观看数待确认");
   const description = stream.description || "";
   detailPage.innerHTML = `<div class="stream-detail-shell">
-    <a class="detail-back" href="#streams">${t("detailBack")}</a>
+    <a class="detail-back" href="index.html?page=streams">${t("detailBack")}</a>
     <article class="stream-detail-card">
       <div class="stream-detail-cover" data-detail-cover>${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || t("streamType"))}" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}<button class="detail-cover-toggle" type="button" data-detail-cover-toggle aria-expanded="false">${t("expandCover")}</button></div>
       <div class="stream-detail-content">
