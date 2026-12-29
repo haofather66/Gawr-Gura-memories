@@ -8,7 +8,7 @@ const STORAGE_KEYS = {
 
 const I18N = {
   zh: {
-    navLabel: "主导航", navOverview: "总览", navStreams: "直播", navVideos: "视频", navFanworks: "二创", navTimeline: "时间线", navMethod: "整理说明", brandSubtitle: "历史直播档案", footerText: "非官方粉丝档案 · 链接均指向原始平台",
+    navLabel: "主导航", navOverview: "主页", navStreams: "直播", navVideos: "视频", navFanworks: "二创", navTimeline: "时间线", navMethod: "整理说明", brandSubtitle: "历史直播档案", footerText: "非官方粉丝档案 · 链接均指向原始平台",
     switchToEnglish: "切换到英文", switchToChinese: "切换到中文",
     heroEyebrow: "Gawr Gura · Historical Archive", heroTitleLead: "把每一场直播，", heroTitleEm: "好好留下来。",
     heroText: "以 YouTube 直播事件为主线，补充 Bilibili 回放、删档说明、高播放量切片和 #gawrt 二创图片。",
@@ -437,14 +437,15 @@ function applyPageView() {
   state.page = page;
   const isHome = page === "home";
   document.querySelectorAll("[data-view]").forEach((section) => {
-    const shouldHide = !isHome && section.dataset.view !== page;
+    const shouldShow = isHome ? section.dataset.view === "overview" : section.dataset.view === page;
+    const shouldHide = !shouldShow;
     section.hidden = shouldHide;
     section.style.display = shouldHide ? "none" : "";
   });
   const stats = $(".stats-grid");
   if (stats) {
-    stats.hidden = !isHome;
-    stats.style.display = isHome ? "" : "none";
+    stats.hidden = true;
+    stats.style.display = "none";
   }
   document.querySelectorAll("[data-page-link]").forEach((link) => {
     link.classList.toggle("active", link.dataset.pageLink === page);
