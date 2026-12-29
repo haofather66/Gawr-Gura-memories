@@ -112,14 +112,18 @@ function thumbnailUrl(value) {
 }
 function formatDate(value, includeTime = false) {
   if (!value) return "时间待确认";
-  const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return value;
   const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(String(value));
+  const timezone = state.data.meta?.timezone || "Asia/Singapore";
+  // Date-only records are already archive-local calendar dates. Parsing them at
+  // noon in the archive timezone prevents a UTC conversion from moving them to
+  // the following day.
+  const date = new Date(dateOnly ? `${value}T12:00:00+08:00` : value);
+  if (Number.isNaN(date.getTime())) return value;
   const locale = state.lang === "en" ? "en-US" : "zh-CN";
-  if (includeTime && dateOnly) return new Intl.DateTimeFormat(locale, { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" }).format(date);
+  if (includeTime && dateOnly) return new Intl.DateTimeFormat(locale, { timeZone: timezone, year: "numeric", month: "short", day: "numeric" }).format(date);
   return new Intl.DateTimeFormat(locale, includeTime
-    ? { timeZone: "UTC", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }
-    : { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" }).format(date);
+    ? { timeZone: timezone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }
+    : { timeZone: timezone, year: "numeric", month: "short", day: "numeric" }).format(date);
 }
 
 function statusLabel(stream) {
@@ -352,12 +356,21 @@ function renderStreams() {
 
 function renderTimeline() {
   const list = $("#timeline-list");
-  const streams = [...state.data.streams].sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b)));
-  if (!streams.length) {
+  const events = [...(state.data.meta?.timeline_events || [])]
+    .sort((a, b) => String(a.date || "").localeCompare(String(b.date || "")));
+  if (!events.length) {
     list.innerHTML = `<div class="empty-state"><strong>${t("noTimeline")}</strong><p>${t("noTimelineHelp")}</p></div>`;
     return;
   }
-  list.innerHTML = streams.map((stream) => `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(streamDateValue(stream)))}</div><div class="timeline-body"><span class="timeline-dot"></span><h3>${escapeHtml(stream.title || t("streamType"))}</h3><p>${escapeHtml(streamTypeLabel(stream))} · ${escapeHtml((statusLabel(stream)[0]))}</p></div></article>`).join("");
+  list.innerHTML = events.map((event) => {
+    const stream = event.stream_id ? state.data.streams.find((item) => item.id === event.stream_id) : null;
+    const title = state.lang === "en" ? (event.title_en || event.title_zh) : (event.title_zh || event.title_en);
+    const description = state.lang === "en" ? (event.description_en || event.description_zh) : (event.description_zh || event.description_en);
+    const dateNote = state.lang === "en" ? event.date_note_en : event.date_note_zh;
+    const detailLink = stream ? `<a class="timeline-link" href="#stream=${encodeURIComponent(stream.id)}">${state.lang === "en" ? "Open related stream ↗" : "查看关联直播 ↗"}</a>` : "";
+    const sourceLink = !stream && event.source_url ? `<a class="timeline-link" href="${escapeHtml(event.source_url)}" target="_blank" rel="noreferrer">${escapeHtml(event.source_label || (state.lang === "en" ? "Open source ↗" : "查看来源 ↗"))}</a>` : "";
+    return `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(event.date))}</div><div class="timeline-body"><span class="timeline-dot"></span><h3>${escapeHtml(title || t("streamType"))}</h3><p>${escapeHtml(description || "")}${dateNote ? ` <small>${escapeHtml(dateNote)}</small>` : ""}</p><div class="timeline-actions">${detailLink}${sourceLink}</div></div></article>`;
+  }).join("");
 }
 
 function renderLegacyWorks() {
