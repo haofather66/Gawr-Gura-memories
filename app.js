@@ -437,10 +437,15 @@ function applyPageView() {
   state.page = page;
   const isHome = page === "home";
   document.querySelectorAll("[data-view]").forEach((section) => {
-    section.hidden = !isHome && section.dataset.view !== page;
+    const shouldHide = !isHome && section.dataset.view !== page;
+    section.hidden = shouldHide;
+    section.style.display = shouldHide ? "none" : "";
   });
   const stats = $(".stats-grid");
-  if (stats) stats.hidden = !isHome;
+  if (stats) {
+    stats.hidden = !isHome;
+    stats.style.display = isHome ? "" : "none";
+  }
   document.querySelectorAll("[data-page-link]").forEach((link) => {
     link.classList.toggle("active", link.dataset.pageLink === page);
   });
