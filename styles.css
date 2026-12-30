@@ -201,9 +201,6 @@ h1 em { color: var(--blue); font-style: normal; }
 .detail-links a.detail-primary-link { background: var(--blue); color: #fff; box-shadow: 0 6px 16px rgba(58, 105, 164, .18); }
 .detail-related { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
 .detail-related-list { display: grid; gap: 8px; }
-.detail-related-group + .detail-related-group { margin-top: 20px; }
-.detail-related-group h3 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 8px; color: var(--muted); font-size: 14px; font-weight: 700; }
-.detail-related-group h3 small { color: var(--blue); font-size: 11px; font-weight: 700; }
 .detail-related-item { display: grid; grid-template-columns: 150px 1fr auto; align-items: stretch; gap: 14px; min-height: 90px; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
 .detail-related-item:hover { border-color: #b8c9e2; background: #f8fbff; }
 .detail-related-thumb { min-height: 90px; display: grid; place-items: center; overflow: hidden; background: linear-gradient(135deg, #123d58, #0b1e2b); }

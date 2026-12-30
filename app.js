@@ -185,49 +185,6 @@ function relatedStreamsFor(stream) {
     .sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b)));
 }
 
-function relatedMinecraftKey(stream) {
-  const title = String(stream.title || "").toLowerCase();
-  if (title.includes("enreco")) return "ENRECO Minecraft RP";
-  if (/\bid\b|id server/.test(title)) return "ID Server";
-  if (/jp server|\bjp\b|summer festival|ferris wheel/.test(title)) return "JP Server / festival";
-  if (/en server|holo en server|hololiveenglish/.test(title)) return "EN Server";
-  return "Minecraft general";
-}
-
-function relatedStreamGroupsFor(stream) {
-  const related = relatedStreamsFor(stream);
-  if (!related.length) return [];
-  const buckets = new Map();
-  related.forEach((item) => {
-    const key = String(item.game || "").toLowerCase() === "minecraft" ? relatedMinecraftKey(item) : (item.series_id || item.game || "同游戏");
-    if (!buckets.has(key)) buckets.set(key, []);
-    buckets.get(key).push(item);
-  });
-  const groups = [];
-  buckets.forEach((items, label) => {
-    const sorted = [...items].sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b)));
-    let current = [];
-    sorted.forEach((item) => {
-      const previous = current[current.length - 1];
-      const gap = previous ? (new Date(streamSortValue(item)) - new Date(streamSortValue(previous))) / 86400000 : 0;
-      if (previous && gap > 14 && label === "Minecraft general") {
-        groups.push({ label: relatedMinecraftGroupLabel(label, current), items: current });
-        current = [];
-      }
-      current.push(item);
-    });
-    if (current.length) groups.push({ label: relatedMinecraftGroupLabel(label, current), items: current });
-  });
-  return groups;
-}
-
-function relatedMinecraftGroupLabel(label, items) {
-  if (label !== "Minecraft general" || !items.length) return label;
-  const first = formatDate(streamDateValue(items[0]));
-  const last = formatDate(streamDateValue(items[items.length - 1]));
-  return first === last ? `Minecraft · ${first}` : `Minecraft · ${first} – ${last}`;
-}
-
 function primarySourceFor(stream) {
   const sources = (stream.sources || []).filter((source) => source && source.url);
   return sources.find((source) => source.platform === "youtube")
@@ -581,7 +538,7 @@ function openStream(id, updateHash = true) {
   const sources = (stream.sources || []).filter((source) => source.url);
   const primarySource = primarySourceFor(stream);
   const secondarySources = primarySource ? sources.filter((source) => source !== primarySource) : sources;
-  const relatedGroups = relatedStreamGroupsFor(stream);
+  const related = relatedStreamsFor(stream);
   const replayCount = sources.length;
   const views = stream.view_count ? `${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count)} ${state.lang === "en" ? "views" : "次观看"}` : (state.lang === "en" ? "Views unknown" : "观看数待确认");
   const description = stream.description || "";
@@ -603,7 +560,7 @@ function openStream(id, updateHash = true) {
         <section class="detail-note"><h2>${t("streamIntro")}</h2><p>${description ? escapeHtml(description) : ""}</p></section>
         <div class="detail-links">${primarySource ? `<a class="detail-primary-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer">${t("openStream")}</a>` : ""}${secondarySources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label || source.platform || (state.lang === "en" ? "Open replay" : "打开回放"))} ↗</a>`).join("") || (!primarySource ? `<span class="muted">${t("noReplay")}</span>` : "")}</div>
         ${stream.notes ? `<section class="detail-note"><h2>${t("notes")}</h2><p>${escapeHtml(stream.notes)}</p></section>` : ""}
-        ${relatedGroups.length ? `<section class="detail-related"><h2>${t("sameGame")}</h2>${relatedGroups.map((group) => `<div class="detail-related-group"><h3>${escapeHtml(group.label)} <small>${group.items.length}</small></h3><div class="detail-related-list">${group.items.map((item) => { const [itemLabel, itemClass] = statusLabel(item); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><div class="detail-related-thumb">${item.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(item.thumbnail))}" alt="${escapeHtml(item.title || t("streamType"))}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || t("streamType"))}</strong><small>${escapeHtml(item.duration || t("timePending"))}</small></div><span class="status-chip ${itemClass}">${escapeHtml(itemLabel)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></div>`).join("")}</section>` : ""}
+        ${related.length ? `<section class="detail-related"><h2>${t("sameGame")}</h2><div class="detail-related-list">${related.map((item) => { const [itemLabel, itemClass] = statusLabel(item); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(item.id)}"><div class="detail-related-thumb">${item.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(item.thumbnail))}" alt="${escapeHtml(item.title || t("streamType"))}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(item)))}</span><strong>${escapeHtml(item.title || t("streamType"))}</strong><small>${escapeHtml(item.duration || t("timePending"))}</small></div><span class="status-chip ${itemClass}">${escapeHtml(itemLabel)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></section>` : ""}
       </div>
     </article>
   </div>`;
