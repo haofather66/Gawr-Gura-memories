@@ -15,7 +15,7 @@ const I18N = {
     heroText: "Gura 的生日是 6 月 20 日。这里整理她留下的直播、回放、视频和二创。",
     heroStreamsButton: "查看直播档案", heroMethodButton: "了解整理规则", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "已导入",
     statsLabel: "档案统计", statStreamsLabel: "直播事件", statStreamsNote: "按 YouTube 事件去重", statReplaysLabel: "已找到回放", statReplaysNote: "YouTube 或 Bilibili", statPendingLabel: "待确认", statPendingNote: "需要补充来源", statWorksLabel: "视频与二创", statWorksNote: "按规则逐步收录",
-    streamsHeading: "直播档案", streamsDescription: "每场直播是一个独立事件，YouTube 和 Bilibili 回放作为不同来源归档。", openYoutube: "打开 Gura YouTube ↗", streamSearchPlaceholder: "搜索标题、平台或备注", categoryLabel: "分类", allOption: "全部", youtubeOption: "YouTube 公开", songOption: "歌回", deletedOption: "删档", pendingOption: "待确认", sortLabel: "排序", newestOption: "最新在前", oldestOption: "最早在前", gridButton: "宫格显示", listButton: "列表显示", savedLabel: "我的标记", favoriteLabel: "喜欢", laterLabel: "稍后观看",
+    streamsHeading: "直播档案", streamsDescription: "每场直播是一个独立事件，并按游戏和相近日期分成连续内容组。", openYoutube: "打开 Gura YouTube ↗", streamSearchPlaceholder: "搜索标题、平台或备注", categoryLabel: "分类", allOption: "全部", youtubeOption: "YouTube 公开", songOption: "歌回", deletedOption: "删档", pendingOption: "待确认", sortLabel: "排序", newestOption: "最新在前", oldestOption: "最早在前", gridButton: "宫格显示", listButton: "列表显示", savedLabel: "我的标记", favoriteLabel: "喜欢", laterLabel: "稍后观看",
     videosHeading: "视频", videosDescription: "这里收录与直播相关的高播放量切片和其他视频。", videoFilterLabel: "视频筛选", videoSearchPlaceholder: "搜索视频、作者或标签",
     fanworksHeading: "二创", fanworksDescription: "这里收录使用 #gawrt 等标签的二创图片和其他粉丝作品。", fanworkFilterLabel: "二创筛选", fanworkSearchPlaceholder: "搜索作品、作者或标签",
     fromLabel: "从", toLabel: "到", timelineHeading: "统一时间线", timelineDescription: "直播事件、回放和后续内容会沿同一条时间线排列。", methodHeading: "整理说明", methodDescription: "这是一个静态历史档案站。数据先在本地整理，再发布到网站。", methodIndexTitle: "直播主索引", methodIndexText: "以 Gawr Gura YouTube 频道的第一场到最后一场直播作为活动范围，按直播事件去重。", methodReplayTitle: "回放补全", methodReplayText: "删档和会限优先搜索 Bilibili。使用“gura会限”“gura删档歌回”“gura歌回”等关键词寻找对应回放。", methodRelationTitle: "内容关联", methodRelationText: "切片使用直播前 7 天至直播后 30 天的扩展窗口。二创图片以 #gawrt 为主，并保留原推文链接。", dataStatusLabel: "当前数据状态",
@@ -29,7 +29,7 @@ const I18N = {
     heroText: "Gura’s birthday is June 20. This archive keeps her streams, replays, videos and fan works together.",
     heroStreamsButton: "Browse streams", heroMethodButton: "Archive method", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "Imported",
     statsLabel: "Archive statistics", statStreamsLabel: "Stream events", statStreamsNote: "Deduplicated by YouTube event", statReplaysLabel: "Replays found", statReplaysNote: "YouTube or Bilibili", statPendingLabel: "Pending", statPendingNote: "Sources still needed", statWorksLabel: "Videos and fan works", statWorksNote: "Collected by the archive rules",
-    streamsHeading: "Stream archive", streamsDescription: "Each stream is one event. YouTube and Bilibili replays are kept as separate sources.", openYoutube: "Open Gura YouTube ↗", streamSearchPlaceholder: "Search titles, platforms or notes", categoryLabel: "Category", allOption: "All", youtubeOption: "Public on YouTube", songOption: "Karaoke", deletedOption: "Deleted", pendingOption: "Pending", sortLabel: "Sort", newestOption: "Newest first", oldestOption: "Oldest first", gridButton: "Grid view", listButton: "List view", savedLabel: "My marks", favoriteLabel: "Favorite", laterLabel: "Watch later",
+    streamsHeading: "Stream archive", streamsDescription: "Each stream is grouped by game and nearby dates so continuous sessions stay together.", openYoutube: "Open Gura YouTube ↗", streamSearchPlaceholder: "Search titles, platforms or notes", categoryLabel: "Category", allOption: "All", youtubeOption: "Public on YouTube", songOption: "Karaoke", deletedOption: "Deleted", pendingOption: "Pending", sortLabel: "Sort", newestOption: "Newest first", oldestOption: "Oldest first", gridButton: "Grid view", listButton: "List view", savedLabel: "My marks", favoriteLabel: "Favorite", laterLabel: "Watch later",
     videosHeading: "Videos", videosDescription: "High-view clips and other videos related to Gura's streams.", videoFilterLabel: "Video filters", videoSearchPlaceholder: "Search videos, creators or tags",
     fanworksHeading: "Fan works", fanworksDescription: "Fan art and other works collected through tags such as #gawrt.", fanworkFilterLabel: "Fan work filters", fanworkSearchPlaceholder: "Search works, creators or tags",
     fromLabel: "From", toLabel: "To", timelineHeading: "Unified timeline", timelineDescription: "Streams, replays and related content appear on one timeline.", methodHeading: "Archive method", methodDescription: "This is a static historical archive. Data is organized locally before publication.", methodIndexTitle: "Stream index", methodIndexText: "The archive covers Gawr Gura's YouTube activity from the first to the last identified stream, with one record per event.", methodReplayTitle: "Replay recovery", methodReplayText: "Deleted and member-only streams are searched on Bilibili with terms such as gura karaoke and Gura archive.", methodRelationTitle: "Content links", methodRelationText: "Clips use a wider window from seven days before to thirty days after a stream. Fan art keeps its original post link.", dataStatusLabel: "Current data status",
@@ -268,6 +268,8 @@ function jumpToStream(id) {
   requestAnimationFrame(() => {
     const target = document.getElementById(`stream-card-${id}`);
     if (!target) return;
+    const group = target.closest("details.stream-group");
+    if (group) group.open = true;
     state.highlightedStreamId = id;
     target.scrollIntoView({ behavior: "smooth", block: "center" });
     target.classList.add("is-target");
@@ -314,6 +316,71 @@ function renderStats() {
     : t("emptyData");
 }
 
+function streamGroupDate(stream) {
+  return streamDateValue(stream) || streamSortValue(stream);
+}
+
+function buildStreamGroups(streams) {
+  const buckets = new Map();
+  streams.forEach((stream) => {
+    const game = String(stream.game || "").trim() || "__other__";
+    if (!buckets.has(game)) buckets.set(game, []);
+    buckets.get(game).push(stream);
+  });
+  const groups = [];
+  const otherItems = [];
+  buckets.forEach((items, game) => {
+    const sorted = [...items].sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b)));
+    if (game === "__other__" || sorted.length < 4) {
+      otherItems.push(...sorted);
+      return;
+    }
+    let current = [];
+    const sequences = [];
+    sorted.forEach((stream) => {
+      const previous = current[current.length - 1];
+      const gap = previous ? (new Date(streamSortValue(stream)) - new Date(streamSortValue(previous))) / 86400000 : 0;
+      if (previous && gap > 14) {
+        sequences.push(current);
+        current = [];
+      }
+      current.push(stream);
+    });
+    if (current.length) sequences.push(current);
+    sequences.forEach((sequence, index) => {
+      const first = sequence[0];
+      const last = sequence[sequence.length - 1];
+      const range = `${formatDate(streamGroupDate(first))} – ${formatDate(streamGroupDate(last))}`;
+      groups.push({
+        key: `${game}-${index}-${first.id}`,
+        label: `${game} · ${range}`,
+        labelEn: `${game} · ${range}`,
+        items: sequence,
+        latest: new Date(streamSortValue(last)).getTime(),
+      });
+    });
+  });
+  if (otherItems.length) {
+    groups.push({ key: "other-streams", label: state.lang === "en" ? "Other streams" : "其他直播", items: otherItems.sort((a, b) => new Date(streamSortValue(a)) - new Date(streamSortValue(b))), latest: Math.max(...otherItems.map((stream) => new Date(streamSortValue(stream)).getTime())) });
+  }
+  return groups.sort((a, b) => b.latest - a.latest);
+}
+
+function renderStreamCard(stream) {
+  const [label, className] = statusLabel(stream);
+  const replayCount = (stream.sources || []).filter((source) => source.url).length;
+  const primarySource = primarySourceFor(stream);
+  const favorite = state.saved.favorite.has(stream.id);
+  const later = state.saved.later.has(stream.id);
+  const highlighted = state.highlightedStreamId === stream.id ? " is-target" : "";
+  return `<article class="stream-card${highlighted}" id="stream-card-${escapeHtml(stream.id)}" data-id="${escapeHtml(stream.id)}">
+    <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || t("streamType"))}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div>
+    <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(streamDateValue(stream)))}<small>${escapeHtml(streamTypeLabel(stream))}</small></div>
+    <div><h3 class="stream-title">${escapeHtml(stream.title || t("streamType"))}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || t("timePending"))}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} ${state.lang === "en" ? "views" : "次观看"}</span>` : ""}<span>${replayCount} ${t("replaySources")}</span></div></div></div>
+    <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>${primarySource ? `<a class="stream-open-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer" data-external-link>${t("openStream")}</a>` : ""}<div class="stream-actions" role="group" aria-label="${escapeHtml(state.lang === "en" ? "Stream marks" : "直播标记")}"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? (state.lang === "en" ? "Remove favorite" : "取消喜欢") : (state.lang === "en" ? "Add favorite" : "标记喜欢")}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? (state.lang === "en" ? "Remove favorite" : "取消喜欢") : (state.lang === "en" ? "Add favorite" : "标记喜欢")}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? (state.lang === "en" ? "Remove watch later" : "移除稍后观看") : (state.lang === "en" ? "Add to watch later" : "加入稍后观看")}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? (state.lang === "en" ? "Remove watch later" : "移除稍后观看") : (state.lang === "en" ? "Add to watch later" : "加入稍后观看")}</span></button></div></div>
+  </article>`;
+}
+
 function renderStreams() {
   const list = $("#stream-list");
   renderSavedControls();
@@ -328,20 +395,14 @@ function renderStreams() {
     list.innerHTML = `<div class="empty-state"><strong>${state.data.streams.length ? t("noStreams") : t("noStreamData")}</strong><p>${state.data.streams.length ? t("noStreamsHelp") : t("noStreamDataHelp")}</p></div>`;
     return;
   }
-  list.innerHTML = streams.map((stream) => {
-    const [label, className] = statusLabel(stream);
-    const replayCount = (stream.sources || []).filter((source) => source.url).length;
-    const primarySource = primarySourceFor(stream);
-    const favorite = state.saved.favorite.has(stream.id);
-    const later = state.saved.later.has(stream.id);
-    const highlighted = state.highlightedStreamId === stream.id ? " is-target" : "";
-    return `<article class="stream-card${highlighted}" id="stream-card-${escapeHtml(stream.id)}" data-id="${escapeHtml(stream.id)}">
-      <div class="stream-thumb">${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || t("streamType"))}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div>
-      <div class="stream-card-body"><div class="stream-date">${escapeHtml(formatDate(streamDateValue(stream)))}<small>${escapeHtml(streamTypeLabel(stream))}</small></div>
-      <div><h3 class="stream-title">${escapeHtml(stream.title || t("streamType"))}</h3><div class="stream-meta"><span>${escapeHtml(stream.duration || t("timePending"))}</span>${stream.view_count ? `<span>${escapeHtml(new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(stream.view_count))} ${state.lang === "en" ? "views" : "次观看"}</span>` : ""}<span>${replayCount} ${t("replaySources")}</span></div></div></div>
-      <div class="stream-card-side"><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span>${primarySource ? `<a class="stream-open-link" href="${escapeHtml(primarySource.url)}" target="_blank" rel="noreferrer" data-external-link>${t("openStream")}</a>` : ""}<div class="stream-actions" role="group" aria-label="${escapeHtml(state.lang === "en" ? "Stream marks" : "直播标记")}"><button class="stream-action ${favorite ? "is-active favorite" : ""}" type="button" data-mark-action="favorite" aria-pressed="${favorite}" title="${favorite ? (state.lang === "en" ? "Remove favorite" : "取消喜欢") : (state.lang === "en" ? "Add favorite" : "标记喜欢")}"><span aria-hidden="true">♥</span><span class="sr-only">${favorite ? (state.lang === "en" ? "Remove favorite" : "取消喜欢") : (state.lang === "en" ? "Add favorite" : "标记喜欢")}</span></button><button class="stream-action ${later ? "is-active later" : ""}" type="button" data-mark-action="later" aria-pressed="${later}" title="${later ? (state.lang === "en" ? "Remove watch later" : "移除稍后观看") : (state.lang === "en" ? "Add to watch later" : "加入稍后观看")}"><span aria-hidden="true">◷</span><span class="sr-only">${later ? (state.lang === "en" ? "Remove watch later" : "移除稍后观看") : (state.lang === "en" ? "Add to watch later" : "加入稍后观看")}</span></button></div></div>
-    </article>`;
-  }).join("");
+  const groups = buildStreamGroups(streams);
+  groups.sort((a, b) => state.sort === "asc" ? a.latest - b.latest : b.latest - a.latest);
+  groups.forEach((group) => group.items.sort((a, b) => {
+    const aTime = new Date(streamSortValue(a)).getTime();
+    const bTime = new Date(streamSortValue(b)).getTime();
+    return state.sort === "asc" ? aTime - bTime : bTime - aTime;
+  }));
+  list.innerHTML = groups.map((group, index) => `<details class="stream-group" ${index < 2 ? "open" : ""}><summary><span>${escapeHtml(group.label)}</span><strong>${group.items.length}</strong></summary><div class="stream-group-list">${group.items.map(renderStreamCard).join("")}</div></details>`).join("");
   list.querySelectorAll(".stream-card").forEach((card) => {
     card.addEventListener("click", (event) => {
       if (event.target.closest("[data-mark-action]")) return;

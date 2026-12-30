@@ -94,6 +94,16 @@ h1 em { color: var(--blue); font-style: normal; }
 .saved-jump span { display: block; color: var(--coral); font-size: 10px; font-weight: 700; }
 .saved-jump small { display: block; margin-top: 4px; color: var(--blue); font-size: 10px; font-weight: 700; }
 .stream-list { display: grid; gap: 12px; }
+.stream-list.is-grid { display: block; }
+.stream-group { border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.55); overflow: hidden; }
+.stream-group + .stream-group { margin-top: 12px; }
+.stream-group summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 0 16px; color: var(--blue-deep); font-size: 13px; font-weight: 800; cursor: pointer; list-style: none; }
+.stream-group summary::-webkit-details-marker { display: none; }
+.stream-group summary::before { content: "＋"; width: 18px; color: var(--coral); font-size: 16px; }
+.stream-group[open] summary::before { content: "－"; }
+.stream-group summary strong { display: inline-grid; min-width: 24px; height: 22px; place-items: center; border-radius: 99px; background: #edf3ff; color: var(--blue); font-size: 11px; }
+.stream-group-list { display: grid; gap: 12px; padding: 0 12px 12px; }
+.stream-list.is-grid .stream-group-list { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .stream-card { display: grid; grid-template-columns: 130px 1fr auto; align-items: center; gap: 18px; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
 .stream-card:hover { transform: translateY(-2px); border-color: #c6d3e7; box-shadow: var(--shadow); }
 .stream-card { grid-template-columns: 180px 1fr auto; align-items: stretch; overflow: hidden; padding: 0; }
