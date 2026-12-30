@@ -362,19 +362,17 @@ function renderStreams() {
 function renderTimeline() {
   const list = $("#timeline-list");
   const events = [...(state.data.meta?.timeline_events || [])]
+    .filter((event) => event.featured !== false)
     .sort((a, b) => String(a.date || "").localeCompare(String(b.date || "")));
   if (!events.length) {
     list.innerHTML = `<div class="empty-state"><strong>${t("noTimeline")}</strong><p>${t("noTimelineHelp")}</p></div>`;
     return;
   }
   list.innerHTML = events.map((event) => {
-    const stream = event.stream_id ? state.data.streams.find((item) => item.id === event.stream_id) : null;
     const title = state.lang === "en" ? (event.title_en || event.title_zh) : (event.title_zh || event.title_en);
     const description = state.lang === "en" ? (event.description_en || event.description_zh) : (event.description_zh || event.description_en);
     const dateNote = state.lang === "en" ? event.date_note_en : event.date_note_zh;
-    const detailLink = stream ? `<a class="timeline-link" href="#stream=${encodeURIComponent(stream.id)}">${state.lang === "en" ? "Open related stream ↗" : "查看关联直播 ↗"}</a>` : "";
-    const sourceLink = !stream && event.source_url ? `<a class="timeline-link" href="${escapeHtml(event.source_url)}" target="_blank" rel="noreferrer">${escapeHtml(event.source_label || (state.lang === "en" ? "Open source ↗" : "查看来源 ↗"))}</a>` : "";
-    return `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(event.date))}</div><div class="timeline-body"><span class="timeline-dot"></span><h3>${escapeHtml(title || t("streamType"))}</h3><p>${escapeHtml(description || "")}${dateNote ? ` <small>${escapeHtml(dateNote)}</small>` : ""}</p><div class="timeline-actions">${detailLink}${sourceLink}</div></div></article>`;
+    return `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(event.date))}</div><a class="timeline-body timeline-event-card" href="#timeline-event=${encodeURIComponent(event.id)}"><span class="timeline-dot"></span><h3>${escapeHtml(title || t("streamType"))}</h3><p>${escapeHtml(description || "")}${dateNote ? ` <small>${escapeHtml(dateNote)}</small>` : ""}</p><span class="timeline-link">${state.lang === "en" ? "View details and related streams ↗" : "查看简介和相关直播 ↗"}</span></a></article>`;
   }).join("");
 }
 
@@ -442,6 +440,49 @@ function renderVideos() {
 
 function renderFanworks() {
   renderWorkCollection("fanwork", "#fanworks-list", state.fanworkQuery, state.fanworkFrom, state.fanworkTo, state.fanworkSort);
+}
+
+function timelineEventStreams(event) {
+  const ids = [...new Set([...(event.related_stream_ids || []), event.stream_id].filter(Boolean))];
+  return ids.map((id) => state.data.streams.find((stream) => stream.id === id)).filter(Boolean);
+}
+
+function openTimelineEvent(id, updateHash = true) {
+  const event = (state.data.meta?.timeline_events || []).find((item) => item.id === id);
+  if (!event) return;
+  const detailPage = $("#stream-detail-page");
+  if (updateHash) {
+    const nextHash = `#timeline-event=${encodeURIComponent(id)}`;
+    if (location.hash !== nextHash) {
+      location.hash = nextHash;
+      return;
+    }
+  }
+  const title = state.lang === "en" ? (event.title_en || event.title_zh) : (event.title_zh || event.title_en);
+  const description = state.lang === "en" ? (event.description_en || event.description_zh) : (event.description_zh || event.description_en);
+  const dateNote = state.lang === "en" ? event.date_note_en : event.date_note_zh;
+  const related = timelineEventStreams(event);
+  const sourceLink = event.source_url ? `<a href="${escapeHtml(event.source_url)}" target="_blank" rel="noreferrer">${escapeHtml(event.source_label || (state.lang === "en" ? "Open source ↗" : "查看来源 ↗"))}</a>` : "";
+  const relatedMarkup = related.length
+    ? `<section class="detail-related"><h2>${state.lang === "en" ? "Related streams" : "有关的直播"}</h2><div class="detail-related-list">${related.map((stream) => { const [label, className] = statusLabel(stream); return `<a class="detail-related-item" href="#stream=${encodeURIComponent(stream.id)}"><div class="detail-related-thumb">${stream.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(stream.thumbnail))}" alt="${escapeHtml(stream.title || t("streamType"))}" loading="lazy" referrerpolicy="no-referrer" />` : `<span>GURA</span>`}</div><div class="detail-related-info"><span>${escapeHtml(formatDate(streamDateValue(stream)))}</span><strong>${escapeHtml(stream.title || t("streamType"))}</strong><small>${escapeHtml(stream.duration || t("timePending"))}</small></div><span class="status-chip ${className}">${escapeHtml(label)} <span aria-hidden="true">›</span></span></a>`; }).join("")}</div></section>`
+    : `<section class="detail-related"><h2>${state.lang === "en" ? "Related streams" : "有关的直播"}</h2><p class="muted">${state.lang === "en" ? "No dedicated stream has been linked to this milestone yet." : "这个节点暂时没有可直接关联的专场直播。"}</p></section>`;
+  detailPage.innerHTML = `<div class="stream-detail-shell">
+    <a class="detail-back" href="index.html?page=timeline">${state.lang === "en" ? "← Back to timeline" : "← 返回时间线"}</a>
+    <article class="stream-detail-card timeline-event-detail">
+      <div class="stream-detail-content">
+        <p class="detail-kicker">TIMELINE EVENT</p>
+        <h1 class="detail-title">${escapeHtml(title || t("streamType"))}</h1>
+        <div class="detail-facts"><div><span>${t("time")}</span><strong>${escapeHtml(formatDate(event.date))}</strong></div></div>
+        <section class="detail-note"><h2>${t("streamIntro")}</h2><p>${escapeHtml(description || "")}${dateNote ? `\n${escapeHtml(dateNote)}` : ""}</p></section>
+        ${sourceLink ? `<div class="detail-links">${sourceLink}</div>` : ""}
+        ${relatedMarkup}
+      </div>
+    </article>
+  </div>`;
+  $("main").hidden = true;
+  detailPage.hidden = false;
+  document.title = `${title || "时间线事件"} · Gawr Gura Memories`;
+  window.scrollTo({ top: 0, behavior: "auto" });
 }
 
 function showArchive() {
@@ -539,6 +580,13 @@ function openStream(id, updateHash = true) {
 }
 
 function renderRoute() {
+  const timelineMatch = location.hash.match(/^#timeline-event=(.+)$/);
+  if (timelineMatch) {
+    const id = decodeURIComponent(timelineMatch[1]);
+    if ((state.data.meta?.timeline_events || []).some((event) => event.id === id)) openTimelineEvent(id, false);
+    else showArchive();
+    return;
+  }
   const match = location.hash.match(/^#stream=(.+)$/);
   if (!match) {
     showArchive();

@@ -79,7 +79,11 @@
         "title_en": "Debut stream",
         "description_zh": "Gura 的首场公开直播，HoloMyth 时代的起点。",
         "description_en": "Gura’s first public stream and the beginning of her HoloMyth era.",
-        "stream_id": "dBK0gKW61NU"
+        "stream_id": "dBK0gKW61NU",
+        "related_stream_ids": [
+          "dBK0gKW61NU"
+        ],
+        "featured": true
       },
       {
         "id": "subs-1m",
@@ -89,7 +93,9 @@
         "description_zh": "首个重要订阅里程碑。",
         "description_en": "The first major subscriber milestone.",
         "source_url": "https://panora.tokyo/archives/12350",
-        "source_label": "里程碑资料来源 ↗"
+        "source_label": "里程碑资料来源 ↗",
+        "related_stream_ids": [],
+        "featured": true
       },
       {
         "id": "subs-2m",
@@ -98,7 +104,11 @@
         "title_en": "YouTube reaches 2 million subscribers",
         "description_zh": "在 Skyrim 直播期间达到 200 万，随后举行 2MILLION PARTY。",
         "description_en": "The milestone was reached during a Skyrim stream, followed by the 2MILLION PARTY.",
-        "stream_id": "qTwHCC4stu8"
+        "stream_id": "qTwHCC4stu8",
+        "related_stream_ids": [
+          "qTwHCC4stu8"
+        ],
+        "featured": true
       },
       {
         "id": "outfit-catshark",
@@ -107,7 +117,11 @@
         "title_en": "CatShark outfit reveal",
         "description_zh": "首次重要新衣装披露。",
         "description_en": "The first major outfit reveal.",
-        "stream_id": "QdG2fpj1ybk"
+        "stream_id": "QdG2fpj1ybk",
+        "related_stream_ids": [
+          "QdG2fpj1ybk"
+        ],
+        "featured": true
       },
       {
         "id": "reflect",
@@ -117,7 +131,9 @@
         "description_zh": "首支原创曲 MV 发布，正式单曲于 6 月 22 日发行。",
         "description_en": "The first original-song MV was released, with the single released on June 22.",
         "source_url": "https://hololive.hololivepro.com/en/music/reflect/",
-        "source_label": "官方音乐资料 ↗"
+        "source_label": "官方音乐资料 ↗",
+        "related_stream_ids": [],
+        "featured": true
       },
       {
         "id": "subs-3m",
@@ -129,7 +145,9 @@
         "date_note_zh": "公开报道按 7 月 4–5 日记载",
         "date_note_en": "Public reports place this across July 4–5",
         "source_url": "https://www.crunchyroll.com/news/latest/2021/7/5/gawr-gura-becomes-the-1st-vtuber-ever-to-reach-3-million-subscribers",
-        "source_label": "里程碑资料来源 ↗"
+        "source_label": "里程碑资料来源 ↗",
+        "related_stream_ids": [],
+        "featured": true
       },
       {
         "id": "anniv-1",
@@ -138,18 +156,11 @@
         "title_en": "First anniversary",
         "description_zh": "初配信一周年纪念直播。",
         "description_en": "First-anniversary stream.",
-        "stream_id": "qgMKIdy4qjg"
-      },
-      {
-        "id": "outfit-guraparty",
-        "date": "2021-12-12",
-        "title_zh": "GURAPARTY 新衣装",
-        "title_en": "GURAPARTY outfit reveal",
-        "description_zh": "第二次重要新衣装披露。",
-        "description_en": "Second major outfit reveal.",
-        "date_note_zh": "按新加坡时间记录",
-        "date_note_en": "Recorded in Singapore time",
-        "stream_id": "fH2L5O8CmOM"
+        "stream_id": "qgMKIdy4qjg",
+        "related_stream_ids": [
+          "qgMKIdy4qjg"
+        ],
+        "featured": true
       },
       {
         "id": "subs-4m",
@@ -160,7 +171,11 @@
         "description_en": "The first VTuber to reach 4 million subscribers, followed by an unarchived karaoke replay.",
         "stream_id": "bili-BV1xv4y1g7fR",
         "source_url": "https://hololive.hololivepro.com/en/news/20220616-02-2/",
-        "source_label": "官方公告 ↗"
+        "source_label": "官方公告 ↗",
+        "related_stream_ids": [
+          "bili-BV1xv4y1g7fR"
+        ],
+        "featured": true
       },
       {
         "id": "birthday-2022",
@@ -169,7 +184,12 @@
         "title_en": "3D birthday live",
         "description_zh": "生日特别 3D Live。",
         "description_en": "Special 3D birthday live.",
-        "stream_id": "lsFr7NzVVM8"
+        "stream_id": "lsFr7NzVVM8",
+        "related_stream_ids": [
+          "u7EWIbzTKAY",
+          "lsFr7NzVVM8"
+        ],
+        "featured": true
       },
       {
         "id": "anniv-2",
@@ -178,7 +198,11 @@
         "title_en": "Second anniversary",
         "description_zh": "初配信两周年纪念直播。",
         "description_en": "Second-anniversary stream.",
-        "stream_id": "hmjtQ-58d5o"
+        "stream_id": "hmjtQ-58d5o",
+        "related_stream_ids": [
+          "hmjtQ-58d5o"
+        ],
+        "featured": true
       },
       {
         "id": "showcase-3d",
@@ -187,16 +211,11 @@
         "title_en": "Solo 3D showcase",
         "description_zh": "Gura 的个人 3D Showcase。",
         "description_en": "Gura’s solo 3D showcase.",
-        "stream_id": "pYutA8gUu-E"
-      },
-      {
-        "id": "birthday-2023",
-        "date": "2023-06-20",
-        "title_zh": "2023 生日直播",
-        "title_en": "2023 birthday live",
-        "description_zh": "生日特别直播。",
-        "description_en": "Birthday special stream.",
-        "stream_id": "_Br7Oc1VmdY"
+        "stream_id": "pYutA8gUu-E",
+        "related_stream_ids": [
+          "pYutA8gUu-E"
+        ],
+        "featured": true
       },
       {
         "id": "outfit-school",
@@ -207,7 +226,11 @@
         "description_en": "School-uniform-style outfit reveal.",
         "date_note_zh": "部分页面显示 9 月 10 日，按新加坡时间统一为 9 月 11 日",
         "date_note_en": "Some pages show September 10, normalized to September 11 in Singapore time",
-        "stream_id": "aPS85patDaQ"
+        "stream_id": "aPS85patDaQ",
+        "related_stream_ids": [
+          "aPS85patDaQ"
+        ],
+        "featured": true
       },
       {
         "id": "anniv-3",
@@ -216,16 +239,11 @@
         "title_en": "Third anniversary",
         "description_zh": "初配信三周年纪念直播。",
         "description_en": "Third-anniversary stream.",
-        "stream_id": "VDE9T4iSL5Y"
-      },
-      {
-        "id": "birthday-2024",
-        "date": "2024-06-20",
-        "title_zh": "2024 生日与 3D 活动",
-        "title_en": "2024 birthday and 3D event",
-        "description_zh": "生日聊天和 3D 生日 Live。",
-        "description_en": "Birthday chat and 3D birthday live.",
-        "stream_id": "uIloWxQ3Rpo"
+        "stream_id": "VDE9T4iSL5Y",
+        "related_stream_ids": [
+          "VDE9T4iSL5Y"
+        ],
+        "featured": true
       },
       {
         "id": "model-2",
@@ -234,7 +252,11 @@
         "title_en": "2.0 model reveal",
         "description_zh": "在初始设计基础上更新模型细节。",
         "description_en": "Model update based on the original debut design.",
-        "stream_id": "29UwCwTyOqc"
+        "stream_id": "29UwCwTyOqc",
+        "related_stream_ids": [
+          "29UwCwTyOqc"
+        ],
+        "featured": true
       },
       {
         "id": "outfit-snowshark",
@@ -243,7 +265,11 @@
         "title_en": "SnowShark outfit reveal",
         "description_zh": "最后一次重要新衣装披露。",
         "description_en": "The last major outfit reveal.",
-        "stream_id": "4y4Vgl5XDIE"
+        "stream_id": "4y4Vgl5XDIE",
+        "related_stream_ids": [
+          "4y4Vgl5XDIE"
+        ],
+        "featured": true
       },
       {
         "id": "graduation-announcement",
@@ -254,7 +280,11 @@
         "description_en": "COVER announced that Gura would graduate on May 1, 2025.",
         "stream_id": "7WFg2wq10rw",
         "source_url": "https://cover-corp.com/en/news/detail/20250416-01",
-        "source_label": "官方公告 ↗"
+        "source_label": "官方公告 ↗",
+        "related_stream_ids": [
+          "7WFg2wq10rw"
+        ],
+        "featured": true
       },
       {
         "id": "graduation-live",
@@ -263,7 +293,11 @@
         "title_en": "Graduation 3D Mini Live",
         "description_zh": "毕业前的核心纪念直播。",
         "description_en": "The central commemorative live before graduation.",
-        "stream_id": "EAdh6m3E3UI"
+        "stream_id": "EAdh6m3E3UI",
+        "related_stream_ids": [
+          "EAdh6m3E3UI"
+        ],
+        "featured": true
       },
       {
         "id": "graduation",
@@ -273,7 +307,11 @@
         "description_zh": "官方公告注明的毕业日期。",
         "description_en": "The graduation date stated in the official announcement.",
         "source_url": "https://cover-corp.com/en/news/detail/20250416-01",
-        "source_label": "官方公告 ↗"
+        "source_label": "官方公告 ↗",
+        "related_stream_ids": [
+          "EAdh6m3E3UI"
+        ],
+        "featured": true
       }
     ]
   },
