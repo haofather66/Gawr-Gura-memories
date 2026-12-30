@@ -14,7 +14,7 @@ const I18N = {
     heroEyebrow: "NO.00 · HOME", homeArchiveTitle: "Gawr Gura Memories", heroTitle: "Domo!! Sa-me desu!!",
     heroDedication: "献给所有的Chumbuds，以及全世界最可爱的小鲨鱼——Gura",
     heroText: "Gura 的生日是 6 月 20 日。这里整理她留下的直播、回放、视频和二创。",
-    heroStreamsButton: "查看直播档案", heroTimelineButton: "查看时间线", heroMethodButton: "了解整理规则", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive EN 一期生 生日6月20日", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "已导入",
+    heroStreamsButton: "查看直播档案", heroTimelineButton: "查看时间线", heroMethodButton: "了解整理规则", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive EN 一期生 生日6月20日", heroImageOfficial: "官方图", heroImageOriginal: "初始鲨", heroImageCatshark: "猫鲨", heroImageAtlantis: "亚特兰蒂斯", heroImageNewYear: "正月服", heroImageUniform: "校服", heroImageWinter: "冬装", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "已导入",
     statsLabel: "档案统计", statStreamsLabel: "直播事件", statStreamsNote: "按 YouTube 事件去重", statReplaysLabel: "已找到回放", statReplaysNote: "YouTube 或 Bilibili", statPendingLabel: "待确认", statPendingNote: "需要补充来源", statWorksLabel: "视频与二创", statWorksNote: "按规则逐步收录",
     streamsHeading: "直播档案", streamsDescription: "每场直播是一个独立事件，YouTube 和 Bilibili 回放作为不同来源归档。", openYoutube: "打开 Gura YouTube ↗", streamSearchPlaceholder: "搜索标题、平台或备注", categoryLabel: "分类", allOption: "全部", youtubeOption: "YouTube 公开", songOption: "歌回", deletedOption: "删档", pendingOption: "待确认", sortLabel: "排序", newestOption: "最新在前", oldestOption: "最早在前", gridButton: "宫格显示", listButton: "列表显示", savedLabel: "我的标记", favoriteLabel: "喜欢", laterLabel: "稍后观看",
     discoHeading: "歌曲", discoDescription: "YouTube 上的歌曲、原创曲和歌回资料。", discoEmpty: "歌曲资料将在后续补充", discoEmptyHelp: "页面入口已经保留，之后会加入 YouTube 歌曲视频。", videosHeading: "视频", videosDescription: "这里收录与直播相关的高播放量切片和其他视频。", videoFilterLabel: "视频筛选", videoSearchPlaceholder: "搜索视频、作者或标签",
@@ -28,7 +28,7 @@ const I18N = {
     heroEyebrow: "NO.00 · HOME", homeArchiveTitle: "Gawr Gura Memories", heroTitle: "Domo!! Sa-me desu!!",
     heroDedication: "Dedicated to all Chumbuds and the cutest little shark in the whole wide world — Gura",
     heroText: "Gura’s birthday is June 20. This archive keeps her streams, replays, videos and fan works together.",
-    heroStreamsButton: "Browse streams", heroTimelineButton: "View timeline", heroMethodButton: "Archive method", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive EN 1st Generation Birthday 20 June", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "Imported",
+    heroStreamsButton: "Browse streams", heroTimelineButton: "View timeline", heroMethodButton: "Archive method", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive EN 1st Generation Birthday 20 June", heroImageOfficial: "Official", heroImageOriginal: "Original", heroImageCatshark: "Catshark", heroImageAtlantis: "Atlantis", heroImageNewYear: "New year", heroImageUniform: "Uniform", heroImageWinter: "Winter", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "Imported",
     statsLabel: "Archive statistics", statStreamsLabel: "Stream events", statStreamsNote: "Deduplicated by YouTube event", statReplaysLabel: "Replays found", statReplaysNote: "YouTube or Bilibili", statPendingLabel: "Pending", statPendingNote: "Sources still needed", statWorksLabel: "Videos and fan works", statWorksNote: "Collected by the archive rules",
     streamsHeading: "Stream archive", streamsDescription: "Each stream is one event. YouTube and Bilibili replays are kept as separate sources.", openYoutube: "Open Gura YouTube ↗", streamSearchPlaceholder: "Search titles, platforms or notes", categoryLabel: "Category", allOption: "All", youtubeOption: "Public on YouTube", songOption: "Karaoke", deletedOption: "Deleted", pendingOption: "Pending", sortLabel: "Sort", newestOption: "Newest first", oldestOption: "Oldest first", gridButton: "Grid view", listButton: "List view", savedLabel: "My marks", favoriteLabel: "Favorite", laterLabel: "Watch later",
     discoHeading: "Disco", discoDescription: "Songs, original music and karaoke records from YouTube.", discoEmpty: "Song records will be added later", discoEmptyHelp: "The page is ready for YouTube song videos and music records.", videosHeading: "Clips", videosDescription: "High-view clips and other videos related to Gura's streams.", videoFilterLabel: "Clip filters", videoSearchPlaceholder: "Search clips, creators or tags",
@@ -87,6 +87,7 @@ function applyLanguage() {
     toggle.textContent = state.lang === "en" ? "中文" : "EN";
     toggle.setAttribute("aria-label", t(state.lang === "en" ? "switchToChinese" : "switchToEnglish"));
   }
+  syncHeroCharacterMenu();
   renderStats();
   renderStreams();
   renderTimeline();
@@ -286,22 +287,41 @@ function updateHeaderState() {
   document.body.classList.toggle("is-scrolled", window.scrollY > 80);
 }
 
+function syncHeroCharacterMenu() {
+  const current = $("#hero-character-current");
+  const active = document.querySelector(".hero-image-option.is-active");
+  if (current && active) current.textContent = active.textContent;
+}
+
 function bindHeroCharacterSwitcher() {
   const image = $("#hero-character");
+  const stage = document.querySelector(".hero-character-stage");
+  const menu = document.querySelector(".hero-character-menu");
   const options = [...document.querySelectorAll("[data-character-src]")];
   if (!image || !options.length) return;
   const applyCharacter = (option) => {
     const src = option.dataset.characterSrc;
     const name = option.dataset.characterName || "Gawr Gura";
     if (!src) return;
-    image.src = src;
     image.alt = `Gawr Gura ${name}`;
     options.forEach((item) => {
       const active = item === option;
       item.classList.toggle("is-active", active);
       item.setAttribute("aria-pressed", String(active));
     });
+    syncHeroCharacterMenu();
+    if (stage) stage.classList.add("is-loading");
+    const preload = new Image();
+    const finish = () => {
+      image.src = src;
+      image.classList.toggle("is-official", name === "Official");
+      if (stage) stage.classList.remove("is-loading");
+    };
+    preload.onload = finish;
+    preload.onerror = finish;
+    preload.src = src;
     try { localStorage.setItem(STORAGE_KEYS.character, src); } catch { /* keep in memory */ }
+    if (menu) menu.open = false;
   };
   let saved = "";
   try { saved = localStorage.getItem(STORAGE_KEYS.character) || ""; } catch { /* keep default */ }

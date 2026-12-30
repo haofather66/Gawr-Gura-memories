@@ -33,23 +33,24 @@
           </div>
           <div class="hero-character-stage" aria-label="Gawr Gura">
             <div class="hero-character-halo" aria-hidden="true"></div>
-            <img class="hero-character" id="hero-character" src="assets/home/gura-official.png" alt="Gawr Gura Official" />
+            <img class="hero-character is-official" id="hero-character" src="assets/home/gura-official.png" alt="Gawr Gura Official" />
+            <span class="hero-character-loading" role="status">Loading image…</span>
             <div class="hero-character-note">
-              <strong data-i18n="heroTitle">Domo!! Sa-me desu!!</strong>
               <span data-i18n="heroProfileText">Hololive EN 一期生 生日6月20日</span>
+              <strong data-i18n="heroTitle">Domo!! Sa-me desu!!</strong>
             </div>
-            <div class="hero-character-switcher" aria-label="Character image switcher">
-              <span class="hero-switcher-label">Image</span>
+            <details class="hero-character-menu" aria-label="Character image switcher">
+              <summary><span>Image</span><strong id="hero-character-current">Official</strong><span aria-hidden="true">⌄</span></summary>
               <div class="hero-switcher-options" role="group" aria-label="Choose Gura image">
-                <button type="button" class="hero-image-option is-active" data-character-src="assets/home/gura-official.png" data-character-name="Official">Official</button>
-                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-original.png" data-character-name="Original">Original</button>
-                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-atlantis.png" data-character-name="Atlantis">Atlantis</button>
-                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-catshark.png" data-character-name="Catshark">Catshark</button>
-                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-new-year.png" data-character-name="New year">New year</button>
-                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-uniform.png" data-character-name="Uniform">Uniform</button>
-                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-winter.png" data-character-name="Winter">Winter</button>
+                <button type="button" class="hero-image-option is-active" data-character-src="assets/home/gura-official.png" data-character-name="Official" data-i18n="heroImageOfficial">Official</button>
+                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-original.png" data-character-name="Original" data-i18n="heroImageOriginal">Original</button>
+                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-catshark.png" data-character-name="Catshark" data-i18n="heroImageCatshark">Catshark</button>
+                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-atlantis.png" data-character-name="Atlantis" data-i18n="heroImageAtlantis">Atlantis</button>
+                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-new-year.png" data-character-name="New year" data-i18n="heroImageNewYear">New year</button>
+                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-uniform.png" data-character-name="Uniform" data-i18n="heroImageUniform">Uniform</button>
+                <button type="button" class="hero-image-option" data-character-src="assets/home/gura-winter.png" data-character-name="Winter" data-i18n="heroImageWinter">Winter</button>
               </div>
-            </div>
+            </details>
           </div>
         </section>
 
