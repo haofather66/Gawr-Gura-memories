@@ -370,9 +370,7 @@ function renderTimeline() {
   }
   list.innerHTML = events.map((event) => {
     const title = state.lang === "en" ? (event.title_en || event.title_zh) : (event.title_zh || event.title_en);
-    const description = state.lang === "en" ? (event.description_en || event.description_zh) : (event.description_zh || event.description_en);
-    const dateNote = state.lang === "en" ? event.date_note_en : event.date_note_zh;
-    return `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(event.date))}</div><a class="timeline-body timeline-event-card" href="#timeline-event=${encodeURIComponent(event.id)}"><span class="timeline-dot"></span><h3>${escapeHtml(title || t("streamType"))}</h3><p>${escapeHtml(description || "")}${dateNote ? ` <small>${escapeHtml(dateNote)}</small>` : ""}</p><span class="timeline-link">${state.lang === "en" ? "View details and related streams ↗" : "查看简介和相关直播 ↗"}</span></a></article>`;
+    return `<article class="timeline-item"><div class="timeline-date">${escapeHtml(formatDate(event.date))}</div><a class="timeline-body timeline-event-card" href="#timeline-event=${encodeURIComponent(event.id)}"><span class="timeline-dot"></span><h3>${escapeHtml(title || t("streamType"))}</h3></a></article>`;
   }).join("");
 }
 
