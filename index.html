@@ -6,27 +6,18 @@
     <meta name="description" content="Gawr Gura 的历史直播、回放、切片和二创档案。" />
     <title>Gawr Gura Memories · 历史档案</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css?v=home-minimal-1" />
+    <link rel="stylesheet" href="styles.css?v=home-stage-1" />
   </head>
   <body>
     <div class="app-shell">
       <header class="site-header">
         <a class="brand" href="index.html?page=home" aria-label="返回主页">
-          <span class="brand-mark">G</span>
-          <span>
-            <strong>Gawr Gura Memories</strong>
-            <small data-i18n="brandSubtitle">历史直播档案</small>
-          </span>
+          <img class="brand-logo" src="assets/home/gura-logo.png" alt="Gawr Gura" />
+          <span class="brand-name">Gawr Gura Memories</span>
         </a>
-        <nav class="top-nav" aria-label="主导航" data-i18n-attr="aria-label:navLabel">
-          <a href="index.html?page=home" data-view-link="overview" data-page-link="home" data-i18n="navOverview">总览</a>
-          <a href="index.html?page=streams" data-view-link="streams" data-page-link="streams" data-i18n="navStreams">直播</a>
-          <a href="index.html?page=videos" data-view-link="videos" data-page-link="videos" data-i18n="navVideos">视频</a>
-          <a href="index.html?page=fanworks" data-view-link="fanworks" data-page-link="fanworks" data-i18n="navFanworks">二创</a>
-          <a href="index.html?page=timeline" data-view-link="timeline" data-page-link="timeline" data-i18n="navTimeline">时间线</a>
-          <a href="index.html?page=method" data-view-link="method" data-page-link="method" data-i18n="navMethod">整理说明</a>
+        <div class="site-tools">
           <button class="language-toggle" id="lang-toggle" type="button" aria-label="切换到英文">EN</button>
-        </nav>
+        </div>
       </header>
 
       <main>
@@ -35,10 +26,17 @@
             <p class="eyebrow" data-i18n="heroEyebrow">Gawr Gura · Historical Archive</p>
             <h1 data-i18n="heroTitle">Domo!! Sa-me desu!!</h1>
             <p class="hero-dedication" data-i18n="heroDedication">此网站献给所有的 chumbuds 和世界上最可爱的小鲨鱼——gura</p>
-            <p class="hero-text" data-i18n="heroText">以 YouTube 直播事件为主线，补充 Bilibili 回放、删档说明、高播放量切片和 #gawrt 二创图片。</p>
             <div class="hero-actions">
               <a class="button button-primary" href="index.html?page=streams"><span data-i18n="heroStreamsButton">查看直播档案</span> <span>→</span></a>
-              <a class="button button-quiet" href="index.html?page=method" data-i18n="heroMethodButton">了解整理规则</a>
+              <a class="button button-quiet" href="index.html?page=timeline" data-i18n="heroTimelineButton">查看时间线</a>
+            </div>
+          </div>
+          <div class="hero-character-stage" aria-label="Gawr Gura">
+            <div class="hero-character-halo" aria-hidden="true"></div>
+            <img class="hero-character" src="assets/home/gura-official.png" alt="Gawr Gura" />
+            <div class="hero-character-note">
+              <strong data-i18n="heroProfileTitle">Gawr Gura</strong>
+              <span data-i18n="heroProfileText">Hololive English 一期生 · 生日 6 月 20 日</span>
             </div>
           </div>
         </section>
@@ -74,10 +72,21 @@
           <div class="stream-list" id="stream-list"></div>
         </section>
 
+        <section class="content-section chapter-section" id="disco" data-view="disco">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">02 / DISCO</p>
+              <h2 data-i18n="discoHeading">歌曲</h2>
+              <p data-i18n="discoDescription">YouTube 上的歌曲、原创曲和歌回资料。</p>
+            </div>
+          </div>
+          <div class="empty-state chapter-empty"><strong data-i18n="discoEmpty">歌曲资料将在后续补充</strong><p data-i18n="discoEmptyHelp">页面入口已经保留，之后会加入 YouTube 歌曲视频。</p></div>
+        </section>
+
         <section class="content-section" id="videos" data-view="videos">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">02 / VIDEOS</p>
+              <p class="eyebrow">04 / CLIPS</p>
               <h2 data-i18n="videosHeading">视频</h2>
               <p data-i18n="videosDescription">这里收录与直播相关的高播放量切片和其他视频。</p>
             </div>
@@ -94,7 +103,7 @@
         <section class="content-section" id="fanworks" data-view="fanworks">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">03 / FAN WORKS</p>
+              <p class="eyebrow">05 / ARTS</p>
               <h2 data-i18n="fanworksHeading">二创</h2>
               <p data-i18n="fanworksDescription">这里收录使用 #gawrt 等标签的二创图片和其他粉丝作品。</p>
             </div>
@@ -111,7 +120,7 @@
         <section class="content-section timeline-section" id="timeline" data-view="timeline">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">04 / UNIFIED TIMELINE</p>
+              <p class="eyebrow">03 / EVENTS</p>
               <h2 data-i18n="timelineHeading">统一时间线</h2>
               <p data-i18n="timelineDescription">直播事件、回放和后续内容会沿同一条时间线排列。</p>
             </div>
@@ -138,6 +147,15 @@
 
       <section class="stream-detail-page" id="stream-detail-page" hidden aria-live="polite"></section>
 
+      <nav class="bottom-nav" aria-label="主导航" data-i18n-attr="aria-label:navLabel">
+        <a href="index.html?page=home" data-view-link="overview" data-page-link="home"><span>⌂</span><strong data-i18n="navOverview">主页</strong></a>
+        <a href="index.html?page=streams" data-view-link="streams" data-page-link="streams"><span>◉</span><strong data-i18n="navStreams">直播</strong></a>
+        <a href="index.html?page=disco" data-view-link="disco" data-page-link="disco"><span>♫</span><strong data-i18n="navDisco">歌曲</strong></a>
+        <a href="index.html?page=timeline" data-view-link="timeline" data-page-link="timeline"><span>✦</span><strong data-i18n="navTimeline">时间线</strong></a>
+        <a href="index.html?page=videos" data-view-link="videos" data-page-link="videos"><span>▶</span><strong data-i18n="navVideos">视频</strong></a>
+        <a href="index.html?page=fanworks" data-view-link="fanworks" data-page-link="fanworks"><span>✎</span><strong data-i18n="navFanworks">二创</strong></a>
+      </nav>
+
       <footer class="site-footer"><span>Gawr Gura Memories</span><span data-i18n="footerText">Unofficial fan archive · Links point to original platforms</span></footer>
     </div>
     <script>
@@ -147,7 +165,7 @@
       <span aria-hidden="true">↑</span>
       <span>回到顶部</span>
     </button>
-    <script src="app.js?v=home-minimal-1" defer></script>
+    <script src="app.js?v=home-stage-1" defer></script>
   </body>
 </html>
 
