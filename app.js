@@ -10,10 +10,10 @@ const I18N = {
   zh: {
     navLabel: "主导航", navOverview: "主页", navStreams: "直播", navDisco: "歌曲", navVideos: "视频", navFanworks: "二创", navTimeline: "时间线", navMethod: "整理说明", brandSubtitle: "历史直播档案", footerText: "非官方粉丝档案 · 链接均指向原始平台",
     switchToEnglish: "切换到英文", switchToChinese: "切换到中文",
-    heroEyebrow: "Gawr Gura Memories", heroTitle: "Domo!! Sa-me desu!!",
-    heroDedication: "此网站献给所有的 chumbuds 和世界上最可爱的小鲨鱼——gura",
+    heroEyebrow: "NO.00 · HOME", homeArchiveTitle: "Gawr Gura Memories", heroTitle: "Domo!! Sa-me desu!!",
+    heroDedication: "献给所有的Chumbuds，以及全世界最可爱的小鲨鱼——Gura",
     heroText: "Gura 的生日是 6 月 20 日。这里整理她留下的直播、回放、视频和二创。",
-    heroStreamsButton: "查看直播档案", heroTimelineButton: "查看时间线", heroMethodButton: "了解整理规则", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive English 一期生 · 生日 6 月 20 日", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "已导入",
+    heroStreamsButton: "查看直播档案", heroTimelineButton: "查看时间线", heroMethodButton: "了解整理规则", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive EN 一期生 生日6月20日", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "已导入",
     statsLabel: "档案统计", statStreamsLabel: "直播事件", statStreamsNote: "按 YouTube 事件去重", statReplaysLabel: "已找到回放", statReplaysNote: "YouTube 或 Bilibili", statPendingLabel: "待确认", statPendingNote: "需要补充来源", statWorksLabel: "视频与二创", statWorksNote: "按规则逐步收录",
     streamsHeading: "直播档案", streamsDescription: "每场直播是一个独立事件，YouTube 和 Bilibili 回放作为不同来源归档。", openYoutube: "打开 Gura YouTube ↗", streamSearchPlaceholder: "搜索标题、平台或备注", categoryLabel: "分类", allOption: "全部", youtubeOption: "YouTube 公开", songOption: "歌回", deletedOption: "删档", pendingOption: "待确认", sortLabel: "排序", newestOption: "最新在前", oldestOption: "最早在前", gridButton: "宫格显示", listButton: "列表显示", savedLabel: "我的标记", favoriteLabel: "喜欢", laterLabel: "稍后观看",
     discoHeading: "歌曲", discoDescription: "YouTube 上的歌曲、原创曲和歌回资料。", discoEmpty: "歌曲资料将在后续补充", discoEmptyHelp: "页面入口已经保留，之后会加入 YouTube 歌曲视频。", videosHeading: "视频", videosDescription: "这里收录与直播相关的高播放量切片和其他视频。", videoFilterLabel: "视频筛选", videoSearchPlaceholder: "搜索视频、作者或标签",
@@ -24,10 +24,10 @@ const I18N = {
   en: {
     navLabel: "Main navigation", navOverview: "Home", navStreams: "Stream", navDisco: "Disco", navVideos: "Clips", navFanworks: "Arts", navTimeline: "Events", navMethod: "About the archive", brandSubtitle: "Historical stream archive", footerText: "Unofficial fan archive · Links point to original platforms",
     switchToEnglish: "Switch to English", switchToChinese: "切换到中文",
-    heroEyebrow: "Gawr Gura Memories", heroTitle: "Domo!! Sa-me desu!!",
-    heroDedication: "This site is dedicated to all chumbuds and the cutest little shark in the world — gura",
+    heroEyebrow: "NO.00 · HOME", homeArchiveTitle: "Gawr Gura Memories", heroTitle: "Domo!! Sa-me desu!!",
+    heroDedication: "Dedicated to all Chumbuds and the cutest little shark in the whole wide world — Gura",
     heroText: "Gura’s birthday is June 20. This archive keeps her streams, replays, videos and fan works together.",
-    heroStreamsButton: "Browse streams", heroTimelineButton: "View timeline", heroMethodButton: "Archive method", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive English · First generation · June 20 birthday", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "Imported",
+    heroStreamsButton: "Browse streams", heroTimelineButton: "View timeline", heroMethodButton: "Archive method", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive EN 1st Generation Birthday 20 June", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "Imported",
     statsLabel: "Archive statistics", statStreamsLabel: "Stream events", statStreamsNote: "Deduplicated by YouTube event", statReplaysLabel: "Replays found", statReplaysNote: "YouTube or Bilibili", statPendingLabel: "Pending", statPendingNote: "Sources still needed", statWorksLabel: "Videos and fan works", statWorksNote: "Collected by the archive rules",
     streamsHeading: "Stream archive", streamsDescription: "Each stream is one event. YouTube and Bilibili replays are kept as separate sources.", openYoutube: "Open Gura YouTube ↗", streamSearchPlaceholder: "Search titles, platforms or notes", categoryLabel: "Category", allOption: "All", youtubeOption: "Public on YouTube", songOption: "Karaoke", deletedOption: "Deleted", pendingOption: "Pending", sortLabel: "Sort", newestOption: "Newest first", oldestOption: "Oldest first", gridButton: "Grid view", listButton: "List view", savedLabel: "My marks", favoriteLabel: "Favorite", laterLabel: "Watch later",
     discoHeading: "Disco", discoDescription: "Songs, original music and karaoke records from YouTube.", discoEmpty: "Song records will be added later", discoEmptyHelp: "The page is ready for YouTube song videos and music records.", videosHeading: "Clips", videosDescription: "High-view clips and other videos related to Gura's streams.", videoFilterLabel: "Clip filters", videoSearchPlaceholder: "Search clips, creators or tags",
@@ -279,6 +279,10 @@ function jumpToStream(id) {
 function updateBackToTopButton() {
   const button = $("#back-to-top");
   if (button) button.hidden = window.scrollY < 480;
+}
+
+function updateHeaderState() {
+  document.body.classList.toggle("is-scrolled", window.scrollY > 80);
 }
 
 function streamMatches(stream) {
@@ -633,7 +637,9 @@ function bindNavigation() {
   });
   $("#back-to-top").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   window.addEventListener("scroll", updateBackToTopButton, { passive: true });
+  window.addEventListener("scroll", updateHeaderState, { passive: true });
   updateBackToTopButton();
+  updateHeaderState();
   window.addEventListener("hashchange", renderRoute);
 }
 
