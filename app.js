@@ -4,6 +4,7 @@ const STORAGE_KEYS = {
   favorite: "gura-memories-favorites",
   later: "gura-memories-watch-later",
   language: "gura-memories-language",
+  character: "gura-memories-character",
 };
 
 const I18N = {
@@ -283,6 +284,30 @@ function updateBackToTopButton() {
 
 function updateHeaderState() {
   document.body.classList.toggle("is-scrolled", window.scrollY > 80);
+}
+
+function bindHeroCharacterSwitcher() {
+  const image = $("#hero-character");
+  const options = [...document.querySelectorAll("[data-character-src]")];
+  if (!image || !options.length) return;
+  const applyCharacter = (option) => {
+    const src = option.dataset.characterSrc;
+    const name = option.dataset.characterName || "Gawr Gura";
+    if (!src) return;
+    image.src = src;
+    image.alt = `Gawr Gura ${name}`;
+    options.forEach((item) => {
+      const active = item === option;
+      item.classList.toggle("is-active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
+    try { localStorage.setItem(STORAGE_KEYS.character, src); } catch { /* keep in memory */ }
+  };
+  let saved = "";
+  try { saved = localStorage.getItem(STORAGE_KEYS.character) || ""; } catch { /* keep default */ }
+  const initial = options.find((option) => option.dataset.characterSrc === saved) || options[0];
+  applyCharacter(initial);
+  options.forEach((option) => option.addEventListener("click", () => applyCharacter(option)));
 }
 
 function streamMatches(stream) {
@@ -640,6 +665,7 @@ function bindNavigation() {
   window.addEventListener("scroll", updateHeaderState, { passive: true });
   updateBackToTopButton();
   updateHeaderState();
+  bindHeroCharacterSwitcher();
   window.addEventListener("hashchange", renderRoute);
 }
 

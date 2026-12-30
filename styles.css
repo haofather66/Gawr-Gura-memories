@@ -349,6 +349,12 @@ main { position: relative; z-index: 1; width: min(1320px, calc(100% - 64px)); }
 .hero-character-note { left: 50%; right: auto; bottom: 1%; transform: translateX(-50%); width: max-content; max-width: min(86%, 430px); padding: 8px 14px; border: 0; background: rgba(116, 197, 229, .16); box-shadow: none; color: var(--ocean-ink); text-align: center; text-shadow: 0 1px 0 rgba(255,255,255,.8); backdrop-filter: blur(2px); }
 .hero-character-note strong { font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 24px; }
 .hero-character-note span { color: var(--ocean-ink); font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 13px; font-weight: 700; }
+.hero-character-switcher { position: absolute; z-index: 5; left: 50%; bottom: -62px; display: flex; align-items: center; gap: 9px; max-width: min(92%, 560px); padding: 8px 11px; transform: translateX(-50%); border: 1px solid rgba(45,120,165,.2); border-radius: 99px; background: rgba(255,255,255,.58); box-shadow: 0 8px 22px rgba(31,87,124,.1); backdrop-filter: blur(8px); }
+.hero-switcher-label { color: var(--ocean-ink); font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.hero-switcher-options { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; }
+.hero-image-option { padding: 5px 9px; border: 1px solid transparent; border-radius: 99px; background: transparent; color: #527092; font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 11px; font-weight: 700; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
+.hero-image-option:hover { transform: translateY(-1px); border-color: rgba(45,120,165,.25); color: var(--ocean-ink); }
+.hero-image-option.is-active { border-color: rgba(45,120,165,.28); background: var(--ocean-ink); color: #fff; }
 .app-shell { padding-top: 0; }
 main { padding-top: 86px; }
 body.is-scrolled .brand { padding: 7px; border-radius: 50%; box-shadow: 0 8px 20px rgba(31,87,124,.16); }
@@ -364,5 +370,6 @@ body.is-scrolled .brand-name { display: none; }
   main { padding-top: 62px; }
   .hero-archive-title { font-size: clamp(40px, 12vw, 64px); }
   .hero-character-note { bottom: 1%; }
+  .hero-character-switcher { bottom: -56px; width: min(96%, 510px); border-radius: 18px; flex-direction: column; gap: 4px; }
   body.is-scrolled .brand-logo { width: 58px; max-height: 36px; }
 }
