@@ -17,7 +17,7 @@ const I18N = {
     heroStreamsButton: "查看直播档案", heroTimelineButton: "查看时间线", heroMethodButton: "了解整理规则", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive EN 一期生 生日6月20日", heroImageOfficial: "官方图", heroImageOriginal: "初始鲨", heroImageCatshark: "猫鲨", heroImageAtlantis: "亚特兰蒂斯", heroImageNewYear: "正月服", heroImageUniform: "校服", heroImageWinter: "冬装", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "已导入",
     statsLabel: "档案统计", statStreamsLabel: "直播事件", statStreamsNote: "按 YouTube 事件去重", statReplaysLabel: "已找到回放", statReplaysNote: "YouTube 或 Bilibili", statPendingLabel: "待确认", statPendingNote: "需要补充来源", statWorksLabel: "视频与二创", statWorksNote: "按规则逐步收录",
     streamsHeading: "直播档案", streamsDescription: "每场直播是一个独立事件，YouTube 和 Bilibili 回放作为不同来源归档。", openYoutube: "打开 Gura YouTube ↗", streamSearchPlaceholder: "搜索标题、平台或备注", categoryLabel: "分类", allOption: "全部", youtubeOption: "YouTube 公开", songOption: "歌回", deletedOption: "删档", pendingOption: "待确认", sortLabel: "排序", newestOption: "最新在前", oldestOption: "最早在前", gridButton: "宫格显示", listButton: "列表显示", savedLabel: "我的标记", favoriteLabel: "喜欢", laterLabel: "稍后观看",
-    discoHeading: "歌曲", discoDescription: "YouTube 上的歌曲、原创曲和歌回资料。", discoEmpty: "歌曲资料将在后续补充", discoEmptyHelp: "页面入口已经保留，之后会加入 YouTube 歌曲视频。", videosHeading: "视频", videosDescription: "这里收录与直播相关的高播放量切片和其他视频。", videoFilterLabel: "视频筛选", videoSearchPlaceholder: "搜索视频、作者或标签",
+    discoHeading: "歌曲", discoDescription: "收录 Gura YouTube 视频中的原创曲、翻唱和音乐合作。", discoSearchPlaceholder: "搜索歌曲、作者或类型", discoEmpty: "歌曲资料还没有加入", discoEmptyHelp: "已确认的 YouTube 歌曲视频会显示在这里。", songDatePending: "日期待确认", songOpen: "打开 YouTube ↗", videosHeading: "视频", videosDescription: "这里收录与直播相关的高播放量切片和其他视频。", videoFilterLabel: "视频筛选", videoSearchPlaceholder: "搜索视频、作者或标签",
     fanworksHeading: "二创", fanworksDescription: "这里收录使用 #gawrt 等标签的二创图片和其他粉丝作品。", fanworkFilterLabel: "二创筛选", fanworkSearchPlaceholder: "搜索作品、作者或标签",
     fromLabel: "从", toLabel: "到", timelineHeading: "统一时间线", timelineDescription: "直播事件、回放和后续内容会沿同一条时间线排列。", methodHeading: "整理说明", methodDescription: "这是一个静态历史档案站。数据先在本地整理，再发布到网站。", methodIndexTitle: "直播主索引", methodIndexText: "以 Gawr Gura YouTube 频道的第一场到最后一场直播作为活动范围，按直播事件去重。", methodReplayTitle: "回放补全", methodReplayText: "删档和会限优先搜索 Bilibili。使用“gura会限”“gura删档歌回”“gura歌回”等关键词寻找对应回放。", methodRelationTitle: "内容关联", methodRelationText: "切片使用直播前 7 天至直播后 30 天的扩展窗口。二创图片以 #gawrt 为主，并保留原推文链接。", dataStatusLabel: "当前数据状态",
     noStreams: "没有符合条件的直播", noStreamsHelp: "换一个关键词或筛选条件试试。", noStreamData: "直播档案正在建立", noStreamDataHelp: "把已确认的直播写入 data/streams.json，这里会自动显示。", noTimeline: "时间线还没有事件", noTimelineHelp: "直播资料加入后，直播事件会按时间出现在这里。", noWorks: "没有符合条件的作品", noWorksHelp: "换一个关键词、类型或日期范围试试。", noVideoData: "视频将在直播档案后加入", noFanworkData: "二创作品将在整理后加入", noWorksDataHelp: "切片优先保留每场播放量较高的作品，二创图片使用 #gawrt。", openOriginal: "打开原作 ↗", noName: "未命名作品", authorPending: "作者待确认", timePending: "时长待确认", replaySources: "个回放来源", openStream: "打开直播 ↗", noReplay: "暂无可用回放链接", streamIntro: "直播简介", notes: "资料备注", sameGame: "同游戏其他场次", time: "时间", duration: "时长", views: "观看量", replayCount: "回放来源", game: "游戏", currentStream: "当前场次", statusPublic: "YouTube 公开", statusDeleted: "删档", statusSong: "歌回", statusConfirmed: "已确认", statusBilibili: "Bilibili 已找回", statusPending: "待确认", streamType: "直播", detailBack: "← 返回直播列表", expandCover: "展开完整封面 ↓", collapseCover: "收起封面 ↑", importedStatus: (count) => `${count} 场已收录`, pendingStatus: (pending, dates) => `${pending} 场仍需补充来源，${dates} 场日期待核实。`, completeStatus: (dates) => `${dates} 场日期待核实，首场已校正为 2020-09-13。`, dataNote: (total, bilibili, uploaders, works) => `YouTube 公开直播已整理完成。当前收录 ${total} 场直播，其中 ${bilibili} 场为 Bilibili 完整歌回，来源 UP 主 ${uploaders} 个，视频与二创 ${works} 条。`, emptyData: "暂无直播数据。将数据写入 data/streams.json 后，页面会自动渲染。",
@@ -31,7 +31,7 @@ const I18N = {
     heroStreamsButton: "Browse streams", heroTimelineButton: "View timeline", heroMethodButton: "Archive method", heroProfileTitle: "Gawr Gura", heroProfileText: "Hololive EN 1st Generation Birthday 20 June", heroImageOfficial: "Official", heroImageOriginal: "Original", heroImageCatshark: "Catshark", heroImageAtlantis: "Atlantis", heroImageNewYear: "New year", heroImageUniform: "Uniform", heroImageWinter: "Winter", archiveStatusLabel: "ARCHIVE STATUS", importedLabel: "Imported",
     statsLabel: "Archive statistics", statStreamsLabel: "Stream events", statStreamsNote: "Deduplicated by YouTube event", statReplaysLabel: "Replays found", statReplaysNote: "YouTube or Bilibili", statPendingLabel: "Pending", statPendingNote: "Sources still needed", statWorksLabel: "Videos and fan works", statWorksNote: "Collected by the archive rules",
     streamsHeading: "Stream archive", streamsDescription: "Each stream is one event. YouTube and Bilibili replays are kept as separate sources.", openYoutube: "Open Gura YouTube ↗", streamSearchPlaceholder: "Search titles, platforms or notes", categoryLabel: "Category", allOption: "All", youtubeOption: "Public on YouTube", songOption: "Karaoke", deletedOption: "Deleted", pendingOption: "Pending", sortLabel: "Sort", newestOption: "Newest first", oldestOption: "Oldest first", gridButton: "Grid view", listButton: "List view", savedLabel: "My marks", favoriteLabel: "Favorite", laterLabel: "Watch later",
-    discoHeading: "Disco", discoDescription: "Songs, original music and karaoke records from YouTube.", discoEmpty: "Song records will be added later", discoEmptyHelp: "The page is ready for YouTube song videos and music records.", videosHeading: "Clips", videosDescription: "High-view clips and other videos related to Gura's streams.", videoFilterLabel: "Clip filters", videoSearchPlaceholder: "Search clips, creators or tags",
+    discoHeading: "Disco", discoDescription: "Original songs, covers and music collaborations from Gura's YouTube videos.", discoSearchPlaceholder: "Search songs, creators or types", discoEmpty: "No song records yet", discoEmptyHelp: "Confirmed YouTube song videos will appear here.", songDatePending: "Date pending", songOpen: "Open YouTube ↗", videosHeading: "Clips", videosDescription: "High-view clips and other videos related to Gura's streams.", videoFilterLabel: "Clip filters", videoSearchPlaceholder: "Search clips, creators or tags",
     fanworksHeading: "Fan works", fanworksDescription: "Fan art and other works collected through tags such as #gawrt.", fanworkFilterLabel: "Fan work filters", fanworkSearchPlaceholder: "Search works, creators or tags",
     fromLabel: "From", toLabel: "To", timelineHeading: "Unified timeline", timelineDescription: "Streams, replays and related content appear on one timeline.", methodHeading: "Archive method", methodDescription: "This is a static historical archive. Data is organized locally before publication.", methodIndexTitle: "Stream index", methodIndexText: "The archive covers Gawr Gura's YouTube activity from the first to the last identified stream, with one record per event.", methodReplayTitle: "Replay recovery", methodReplayText: "Deleted and member-only streams are searched on Bilibili with terms such as gura karaoke and Gura archive.", methodRelationTitle: "Content links", methodRelationText: "Clips use a wider window from seven days before to thirty days after a stream. Fan art keeps its original post link.", dataStatusLabel: "Current data status",
     noStreams: "No matching streams", noStreamsHelp: "Try another keyword or filter.", noStreamData: "The stream archive is being built", noStreamDataHelp: "Confirmed streams will appear here after they are added to data/streams.json.", noTimeline: "No timeline events yet", noTimelineHelp: "Stream events will appear here after archive data is added.", noWorks: "No matching works", noWorksHelp: "Try another keyword, type or date range.", noVideoData: "Videos will be added after the stream archive", noFanworkData: "Fan works will appear as they are collected", noWorksDataHelp: "High-view clips are prioritized, while fan art uses #gawrt.", openOriginal: "Open original ↗", noName: "Untitled work", authorPending: "Creator unknown", timePending: "Length unknown", replaySources: " replay source(s)", openStream: "Open stream ↗", noReplay: "No replay link available", streamIntro: "Stream description", notes: "Archive notes", sameGame: "Other streams in this game", time: "Date", duration: "Length", views: "Views", replayCount: "Replay sources", game: "Game", currentStream: "Current stream", statusPublic: "Public on YouTube", statusDeleted: "Deleted", statusSong: "Karaoke", statusConfirmed: "Confirmed", statusBilibili: "Recovered on Bilibili", statusPending: "Pending", streamType: "Stream", detailBack: "← Back to stream list", expandCover: "Show full cover ↓", collapseCover: "Collapse cover ↑", importedStatus: (count) => `${count} archived`, pendingStatus: (pending, dates) => `${pending} still need sources, and ${dates} need date checks.`, completeStatus: (dates) => `${dates} dates still need checking. The first stream is corrected to 2020-09-13.`, dataNote: (total, bilibili, uploaders, works) => `Public YouTube streams are organized. ${total} streams are recorded, including ${bilibili} complete Bilibili karaoke replays from ${uploaders} uploaders, plus ${works} videos and fan works.`, emptyData: "No stream data yet. Add records to data/streams.json and the page will render them.",
@@ -39,7 +39,7 @@ const I18N = {
 };
 
 const state = {
-  data: { meta: {}, streams: [], works: [] },
+  data: { meta: {}, streams: [], works: [], songs: [] },
   page: new URLSearchParams(window.location.search).get("page") || "home",
   lang: localStorage.getItem(STORAGE_KEYS.language) === "en" ? "en" : "zh",
   query: "",
@@ -52,6 +52,8 @@ const state = {
   workFrom: "",
   workTo: "",
   workSort: "desc",
+  discoQuery: "",
+  discoSort: "desc",
   videoQuery: "",
   videoFrom: "",
   videoTo: "",
@@ -93,6 +95,7 @@ function applyLanguage() {
   renderTimeline();
   renderVideos();
   renderFanworks();
+  renderDisco();
   applyPageView();
 }
 
@@ -489,6 +492,35 @@ function renderFanworks() {
   renderWorkCollection("fanwork", "#fanworks-list", state.fanworkQuery, state.fanworkFrom, state.fanworkTo, state.fanworkSort);
 }
 
+function renderDisco() {
+  const list = $("#disco-list");
+  if (!list) return;
+  const query = (state.discoQuery || "").toLowerCase();
+  const songs = (state.data.songs || []).filter((song) => {
+    const haystack = [song.title, song.kind, song.source].join(" ").toLowerCase();
+    return haystack.includes(query);
+  }).sort((a, b) => {
+    const aDate = a.published_at ? new Date(a.published_at).getTime() : 0;
+    const bDate = b.published_at ? new Date(b.published_at).getTime() : 0;
+    if (!aDate && !bDate) return String(a.title || "").localeCompare(String(b.title || ""));
+    if (!aDate) return 1;
+    if (!bDate) return -1;
+    return state.discoSort === "asc" ? aDate - bDate : bDate - aDate;
+  });
+  if (!songs.length) {
+    list.innerHTML = `<div class="empty-state"><strong>${escapeHtml(state.data.songs?.length ? t("noWorks") : t("discoEmpty"))}</strong><p>${escapeHtml(state.data.songs?.length ? t("noWorksHelp") : t("discoEmptyHelp"))}</p></div>`;
+    return;
+  }
+  list.innerHTML = songs.map((song) => {
+    const date = song.published_at ? formatDate(song.published_at) : t("songDatePending");
+    const image = song.thumbnail ? `<img src="${escapeHtml(thumbnailUrl(song.thumbnail))}" alt="${escapeHtml(song.title || "Gura song")}" loading="lazy" referrerpolicy="no-referrer" />` : `<span aria-hidden="true">GURA</span>`;
+    return `<a class="disco-card" href="${escapeHtml(song.url)}" target="_blank" rel="noreferrer">
+      <div class="disco-thumb">${image}</div>
+      <div class="disco-card-body"><span class="work-type">${escapeHtml(song.kind || "Song")}</span><h3>${escapeHtml(song.title || t("noName"))}</h3><p>${escapeHtml(date)} · ${escapeHtml(song.source || "YouTube")}</p><span class="work-open">${t("songOpen")}</span></div>
+    </a>`;
+  }).join("");
+}
+
 function timelineEventStreams(event) {
   const ids = [...new Set([...(event.related_stream_ids || []), event.stream_id].filter(Boolean))];
   return ids.map((id) => state.data.streams.find((stream) => stream.id === id)).filter(Boolean);
@@ -675,6 +707,8 @@ function bindNavigation() {
   $("#fanwork-from").addEventListener("change", (event) => { state.fanworkFrom = event.target.value; renderFanworks(); });
   $("#fanwork-to").addEventListener("change", (event) => { state.fanworkTo = event.target.value; renderFanworks(); });
   $("#fanwork-sort").addEventListener("change", (event) => { state.fanworkSort = event.target.value; renderFanworks(); });
+  $("#disco-search").addEventListener("input", (event) => { state.discoQuery = event.target.value.trim(); renderDisco(); });
+  $("#disco-sort").addEventListener("change", (event) => { state.discoSort = event.target.value; renderDisco(); });
   $("#lang-toggle").addEventListener("click", () => {
     state.lang = state.lang === "en" ? "zh" : "en";
     try { localStorage.setItem(STORAGE_KEYS.language, state.lang); } catch { /* keep in memory */ }
@@ -705,6 +739,7 @@ async function loadData() {
   renderStats();
   renderStreams();
   renderTimeline();
+  renderDisco();
   renderVideos();
   renderFanworks();
   applyLanguage();
