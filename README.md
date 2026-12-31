@@ -12,6 +12,10 @@ Gawr Gura 的历史直播档案站，收录直播事件、YouTube 与 Bilibili �
 - 二创与切片占位区
 - `data/streams.json` 作为唯一数据入口
 
+## 字体
+
+主页与档案页面使用 Fredoka、霞鹜文楷（LXGW WenKai）和 Noto Sans SC。字体来源和 SIL Open Font License 1.1 说明见 `FONT-LICENSES.md`。
+
 ## 数据整理规则
 
 - 以 YouTube 频道的直播事件为主线
