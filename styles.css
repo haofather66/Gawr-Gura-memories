@@ -360,7 +360,7 @@ main { position: relative; z-index: 1; width: min(1320px, calc(100% - 64px)); }
 .brand-logo { width: min(190px, 22vw); max-height: 68px; transition: width .25s ease, max-height .25s ease; }
 .brand-name { color: var(--ocean-ink); font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 16px; font-weight: 800; letter-spacing: .035em; text-transform: none; transition: opacity .2s ease, transform .2s ease; }
 .site-tools { position: fixed; top: 18px; right: clamp(18px, 3vw, 42px); pointer-events: auto; }
-.hero-archive-title { color: var(--ocean-ink); font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: clamp(44px, 5.6vw, 78px); font-weight: 800; letter-spacing: -.055em; line-height: .98; text-shadow: 0 3px 0 rgba(255,255,255,.62); }
+.hero-archive-title { color: var(--ocean-ink); font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: clamp(44px, 5.6vw, 78px); font-weight: 600; letter-spacing: -.055em; line-height: .98; text-shadow: 0 3px 0 rgba(255,255,255,.62); }
 .hero-dedication { font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: clamp(18px, 2vw, 26px); font-weight: 700; letter-spacing: .015em; }
 .hero-character-note { left: 50%; right: auto; bottom: 1%; transform: translateX(-50%); width: max-content; max-width: min(86%, 430px); padding: 8px 14px; border: 0; background: rgba(116, 197, 229, .16); box-shadow: none; color: var(--ocean-ink); text-align: center; text-shadow: 0 1px 0 rgba(255,255,255,.8); backdrop-filter: blur(2px); }
 .hero-character-note strong { font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 24px; }
@@ -369,7 +369,7 @@ main { position: relative; z-index: 1; width: min(1320px, calc(100% - 64px)); }
 .hero-character-stage.is-loading .hero-character { opacity: .38; filter: blur(2px) drop-shadow(0 22px 18px rgba(23,58,103,.18)); }
 .hero-character-loading { position: absolute; z-index: 6; left: 50%; bottom: 24%; display: none; padding: 6px 11px; transform: translateX(-50%); border-radius: 99px; background: rgba(23,58,103,.82); color: #fff; font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 11px; font-weight: 700; }
 .hero-character-stage.is-loading .hero-character-loading { display: block; }
-.hero-character-menu { position: absolute; z-index: 5; left: 50%; bottom: -62px; width: min(560px, 92%); transform: translateX(-50%); }
+.hero-character-menu { position: absolute; z-index: 5; left: 8%; top: 10%; bottom: auto; width: min(240px, 42%); }
 .hero-character-menu summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: max-content; min-width: 180px; margin: 0 auto; padding: 9px 14px; border: 1px solid rgba(45,120,165,.24); border-radius: 99px; background: rgba(255,255,255,.7); color: var(--ocean-ink); box-shadow: 0 8px 22px rgba(31,87,124,.1); cursor: pointer; font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 11px; font-weight: 800; list-style: none; backdrop-filter: blur(8px); }
 .hero-character-menu summary::-webkit-details-marker { display: none; }
 .hero-character-menu summary span:last-child { color: var(--ocean-blue); font-size: 15px; line-height: 1; }
@@ -424,7 +424,7 @@ body.is-scrolled .brand-name { display: none; }
   main { padding-top: 62px; }
   .hero-archive-title { font-size: clamp(40px, 12vw, 64px); }
   .hero-character-note { bottom: 1%; }
-  .hero-character-menu { bottom: -56px; width: min(96%, 510px); }
+  .hero-character-menu { top: 5%; left: 3%; bottom: auto; width: min(220px, 54%); transform: none; }
   .hero-character-menu .hero-switcher-options { width: min(310px, 100%); }
   .hero-character-switcher { bottom: -56px; width: min(96%, 510px); border-radius: 18px; flex-direction: column; gap: 4px; }
   body.is-scrolled .brand-logo { width: 58px; max-height: 36px; }
