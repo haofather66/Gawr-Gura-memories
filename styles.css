@@ -367,7 +367,7 @@ main { position: relative; z-index: 1; width: min(1320px, calc(100% - 64px)); }
 .hero-character-note span { color: var(--ocean-ink); font-family: "Arial Rounded MT Bold", "Trebuchet MS", ui-rounded, sans-serif; font-size: 13px; font-weight: 700; }
 .hero-character.is-official { height: min(70vh, 690px); }
 .hero-character-stage.is-loading .hero-character { opacity: .38; filter: blur(2px) drop-shadow(0 22px 18px rgba(23,58,103,.18)); }
-.hero-character-loading { position: absolute; z-index: 6; left: 50%; bottom: 24%; display: none; width: 92px; height: 92px; transform: translateX(-50%); filter: drop-shadow(0 8px 12px rgba(23,58,103,.2)); }
+.hero-character-loading { position: absolute; z-index: 6; left: 50%; bottom: 24%; display: none; width: 92px; height: 92px; transform: translateX(-50%); background: url("assets/home/loading.png") center / contain no-repeat; filter: drop-shadow(0 8px 12px rgba(23,58,103,.2)); }
 .hero-character-loading img { display: block; width: 100%; height: 100%; object-fit: contain; animation: loading-spin 1.4s linear infinite; }
 .hero-character-stage.is-loading .hero-character-loading { display: block; }
 @keyframes loading-spin { to { transform: rotate(360deg); } }
